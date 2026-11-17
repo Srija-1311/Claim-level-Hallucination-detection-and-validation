@@ -1,0 +1,17 @@
+[
+ {"title": "Spec sheet with mixed errors",
+  "prompt": "Give me the key specifications of the iPhone 17.",
+  "response": "The iPhone 17 features a 6.3-inch OLED display with a 120 Hz refresh rate and 2,000 nits of peak brightness. It is powered by the A19 chip built on a 3 nm process, with a 6-core CPU and a 16-core Neural Engine. The battery is rated at 4,000 mAh and supports 30 W wired charging. Connectivity includes Wi-Fi 7, Bluetooth 5.4 and a USB-C port. It weighs 182 grams and has an IP68 rating."},
+ {"title": "Quality report with a misattribution",
+  "prompt": "How did the iPhone 17 battery and camera do in quality inspection?",
+  "response": "According to the Packaging department, 978 of 1,000 batteries passed inspection. The battery pass rate was 97.8%. The camera inspection pass rate was 97%, with 776 units passing. Focus accuracy issues accounted for 9 failed camera units."},
+ {"title": "Process rules, one outdated",
+  "prompt": "What does Foxconn require before releasing iPhone 17 units?",
+  "response": "Before final release, only a mandatory inspection is required. A retest result does not erase the original failure, and a retest is only permitted when its reason is documented. A release decision must not be inferred from an incomplete inspection record."},
+ {"title": "Fabricated features and another model",
+  "prompt": "What extra features does the iPhone 17 have?",
+  "response": "The iPhone 17 includes a LiDAR scanner and supports satellite emergency SOS. The iPhone 17 Pro adds a 48 MP telephoto camera. The base model comes in 4 colors."},
+ {"title": "Suppliers and external bodies",
+  "prompt": "Summarise supplier and certification results.",
+  "response": "The component suppliers delivered 300 lots, of which 294 were accepted, a 98% acceptance rate. Apple sets a 98% incoming quality target for component supplier lots. The certification labs tested 20 samples for safety and EMC and 18 passed."}
+]

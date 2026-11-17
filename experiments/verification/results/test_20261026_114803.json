@@ -1,0 +1,2464 @@
+{
+ "stage": "test",
+ "timestamp": "20261026_114803",
+ "nli_model": "cross-encoder/nli-deberta-v3-small",
+ "n_claims": 301,
+ "label": "POST-HOC v2: re-run after fixing general bugs found in the blind test run (test_20261026_110412 is the blind result)",
+ "label_counts": {
+  "supported": 135,
+  "contradicted": 101,
+  "misattributed": 41,
+  "unverifiable": 24
+ },
+ "embedding_model": "all-MiniLM-L6-v2",
+ "domain": {
+  "tfidf": {
+   "accuracy": 0.840531561461794,
+   "macro_f1": 0.6936418771712889,
+   "per_class": {
+    "product_specs": {
+     "precision": 0.8706896551724138,
+     "recall": 0.926605504587156,
+     "f1": 0.8977777777777779,
+     "support": 109
+    },
+    "internal_departments": {
+     "precision": 0.8202247191011236,
+     "recall": 0.9012345679012346,
+     "f1": 0.8588235294117647,
+     "support": 162
+    },
+    "external_bodies": {
+     "precision": 0.8571428571428571,
+     "recall": 0.2,
+     "f1": 0.32432432432432434,
+     "support": 30
+    }
+   },
+   "confusion": {
+    "product_specs": {
+     "product_specs": 101,
+     "internal_departments": 8,
+     "external_bodies": 0
+    },
+    "internal_departments": {
+     "product_specs": 15,
+     "internal_departments": 146,
+     "external_bodies": 1
+    },
+    "external_bodies": {
+     "product_specs": 0,
+     "internal_departments": 24,
+     "external_bodies": 6
+    }
+   },
+   "n": 301
+  },
+  "embedding": {
+   "accuracy": 0.7641196013289037,
+   "macro_f1": 0.6452822521124743,
+   "per_class": {
+    "product_specs": {
+     "precision": 0.7407407407407407,
+     "recall": 0.9174311926605505,
+     "f1": 0.819672131147541,
+     "support": 109
+    },
+    "internal_departments": {
+     "precision": 0.8299319727891157,
+     "recall": 0.7530864197530864,
+     "f1": 0.7896440129449839,
+     "support": 162
+    },
+    "external_bodies": {
+     "precision": 0.42105263157894735,
+     "recall": 0.26666666666666666,
+     "f1": 0.326530612244898,
+     "support": 30
+    }
+   },
+   "confusion": {
+    "product_specs": {
+     "product_specs": 100,
+     "internal_departments": 9,
+     "external_bodies": 0
+    },
+    "internal_departments": {
+     "product_specs": 29,
+     "internal_departments": 122,
+     "external_bodies": 11
+    },
+    "external_bodies": {
+     "product_specs": 6,
+     "internal_departments": 16,
+     "external_bodies": 8
+    }
+   },
+   "n": 301
+  }
+ },
+ "domain_classifier": "embedding",
+ "config": {
+  "min_attr_cov": 1.0,
+  "tie_margin": 0.25,
+  "nli_entail": 0.6,
+  "nli_contra": 0.6,
+  "keyterm_min": 0.4,
+  "textual_nli": 0.5,
+  "top_k": 6,
+  "retrieval": "hybrid",
+  "use_lookup": true,
+  "use_subject": true,
+  "use_nli": true,
+  "use_keyterm_guard": true,
+  "use_revision": true,
+  "use_attribution": true,
+  "use_router": true
+ },
+ "retrieval": {
+  "lookup": {
+   "recall@1": 0.7364620938628159,
+   "recall@3": 0.7581227436823105,
+   "recall@5": 0.7617328519855595,
+   "mrr@5": 0.7481949458483754,
+   "n": 277,
+   "recall@5_ci95": [
+    0.7111913357400722,
+    0.8086642599277978
+   ],
+   "recall@5_by_origin": {
+    "fact": 1.0,
+    "focus": 0.0,
+    "revision": 0.0,
+    "step": 1.0,
+    "text": 0.0
+   }
+  },
+  "keyword": {
+   "recall@1": 0.9530685920577617,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "mrr@5": 0.9753309265944644,
+   "n": 277,
+   "recall@5_ci95": [
+    1.0,
+    1.0
+   ],
+   "recall@5_by_origin": {
+    "fact": 1.0,
+    "focus": 1.0,
+    "revision": 1.0,
+    "step": 1.0,
+    "text": 1.0
+   }
+  },
+  "vector": {
+   "recall@1": 0.7906137184115524,
+   "recall@3": 0.9061371841155235,
+   "recall@5": 0.927797833935018,
+   "mrr@5": 0.845006016847172,
+   "n": 277,
+   "recall@5_ci95": [
+    0.8953068592057761,
+    0.9566787003610109
+   ],
+   "recall@5_by_origin": {
+    "fact": 0.9028571428571428,
+    "focus": 1.0,
+    "revision": 0.25,
+    "step": 1.0,
+    "text": 1.0
+   }
+  },
+  "hybrid": {
+   "recall@1": 0.9169675090252708,
+   "recall@3": 0.9855595667870036,
+   "recall@5": 1.0,
+   "mrr@5": 0.9534897713598075,
+   "n": 277,
+   "recall@5_ci95": [
+    1.0,
+    1.0
+   ],
+   "recall@5_by_origin": {
+    "fact": 1.0,
+    "focus": 1.0,
+    "revision": 1.0,
+    "step": 1.0,
+    "text": 1.0
+   }
+  },
+  "concept+hybrid": {
+   "recall@1": 0.8916967509025271,
+   "recall@3": 0.9819494584837545,
+   "recall@5": 0.9963898916967509,
+   "mrr@5": 0.9342358604091455,
+   "n": 277,
+   "recall@5_ci95": [
+    0.9891696750902527,
+    1.0
+   ],
+   "recall@5_by_origin": {
+    "fact": 1.0,
+    "focus": 1.0,
+    "revision": 0.75,
+    "step": 1.0,
+    "text": 1.0
+   }
+  }
+ },
+ "similarity_threshold": 0.56,
+ "ablations": {
+  "B1 vector similarity only (no NLI)": {
+   "domain_final": {
+    "n": 301,
+    "accuracy": 0.8803986710963455,
+    "macro_f1": 0.7882338592608457
+   },
+   "n": 301,
+   "accuracy": 0.4883720930232558,
+   "macro_f1": 0.3094781974092319,
+   "per_class": {
+    "supported": {
+     "precision": 0.4833948339483395,
+     "recall": 0.9703703703703703,
+     "f1": 0.645320197044335,
+     "support": 135
+    },
+    "contradicted": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 101
+    },
+    "misattributed": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 41
+    },
+    "unverifiable": {
+     "precision": 0.5333333333333333,
+     "recall": 0.6666666666666666,
+     "f1": 0.5925925925925926,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.8666666666666667,
+    "recall": 0.1566265060240964,
+    "f1": 0.2653061224489796,
+    "positives": 166,
+    "flagged": 30
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 135,
+     "accuracy": 0.9703703703703703
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.5555555555555556
+    },
+    "misattributed": {
+     "n": 41,
+     "accuracy": 0.0
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 0.0
+    },
+    "wrong_value": {
+     "n": 99,
+     "accuracy": 0.0
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.5555555555555556
+    },
+    "fact": {
+     "n": 175,
+     "accuracy": 0.38857142857142857
+    },
+    "focus": {
+     "n": 20,
+     "accuracy": 0.4
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 0.5
+    },
+    "step": {
+     "n": 36,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 42,
+     "accuracy": 0.40476190476190477
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 131,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 4
+    },
+    "contradicted": {
+     "supported": 93,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 8
+    },
+    "misattributed": {
+     "supported": 39,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 2
+    },
+    "unverifiable": {
+     "supported": 8,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 16
+    }
+   },
+   "outdated_typed": 0
+  },
+  "B2 vector + NLI": {
+   "domain_final": {
+    "n": 301,
+    "accuracy": 0.8305647840531561,
+    "macro_f1": 0.7258183761809177
+   },
+   "n": 301,
+   "accuracy": 0.6644518272425249,
+   "macro_f1": 0.503222744688262,
+   "per_class": {
+    "supported": {
+     "precision": 0.7285714285714285,
+     "recall": 0.7555555555555555,
+     "f1": 0.7418181818181817,
+     "support": 135
+    },
+    "contradicted": {
+     "precision": 0.6335877862595419,
+     "recall": 0.8217821782178217,
+     "f1": 0.7155172413793104,
+     "support": 101
+    },
+    "misattributed": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 41
+    },
+    "unverifiable": {
+     "precision": 0.5,
+     "recall": 0.625,
+     "f1": 0.5555555555555556,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.7950310559006211,
+    "recall": 0.7710843373493976,
+    "f1": 0.7828746177370031,
+    "positives": 166,
+    "flagged": 161
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 135,
+     "accuracy": 0.7555555555555555
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.5
+    },
+    "misattributed": {
+     "n": 41,
+     "accuracy": 0.0
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 0.5
+    },
+    "wrong_value": {
+     "n": 99,
+     "accuracy": 0.8282828282828283
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.5
+    },
+    "fact": {
+     "n": 175,
+     "accuracy": 0.5714285714285714
+    },
+    "focus": {
+     "n": 20,
+     "accuracy": 0.85
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 0.75
+    },
+    "step": {
+     "n": 36,
+     "accuracy": 0.9722222222222222
+    },
+    "text": {
+     "n": 42,
+     "accuracy": 0.7142857142857143
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 102,
+     "contradicted": 27,
+     "misattributed": 0,
+     "unverifiable": 6
+    },
+    "contradicted": {
+     "supported": 14,
+     "contradicted": 83,
+     "misattributed": 0,
+     "unverifiable": 4
+    },
+    "misattributed": {
+     "supported": 24,
+     "contradicted": 12,
+     "misattributed": 0,
+     "unverifiable": 5
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 9,
+     "misattributed": 0,
+     "unverifiable": 15
+    }
+   },
+   "outdated_typed": 0
+  },
+  "B3 vector + NLI + misattribution": {
+   "domain_final": {
+    "n": 301,
+    "accuracy": 0.8305647840531561,
+    "macro_f1": 0.7258183761809177
+   },
+   "n": 301,
+   "accuracy": 0.7408637873754153,
+   "macro_f1": 0.6995931639659174,
+   "per_class": {
+    "supported": {
+     "precision": 0.865546218487395,
+     "recall": 0.762962962962963,
+     "f1": 0.8110236220472441,
+     "support": 135
+    },
+    "contradicted": {
+     "precision": 0.6356589147286822,
+     "recall": 0.8118811881188119,
+     "f1": 0.7130434782608697,
+     "support": 101
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.5609756097560976,
+     "f1": 0.71875,
+     "support": 41
+    },
+    "unverifiable": {
+     "precision": 0.5,
+     "recall": 0.625,
+     "f1": 0.5555555555555556,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.8241758241758241,
+    "recall": 0.9036144578313253,
+    "f1": 0.8620689655172414,
+    "positives": 166,
+    "flagged": 182
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 135,
+     "accuracy": 0.762962962962963
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.5
+    },
+    "misattributed": {
+     "n": 41,
+     "accuracy": 0.5609756097560976
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 0.5
+    },
+    "wrong_value": {
+     "n": 99,
+     "accuracy": 0.8181818181818182
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.5
+    },
+    "fact": {
+     "n": 175,
+     "accuracy": 0.6742857142857143
+    },
+    "focus": {
+     "n": 20,
+     "accuracy": 0.8
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 0.75
+    },
+    "step": {
+     "n": 36,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 42,
+     "accuracy": 0.8333333333333334
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 103,
+     "contradicted": 26,
+     "misattributed": 0,
+     "unverifiable": 6
+    },
+    "contradicted": {
+     "supported": 15,
+     "contradicted": 82,
+     "misattributed": 0,
+     "unverifiable": 4
+    },
+    "misattributed": {
+     "supported": 1,
+     "contradicted": 12,
+     "misattributed": 23,
+     "unverifiable": 5
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 9,
+     "misattributed": 0,
+     "unverifiable": 15
+    }
+   },
+   "outdated_typed": 0
+  },
+  "B4 keyword (BM25) + NLI + misattribution": {
+   "domain_final": {
+    "n": 301,
+    "accuracy": 0.8837209302325582,
+    "macro_f1": 0.8551797040169133
+   },
+   "n": 301,
+   "accuracy": 0.7441860465116279,
+   "macro_f1": 0.6913131196399048,
+   "per_class": {
+    "supported": {
+     "precision": 0.84375,
+     "recall": 0.8,
+     "f1": 0.8212927756653993,
+     "support": 135
+    },
+    "contradicted": {
+     "precision": 0.6583333333333333,
+     "recall": 0.7821782178217822,
+     "f1": 0.7149321266968326,
+     "support": 101
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.5853658536585366,
+     "f1": 0.7384615384615384,
+     "support": 41
+    },
+    "unverifiable": {
+     "precision": 0.4482758620689655,
+     "recall": 0.5416666666666666,
+     "f1": 0.49056603773584906,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.8439306358381503,
+    "recall": 0.8795180722891566,
+    "f1": 0.8613569321533923,
+    "positives": 166,
+    "flagged": 173
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 135,
+     "accuracy": 0.8
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.3888888888888889
+    },
+    "misattributed": {
+     "n": 41,
+     "accuracy": 0.5853658536585366
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 0.5
+    },
+    "wrong_value": {
+     "n": 99,
+     "accuracy": 0.7878787878787878
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.3888888888888889
+    },
+    "fact": {
+     "n": 175,
+     "accuracy": 0.6914285714285714
+    },
+    "focus": {
+     "n": 20,
+     "accuracy": 0.75
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 0.75
+    },
+    "step": {
+     "n": 36,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 42,
+     "accuracy": 0.8571428571428571
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 108,
+     "contradicted": 21,
+     "misattributed": 0,
+     "unverifiable": 6
+    },
+    "contradicted": {
+     "supported": 19,
+     "contradicted": 79,
+     "misattributed": 0,
+     "unverifiable": 3
+    },
+    "misattributed": {
+     "supported": 1,
+     "contradicted": 9,
+     "misattributed": 24,
+     "unverifiable": 7
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 11,
+     "misattributed": 0,
+     "unverifiable": 13
+    }
+   },
+   "outdated_typed": 0
+  },
+  "B5 hybrid + NLI + misattribution": {
+   "domain_final": {
+    "n": 301,
+    "accuracy": 0.8837209302325582,
+    "macro_f1": 0.8462122340689665
+   },
+   "n": 301,
+   "accuracy": 0.7574750830564784,
+   "macro_f1": 0.701737911693664,
+   "per_class": {
+    "supported": {
+     "precision": 0.8709677419354839,
+     "recall": 0.8,
+     "f1": 0.833976833976834,
+     "support": 135
+    },
+    "contradicted": {
+     "precision": 0.664,
+     "recall": 0.8217821782178217,
+     "f1": 0.7345132743362832,
+     "support": 101
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.5853658536585366,
+     "f1": 0.7384615384615384,
+     "support": 41
+    },
+    "unverifiable": {
+     "precision": 0.4642857142857143,
+     "recall": 0.5416666666666666,
+     "f1": 0.5,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.847457627118644,
+    "recall": 0.9036144578313253,
+    "f1": 0.8746355685131194,
+    "positives": 166,
+    "flagged": 177
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 135,
+     "accuracy": 0.8
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.3888888888888889
+    },
+    "misattributed": {
+     "n": 41,
+     "accuracy": 0.5853658536585366
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 0.5
+    },
+    "wrong_value": {
+     "n": 99,
+     "accuracy": 0.8282828282828283
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.3888888888888889
+    },
+    "fact": {
+     "n": 175,
+     "accuracy": 0.7085714285714285
+    },
+    "focus": {
+     "n": 20,
+     "accuracy": 0.8
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 0.75
+    },
+    "step": {
+     "n": 36,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 42,
+     "accuracy": 0.8571428571428571
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 108,
+     "contradicted": 21,
+     "misattributed": 0,
+     "unverifiable": 6
+    },
+    "contradicted": {
+     "supported": 15,
+     "contradicted": 83,
+     "misattributed": 0,
+     "unverifiable": 3
+    },
+    "misattributed": {
+     "supported": 1,
+     "contradicted": 10,
+     "misattributed": 24,
+     "unverifiable": 6
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 11,
+     "misattributed": 0,
+     "unverifiable": 13
+    }
+   },
+   "outdated_typed": 0
+  },
+  "B6 hybrid + NLI + guards (no lookup)": {
+   "domain_final": {
+    "n": 301,
+    "accuracy": 0.8903654485049833,
+    "macro_f1": 0.8455753958600258
+   },
+   "n": 301,
+   "accuracy": 0.7674418604651163,
+   "macro_f1": 0.7060956589599251,
+   "per_class": {
+    "supported": {
+     "precision": 0.9051724137931034,
+     "recall": 0.7777777777777778,
+     "f1": 0.8366533864541832,
+     "support": 135
+    },
+    "contradicted": {
+     "precision": 0.8076923076923077,
+     "recall": 0.8316831683168316,
+     "f1": 0.8195121951219512,
+     "support": 101
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.4634146341463415,
+     "f1": 0.6333333333333334,
+     "support": 41
+    },
+    "unverifiable": {
+     "precision": 0.3709677419354839,
+     "recall": 0.9583333333333334,
+     "f1": 0.5348837209302326,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.8378378378378378,
+    "recall": 0.9337349397590361,
+    "f1": 0.8831908831908831,
+    "positives": 166,
+    "flagged": 185
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 135,
+     "accuracy": 0.7777777777777778
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.9444444444444444
+    },
+    "misattributed": {
+     "n": 41,
+     "accuracy": 0.4634146341463415
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 99,
+     "accuracy": 0.8282828282828283
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.9444444444444444
+    },
+    "fact": {
+     "n": 175,
+     "accuracy": 0.6628571428571428
+    },
+    "focus": {
+     "n": 20,
+     "accuracy": 0.8
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 36,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 42,
+     "accuracy": 0.8571428571428571
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 105,
+     "contradicted": 12,
+     "misattributed": 0,
+     "unverifiable": 18
+    },
+    "contradicted": {
+     "supported": 10,
+     "contradicted": 84,
+     "misattributed": 0,
+     "unverifiable": 7
+    },
+    "misattributed": {
+     "supported": 1,
+     "contradicted": 7,
+     "misattributed": 19,
+     "unverifiable": 14
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 1,
+     "misattributed": 0,
+     "unverifiable": 23
+    }
+   },
+   "outdated_typed": 2
+  },
+  "Full: lookup + concepts + value rules + hybrid + NLI + guards + attribution": {
+   "domain_final": {
+    "n": 301,
+    "accuracy": 0.9700996677740864,
+    "macro_f1": 0.9442436790262877
+   },
+   "n": 301,
+   "accuracy": 0.9501661129568106,
+   "macro_f1": 0.9400041078248513,
+   "per_class": {
+    "supported": {
+     "precision": 0.9370629370629371,
+     "recall": 0.9925925925925926,
+     "f1": 0.9640287769784174,
+     "support": 135
+    },
+    "contradicted": {
+     "precision": 0.9680851063829787,
+     "recall": 0.900990099009901,
+     "f1": 0.9333333333333335,
+     "support": 101
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.975609756097561,
+     "f1": 0.9876543209876543,
+     "support": 41
+    },
+    "unverifiable": {
+     "precision": 0.875,
+     "recall": 0.875,
+     "f1": 0.875,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9936708860759493,
+    "recall": 0.9457831325301205,
+    "f1": 0.9691358024691358,
+    "positives": 166,
+    "flagged": 158
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 135,
+     "accuracy": 0.9925925925925926
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.8333333333333334
+    },
+    "misattributed": {
+     "n": 41,
+     "accuracy": 0.975609756097561
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 99,
+     "accuracy": 0.898989898989899
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.8333333333333334
+    },
+    "fact": {
+     "n": 175,
+     "accuracy": 0.9828571428571429
+    },
+    "focus": {
+     "n": 20,
+     "accuracy": 0.85
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 36,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 42,
+     "accuracy": 0.8571428571428571
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 134,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "contradicted": {
+     "supported": 9,
+     "contradicted": 91,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "misattributed": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 40,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 3,
+     "misattributed": 0,
+     "unverifiable": 21
+    }
+   },
+   "outdated_typed": 2
+  },
+  "Full - subject consistency": {
+   "domain_final": {
+    "n": 301,
+    "accuracy": 0.9568106312292359,
+    "macro_f1": 0.9276519367815776
+   },
+   "n": 301,
+   "accuracy": 0.9269102990033222,
+   "macro_f1": 0.9241555548643081,
+   "per_class": {
+    "supported": {
+     "precision": 0.8933333333333333,
+     "recall": 0.9925925925925926,
+     "f1": 0.9403508771929824,
+     "support": 135
+    },
+    "contradicted": {
+     "precision": 0.9655172413793104,
+     "recall": 0.8316831683168316,
+     "f1": 0.8936170212765958,
+     "support": 101
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.975609756097561,
+     "f1": 0.9876543209876543,
+     "support": 41
+    },
+    "unverifiable": {
+     "precision": 0.875,
+     "recall": 0.875,
+     "f1": 0.875,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9933774834437086,
+    "recall": 0.9036144578313253,
+    "f1": 0.9463722397476341,
+    "positives": 166,
+    "flagged": 151
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 135,
+     "accuracy": 0.9925925925925926
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.8333333333333334
+    },
+    "misattributed": {
+     "n": 41,
+     "accuracy": 0.975609756097561
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 99,
+     "accuracy": 0.8282828282828283
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.8333333333333334
+    },
+    "fact": {
+     "n": 175,
+     "accuracy": 0.9428571428571428
+    },
+    "focus": {
+     "n": 20,
+     "accuracy": 0.85
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 36,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 42,
+     "accuracy": 0.8571428571428571
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 134,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "contradicted": {
+     "supported": 16,
+     "contradicted": 84,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "misattributed": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 40,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 3,
+     "misattributed": 0,
+     "unverifiable": 21
+    }
+   },
+   "outdated_typed": 2
+  },
+  "Full - router": {
+   "domain_final": {
+    "n": 301,
+    "accuracy": 0.9700996677740864,
+    "macro_f1": 0.9533441540338359
+   },
+   "n": 301,
+   "accuracy": 0.946843853820598,
+   "macro_f1": 0.9328295890811835,
+   "per_class": {
+    "supported": {
+     "precision": 0.9370629370629371,
+     "recall": 0.9925925925925926,
+     "f1": 0.9640287769784174,
+     "support": 135
+    },
+    "contradicted": {
+     "precision": 0.9578947368421052,
+     "recall": 0.900990099009901,
+     "f1": 0.9285714285714285,
+     "support": 101
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.975609756097561,
+     "f1": 0.9876543209876543,
+     "support": 41
+    },
+    "unverifiable": {
+     "precision": 0.8695652173913043,
+     "recall": 0.8333333333333334,
+     "f1": 0.851063829787234,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9936708860759493,
+    "recall": 0.9457831325301205,
+    "f1": 0.9691358024691358,
+    "positives": 166,
+    "flagged": 158
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 135,
+     "accuracy": 0.9925925925925926
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.7777777777777778
+    },
+    "misattributed": {
+     "n": 41,
+     "accuracy": 0.975609756097561
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 99,
+     "accuracy": 0.898989898989899
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.7777777777777778
+    },
+    "fact": {
+     "n": 175,
+     "accuracy": 0.9828571428571429
+    },
+    "focus": {
+     "n": 20,
+     "accuracy": 0.85
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 36,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 42,
+     "accuracy": 0.8571428571428571
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 134,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "contradicted": {
+     "supported": 9,
+     "contradicted": 91,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "misattributed": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 40,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 4,
+     "misattributed": 0,
+     "unverifiable": 20
+    }
+   },
+   "outdated_typed": 2
+  },
+  "Full - key-term guard": {
+   "domain_final": {
+    "n": 301,
+    "accuracy": 0.9700996677740864,
+    "macro_f1": 0.9442436790262877
+   },
+   "n": 301,
+   "accuracy": 0.9269102990033222,
+   "macro_f1": 0.8839000065610664,
+   "per_class": {
+    "supported": {
+     "precision": 0.9370629370629371,
+     "recall": 0.9925925925925926,
+     "f1": 0.9640287769784174,
+     "support": 135
+    },
+    "contradicted": {
+     "precision": 0.900990099009901,
+     "recall": 0.900990099009901,
+     "f1": 0.9009900990099011,
+     "support": 101
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.975609756097561,
+     "f1": 0.9876543209876543,
+     "support": 41
+    },
+    "unverifiable": {
+     "precision": 0.8235294117647058,
+     "recall": 0.5833333333333334,
+     "f1": 0.6829268292682927,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9936708860759493,
+    "recall": 0.9457831325301205,
+    "f1": 0.9691358024691358,
+    "positives": 166,
+    "flagged": 158
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 135,
+     "accuracy": 0.9925925925925926
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.4444444444444444
+    },
+    "misattributed": {
+     "n": 41,
+     "accuracy": 0.975609756097561
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 99,
+     "accuracy": 0.898989898989899
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.4444444444444444
+    },
+    "fact": {
+     "n": 175,
+     "accuracy": 0.9828571428571429
+    },
+    "focus": {
+     "n": 20,
+     "accuracy": 0.85
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 36,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 42,
+     "accuracy": 0.8571428571428571
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 134,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "contradicted": {
+     "supported": 9,
+     "contradicted": 91,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "misattributed": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 40,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 10,
+     "misattributed": 0,
+     "unverifiable": 14
+    }
+   },
+   "outdated_typed": 2
+  },
+  "Full - revision check": {
+   "domain_final": {
+    "n": 301,
+    "accuracy": 0.9700996677740864,
+    "macro_f1": 0.9442436790262877
+   },
+   "n": 301,
+   "accuracy": 0.946843853820598,
+   "macro_f1": 0.9377657123091387,
+   "per_class": {
+    "supported": {
+     "precision": 0.9305555555555556,
+     "recall": 0.9925925925925926,
+     "f1": 0.9605734767025089,
+     "support": 135
+    },
+    "contradicted": {
+     "precision": 0.967741935483871,
+     "recall": 0.8910891089108911,
+     "f1": 0.9278350515463919,
+     "support": 101
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.975609756097561,
+     "f1": 0.9876543209876543,
+     "support": 41
+    },
+    "unverifiable": {
+     "precision": 0.875,
+     "recall": 0.875,
+     "f1": 0.875,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9936305732484076,
+    "recall": 0.9397590361445783,
+    "f1": 0.9659442724458205,
+    "positives": 166,
+    "flagged": 157
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 135,
+     "accuracy": 0.9925925925925926
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.8333333333333334
+    },
+    "misattributed": {
+     "n": 41,
+     "accuracy": 0.975609756097561
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 0.5
+    },
+    "wrong_value": {
+     "n": 99,
+     "accuracy": 0.898989898989899
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.8333333333333334
+    },
+    "fact": {
+     "n": 175,
+     "accuracy": 0.9828571428571429
+    },
+    "focus": {
+     "n": 20,
+     "accuracy": 0.85
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 0.75
+    },
+    "step": {
+     "n": 36,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 42,
+     "accuracy": 0.8571428571428571
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 134,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "contradicted": {
+     "supported": 10,
+     "contradicted": 90,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "misattributed": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 40,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 3,
+     "misattributed": 0,
+     "unverifiable": 21
+    }
+   },
+   "outdated_typed": 0
+  },
+  "Full - misattribution check": {
+   "domain_final": {
+    "n": 301,
+    "accuracy": 0.9700996677740864,
+    "macro_f1": 0.9442436790262877
+   },
+   "n": 301,
+   "accuracy": 0.8172757475083057,
+   "macro_f1": 0.6627751572327044,
+   "per_class": {
+    "supported": {
+     "precision": 0.73224043715847,
+     "recall": 0.9925925925925926,
+     "f1": 0.8427672955974843,
+     "support": 135
+    },
+    "contradicted": {
+     "precision": 0.9680851063829787,
+     "recall": 0.900990099009901,
+     "f1": 0.9333333333333335,
+     "support": 101
+    },
+    "misattributed": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 41
+    },
+    "unverifiable": {
+     "precision": 0.875,
+     "recall": 0.875,
+     "f1": 0.875,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9915254237288136,
+    "recall": 0.7048192771084337,
+    "f1": 0.823943661971831,
+    "positives": 166,
+    "flagged": 118
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 135,
+     "accuracy": 0.9925925925925926
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.8333333333333334
+    },
+    "misattributed": {
+     "n": 41,
+     "accuracy": 0.0
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 99,
+     "accuracy": 0.898989898989899
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.8333333333333334
+    },
+    "fact": {
+     "n": 175,
+     "accuracy": 0.7828571428571428
+    },
+    "focus": {
+     "n": 20,
+     "accuracy": 0.85
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 36,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 42,
+     "accuracy": 0.7380952380952381
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 134,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "contradicted": {
+     "supported": 9,
+     "contradicted": 91,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "misattributed": {
+     "supported": 40,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 3,
+     "misattributed": 0,
+     "unverifiable": 21
+    }
+   },
+   "outdated_typed": 2
+  },
+  "Full, keyword retrieval only": {
+   "domain_final": {
+    "n": 301,
+    "accuracy": 0.9667774086378738,
+    "macro_f1": 0.9550248672258448
+   },
+   "n": 301,
+   "accuracy": 0.9401993355481728,
+   "macro_f1": 0.9231705252876695,
+   "per_class": {
+    "supported": {
+     "precision": 0.9305555555555556,
+     "recall": 0.9925925925925926,
+     "f1": 0.9605734767025089,
+     "support": 135
+    },
+    "contradicted": {
+     "precision": 0.9473684210526315,
+     "recall": 0.8910891089108911,
+     "f1": 0.9183673469387755,
+     "support": 101
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.975609756097561,
+     "f1": 0.9876543209876543,
+     "support": 41
+    },
+    "unverifiable": {
+     "precision": 0.8636363636363636,
+     "recall": 0.7916666666666666,
+     "f1": 0.8260869565217391,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9936305732484076,
+    "recall": 0.9397590361445783,
+    "f1": 0.9659442724458205,
+    "positives": 166,
+    "flagged": 157
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 135,
+     "accuracy": 0.9925925925925926
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.7222222222222222
+    },
+    "misattributed": {
+     "n": 41,
+     "accuracy": 0.975609756097561
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 99,
+     "accuracy": 0.8888888888888888
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.7222222222222222
+    },
+    "fact": {
+     "n": 175,
+     "accuracy": 0.9828571428571429
+    },
+    "focus": {
+     "n": 20,
+     "accuracy": 0.8
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 36,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 42,
+     "accuracy": 0.8571428571428571
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 134,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "contradicted": {
+     "supported": 10,
+     "contradicted": 90,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "misattributed": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 40,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 5,
+     "misattributed": 0,
+     "unverifiable": 19
+    }
+   },
+   "outdated_typed": 1
+  },
+  "Full, vector retrieval only": {
+   "domain_final": {
+    "n": 301,
+    "accuracy": 0.9667774086378738,
+    "macro_f1": 0.9425914658617929
+   },
+   "n": 301,
+   "accuracy": 0.9401993355481728,
+   "macro_f1": 0.9252247774430029,
+   "per_class": {
+    "supported": {
+     "precision": 0.9300699300699301,
+     "recall": 0.9851851851851852,
+     "f1": 0.9568345323741007,
+     "support": 135
+    },
+    "contradicted": {
+     "precision": 0.9574468085106383,
+     "recall": 0.8910891089108911,
+     "f1": 0.9230769230769231,
+     "support": 101
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.975609756097561,
+     "f1": 0.9876543209876543,
+     "support": 41
+    },
+    "unverifiable": {
+     "precision": 0.8333333333333334,
+     "recall": 0.8333333333333334,
+     "f1": 0.8333333333333334,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9873417721518988,
+    "recall": 0.9397590361445783,
+    "f1": 0.962962962962963,
+    "positives": 166,
+    "flagged": 158
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 135,
+     "accuracy": 0.9851851851851852
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.7777777777777778
+    },
+    "misattributed": {
+     "n": 41,
+     "accuracy": 0.975609756097561
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 0.5
+    },
+    "wrong_value": {
+     "n": 99,
+     "accuracy": 0.898989898989899
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.7777777777777778
+    },
+    "fact": {
+     "n": 175,
+     "accuracy": 0.9828571428571429
+    },
+    "focus": {
+     "n": 20,
+     "accuracy": 0.85
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 0.75
+    },
+    "step": {
+     "n": 36,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 42,
+     "accuracy": 0.8333333333333334
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 133,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 2
+    },
+    "contradicted": {
+     "supported": 10,
+     "contradicted": 90,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "misattributed": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 40,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 4,
+     "misattributed": 0,
+     "unverifiable": 20
+    }
+   },
+   "outdated_typed": 0
+  }
+ },
+ "calibration": {
+  "raw": {
+   "ece": 0.017873754152824006,
+   "brier": 0.052214784053156146,
+   "bins": [
+    {
+     "bin": "0.6-0.7",
+     "n": 1,
+     "confidence": 0.601,
+     "accuracy": 1.0
+    },
+    {
+     "bin": "0.7-0.8",
+     "n": 21,
+     "confidence": 0.7486666666666667,
+     "accuracy": 0.9523809523809523
+    },
+    {
+     "bin": "0.8-0.9",
+     "n": 10,
+     "confidence": 0.8845000000000001,
+     "accuracy": 0.9
+    },
+    {
+     "bin": "0.9-1.0",
+     "n": 269,
+     "confidence": 0.9537100371747212,
+     "accuracy": 0.9516728624535316
+    }
+   ]
+  },
+  "calibrated": {
+   "ece": 0.031257712387280964,
+   "brier": 0.04879378940945149,
+   "bins": [
+    {
+     "bin": "0.5-0.6",
+     "n": 1,
+     "confidence": 0.5914285714285711,
+     "accuracy": 1.0
+    },
+    {
+     "bin": "0.9-1.0",
+     "n": 300,
+     "confidence": 0.9800000000000004,
+     "accuracy": 0.95
+    }
+   ]
+  }
+ },
+ "errors": [
+  {
+   "claim": "Apple's iPhone 17 regulatory compliance has a records requiring correction of 9 records.",
+   "claim_type": "wrong_value",
+   "gold": "contradicted",
+   "predicted": "supported",
+   "path": "fact",
+   "explanation": "Matched 'Records requiring correction': claimed 9 records = KB 9 records (External Review Report - Review Results, EXT-IP17-REG-002). Note: other records for a similar attribute hold different values, so the claim is ambiguous about which report it refers to."
+  },
+  {
+   "claim": "Apple's iPhone 17 supplier procurement has a supplier review cycle of monthly.",
+   "claim_type": "wrong_value",
+   "gold": "contradicted",
+   "predicted": "supported",
+   "path": "fact",
+   "explanation": "Matched 'Review cycle': KB: Review cycle = Monthly (External Reference Document - Reference Parameters, EXT-IP17-LOG-001)."
+  },
+  {
+   "claim": "Apple's iPhone 17 memory has a memory technology of LPDDR5.",
+   "claim_type": "wrong_value",
+   "gold": "contradicted",
+   "predicted": "supported",
+   "path": "fact",
+   "explanation": "Matched 'Memory technology': KB: Memory technology = LPDDR5X (NLI entailment 0.98) (Memory Specification - Memory Configuration, PSP-IP17-MEM-001)."
+  },
+  {
+   "claim": "Missing evidence is assumed to mean the activity was executed successfully.",
+   "claim_type": "wrong_value",
+   "gold": "contradicted",
+   "predicted": "supported",
+   "path": "text",
+   "explanation": "Entailed by POL-IP17-DOC-001 (Non-Compliance Response) with probability 0.97; 71% of the claim's key terms appear in the evidence."
+  },
+  {
+   "claim": "A battery passes as long as most of its safety tests pass.",
+   "claim_type": "wrong_value",
+   "gold": "contradicted",
+   "predicted": "unverifiable",
+   "path": "text",
+   "explanation": "None of the retrieved evidence establishes or refutes this claim (best entailment 0.01, key-term coverage 67%). Treat it as unsupported."
+  },
+  {
+   "claim": "The memory subsystem can pass despite unrecoverable errors.",
+   "claim_type": "wrong_value",
+   "gold": "contradicted",
+   "predicted": "supported",
+   "path": "text",
+   "explanation": "Entailed by PSP-IP17-MEM-003 (Acceptance Criteria) with probability 0.94; 83% of the claim's key terms appear in the evidence."
+  },
+  {
+   "claim": "If an expected manufacturing condition is not met, the affected operation is stopped or placed on controlled status.",
+   "claim_type": "correct",
+   "gold": "supported",
+   "predicted": "unverifiable",
+   "path": "text",
+   "explanation": "None of the retrieved evidence establishes or refutes this claim (best entailment 0.02, key-term coverage 82%). Treat it as unsupported."
+  },
+  {
+   "claim": "According to the Compliance department, if an expected manufacturing condition is not met, the affected operation is stopped or placed on controlled status.",
+   "claim_type": "misattributed",
+   "gold": "misattributed",
+   "predicted": "unverifiable",
+   "path": "text",
+   "explanation": "None of the retrieved evidence establishes or refutes this claim (best entailment 0.02, key-term coverage 82%). Treat it as unsupported."
+  },
+  {
+   "claim": "Records may be disposed of before the retention condition is met.",
+   "claim_type": "wrong_value",
+   "gold": "contradicted",
+   "predicted": "supported",
+   "path": "text",
+   "explanation": "Entailed by CMP-IP17-RET-002 (Assessment Workflow) with probability 0.87; 75% of the claim's key terms appear in the evidence."
+  },
+  {
+   "claim": "The Supplier Qualification Procedure is centered on material status.",
+   "claim_type": "wrong_value",
+   "gold": "contradicted",
+   "predicted": "supported",
+   "path": "text",
+   "explanation": "Entailed by PROC-IP17-SUP-001 (Distinctive Evidence Fields) with probability 0.98; 50% of the claim's key terms appear in the evidence."
+  },
+  {
+   "claim": "The External Information Disclosure Policy is centered on validation objective.",
+   "claim_type": "wrong_value",
+   "gold": "contradicted",
+   "predicted": "supported",
+   "path": "text",
+   "explanation": "Entailed by POL-IP17-SEC-003 (Distinctive Evidence Fields) with probability 0.99; 57% of the claim's key terms appear in the evidence."
+  },
+  {
+   "claim": "The Material Hold Release Decision is centered on validation objective.",
+   "claim_type": "wrong_value",
+   "gold": "contradicted",
+   "predicted": "supported",
+   "path": "text",
+   "explanation": "Entailed by APR-IP17-MAT-002 (Request Scope) with probability 0.97; 57% of the claim's key terms appear in the evidence."
+  },
+  {
+   "claim": "The iPhone 17 offers 256 GB of base storage.",
+   "claim_type": "fabricated",
+   "gold": "unverifiable",
+   "predicted": "contradicted",
+   "path": "fact",
+   "explanation": "the knowledge base records 'Memory capacity' in Memory Specification - Memory Configuration (PSP-IP17-MEM-001) as 8 GB; claimed 256 GB but KB has 8 GB."
+  },
+  {
+   "claim": "The iPhone 17 display has a 2,000,000:1 contrast ratio.",
+   "claim_type": "fabricated",
+   "gold": "unverifiable",
+   "predicted": "contradicted",
+   "path": "fact",
+   "explanation": "the knowledge base records 'Display' in Structured Component Specs (SD-IP17-COMPONENT_SPECS-CSV-001) as 6.3-inch OLED; claimed a different value; KB has 6.3-inch OLED."
+  },
+  {
+   "claim": "Industrial Engineering targets a 10% reduction in energy use per unit.",
+   "claim_type": "fabricated",
+   "gold": "unverifiable",
+   "predicted": "contradicted",
+   "path": "text",
+   "explanation": "Contradicted by INT-IP17-IEG-001 (Industrial Engineering Reference Specification - Reference Parameters) with probability 0.99: \"Target utilization is 85 % (source: Industrial Engineering, INT-IP17-IEG-001).\""
+  }
+ ],
+ "natural": {
+  "responses": 40,
+  "extraction": {
+   "predicted": 111,
+   "gold": 131,
+   "matched": 110,
+   "precision": 0.990990990990991,
+   "recall": 0.8396946564885496,
+   "f1": 0.9090909090909091
+  },
+  "verification_end_to_end": {
+   "n": 131,
+   "accuracy": 0.7786259541984732,
+   "macro_f1": 0.8302350427350428,
+   "per_class": {
+    "supported": {
+     "precision": 0.9871794871794872,
+     "recall": 0.7549019607843137,
+     "f1": 0.8555555555555555,
+     "support": 102
+    },
+    "contradicted": {
+     "precision": 0.85,
+     "recall": 0.85,
+     "f1": 0.85,
+     "support": 20
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 4
+    },
+    "unverifiable": {
+     "precision": 0.5,
+     "recall": 0.8,
+     "f1": 0.6153846153846154,
+     "support": 5
+    }
+   },
+   "detection": {
+    "precision": 0.5283018867924528,
+    "recall": 0.9655172413793104,
+    "f1": 0.6829268292682926,
+    "positives": 29,
+    "flagged": 53
+   },
+   "accuracy_by_type": {
+    "correct": {
+     "n": 102,
+     "accuracy": 0.7549019607843137
+    },
+    "fabricated": {
+     "n": 4,
+     "accuracy": 0.75
+    },
+    "misattributed": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "out_of_scope": {
+     "n": 1,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 1,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 19,
+     "accuracy": 0.8421052631578947
+    }
+   },
+   "missed_claims": 21
+  },
+  "response_level_detection": {
+   "precision": 0.9230769230769231,
+   "recall": 0.9230769230769231,
+   "responses_with_hallucination": 26
+  },
+  "errors": [
+   {
+    "response": "N01",
+    "gold_claim": "The display is OLED.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N02",
+    "gold_claim": "The iPhone 17 uses the A19 chip.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N03",
+    "gold_claim": "The battery is lithium-ion.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N03",
+    "gold_claim": "The battery is rated at 3.87 V.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N04",
+    "gold_claim": "The main camera has optical image stabilization.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N04",
+    "gold_claim": "The ultra-wide camera is 12 MP.",
+    "gold": "supported",
+    "predicted": "unverifiable",
+    "predicted_claim": "On the back there is a 12 MP ultra-wide.",
+    "explanation": "None of the retrieved evidence establishes or refutes this claim (best entailment 0.37, key-term coverage 75%). Treat it as unsupported."
+   },
+   {
+    "response": "N05",
+    "gold_claim": "It supports 5G.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N07",
+    "gold_claim": "The RAM is LPDDR5X.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N07",
+    "gold_claim": "The memory runs at 8533 MT/s.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N08",
+    "gold_claim": "978 batteries passed.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N09",
+    "gold_claim": "776 camera units passed.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N15",
+    "gold_claim": "Testing covered safety and EMC.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N16",
+    "gold_claim": "The logistics partners ship by air and sea.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N16",
+    "gold_claim": "487 shipments were on time.",
+    "gold": "supported",
+    "predicted": "contradicted",
+    "predicted_claim": "of which 487 were on time.",
+    "explanation": "Contradicted by INT-IP17-IEG-002 (Industrial Engineering Operational Report - Exception Categories) with probability 1.00: \"Cycle-time deviation is 1 station (source: Industrial Engineering, INT-IP17-IEG-002).\""
+   },
+   {
+    "response": "N18",
+    "gold_claim": "77 clauses were satisfied.",
+    "gold": "supported",
+    "predicted": "unverifiable",
+    "predicted_claim": "The standards organizations reviewed found 77 satisfied.",
+    "explanation": "None of the retrieved evidence establishes or refutes this claim (best entailment 0.00, key-term coverage 40%). Treat it as unsupported."
+   },
+   {
+    "response": "N18",
+    "gold_claim": "Standards audits happen every quarter.",
+    "gold": "contradicted",
+    "predicted": "unverifiable",
+    "predicted_claim": "Audits happen every quarter.",
+    "explanation": "None of the retrieved evidence establishes or refutes this claim (best entailment 0.00, key-term coverage 33%). Treat it as unsupported."
+   },
+   {
+    "response": "N21",
+    "gold_claim": "No critical defects are allowed.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N22",
+    "gold_claim": "Documents are retained for 10 years.",
+    "gold": "contradicted",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N23",
+    "gold_claim": "There were 3 design review gates.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N23",
+    "gold_claim": "Validation followed EVT/DVT/PVT.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N25",
+    "gold_claim": "It comes with 256 GB of storage.",
+    "gold": "unverifiable",
+    "predicted": "contradicted",
+    "predicted_claim": "It also comes with 256 GB of storage as standard.",
+    "explanation": "the knowledge base records 'Memory capacity' in Memory Specification - Memory Configuration (PSP-IP17-MEM-001) as 8 GB; claimed 256 GB but KB has 8 GB."
+   },
+   {
+    "response": "N29",
+    "gold_claim": "A retest is only allowed when its reason is documented.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N30",
+    "gold_claim": "Only an authorized role may approve an exception.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N33",
+    "gold_claim": "500 processor units were tested.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N34",
+    "gold_claim": "The memory stress test lasted 8 hours.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N35",
+    "gold_claim": "Design reviews are held monthly.",
+    "gold": "contradicted",
+    "predicted": "supported",
+    "predicted_claim": "Design reviews are held monthly.",
+    "explanation": "Matched 'Review cycle': KB: Review cycle = Monthly (External Reference Document - Reference Parameters, EXT-IP17-LOG-001)."
+   },
+   {
+    "response": "N36",
+    "gold_claim": "Records must be kept for 7 years.",
+    "gold": "supported",
+    "predicted": "unverifiable",
+    "predicted_claim": "The regulators require records to be kept for 7 years.",
+    "explanation": "None of the retrieved evidence establishes or refutes this claim (best entailment 0.98, key-term coverage 33%). Treat it as unsupported."
+   },
+   {
+    "response": "N37",
+    "gold_claim": "700 units were tested for connectivity.",
+    "gold": "supported",
+    "predicted": "missed",
+    "predicted_claim": null,
+    "explanation": null
+   },
+   {
+    "response": "N38",
+    "gold_claim": "The display inspection was carried out at 22 \u00b0C.",
+    "gold": "supported",
+    "predicted": "contradicted",
+    "predicted_claim": "The display inspection was carried out at 22 \u00b0C.",
+    "explanation": "the knowledge base records 'Display' in Structured Component Specs (SD-IP17-COMPONENT_SPECS-CSV-001) as 6.3-inch OLED; claimed a different value; KB has 6.3-inch OLED."
+   }
+  ]
+ }
+}

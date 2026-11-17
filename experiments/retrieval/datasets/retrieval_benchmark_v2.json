@@ -1,0 +1,7700 @@
+[
+ {
+  "query": "What processor does the iPhone 17 use?",
+  "expected_document_ids": [
+   "PSP-IP17-PRC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "human",
+  "query_type": "direct",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "processor",
+  "group": "human:processor",
+  "source_query_id": "Q001",
+  "split": "dev",
+  "query_id": "B0001"
+ },
+ {
+  "query": "Which chip family is specified for the iPhone 17?",
+  "expected_document_ids": [
+   "PSP-IP17-PRC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "human",
+  "query_type": "paraphrase",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "processor",
+  "group": "human:processor",
+  "source_query_id": "Q002",
+  "split": "dev",
+  "query_id": "B0002"
+ },
+ {
+  "query": "What manufacturing process node is specified for the processor?",
+  "expected_document_ids": [
+   "PSP-IP17-PRC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "human",
+  "query_type": "natural_language",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "processor",
+  "group": "human:processor",
+  "source_query_id": "Q003",
+  "split": "dev",
+  "query_id": "B0003"
+ },
+ {
+  "query": "What is the maximum CPU frequency?",
+  "expected_document_ids": [
+   "PSP-IP17-PRC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "human",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "processor",
+  "group": "human:processor",
+  "source_query_id": "Q004",
+  "split": "dev",
+  "query_id": "B0004"
+ },
+ {
+  "query": "How many GPU cores are specified for the processor?",
+  "expected_document_ids": [
+   "PSP-IP17-PRC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "human",
+  "query_type": "natural_language",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "processor",
+  "group": "human:processor",
+  "source_query_id": "Q005",
+  "split": "dev",
+  "query_id": "B0005"
+ },
+ {
+  "query": "How much battery capacity does the iPhone 17 have?",
+  "expected_document_ids": [
+   "PSP-IP17-BAT-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "human",
+  "query_type": "direct",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "battery",
+  "group": "human:battery",
+  "source_query_id": "Q006",
+  "split": "dev",
+  "query_id": "B0006"
+ },
+ {
+  "query": "What is the nominal battery capacity in mAh?",
+  "expected_document_ids": [
+   "PSP-IP17-BAT-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "human",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "battery",
+  "group": "human:battery",
+  "source_query_id": "Q007",
+  "split": "dev",
+  "query_id": "B0007"
+ },
+ {
+  "query": "Which battery chemistry is specified?",
+  "expected_document_ids": [
+   "PSP-IP17-BAT-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "human",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "battery",
+  "group": "human:battery",
+  "source_query_id": "Q008",
+  "split": "dev",
+  "query_id": "B0008"
+ },
+ {
+  "query": "How much power does wired charging support?",
+  "expected_document_ids": [
+   "PSP-IP17-BAT-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "human",
+  "query_type": "paraphrase",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "battery",
+  "group": "human:battery",
+  "source_query_id": "Q009",
+  "split": "dev",
+  "query_id": "B0009"
+ },
+ {
+  "query": "What is the iPhone 17 display refresh rate?",
+  "expected_document_ids": [
+   "PSP-IP17-DSP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "human",
+  "query_type": "direct",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "display",
+  "group": "human:display",
+  "source_query_id": "Q010",
+  "split": "test",
+  "query_id": "B0010"
+ },
+ {
+  "query": "How large is the OLED display?",
+  "expected_document_ids": [
+   "PSP-IP17-DSP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "human",
+  "query_type": "paraphrase",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "display",
+  "group": "human:display",
+  "source_query_id": "Q011",
+  "split": "test",
+  "query_id": "B0011"
+ },
+ {
+  "query": "What resolution does the display have?",
+  "expected_document_ids": [
+   "PSP-IP17-DSP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "human",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "display",
+  "group": "human:display",
+  "source_query_id": "Q012",
+  "split": "test",
+  "query_id": "B0012"
+ },
+ {
+  "query": "What is the peak brightness of the display?",
+  "expected_document_ids": [
+   "PSP-IP17-DSP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "human",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "display",
+  "group": "human:display",
+  "source_query_id": "Q013",
+  "split": "test",
+  "query_id": "B0013"
+ },
+ {
+  "query": "How much memory does the iPhone 17 have?",
+  "expected_document_ids": [
+   "PSP-IP17-MEM-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "human",
+  "query_type": "direct",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "memory",
+  "group": "human:memory",
+  "source_query_id": "Q014",
+  "split": "val",
+  "query_id": "B0014"
+ },
+ {
+  "query": "What type of memory is used?",
+  "expected_document_ids": [
+   "PSP-IP17-MEM-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "human",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "memory",
+  "group": "human:memory",
+  "source_query_id": "Q015",
+  "split": "val",
+  "query_id": "B0015"
+ },
+ {
+  "query": "What camera resolution is specified for the main camera?",
+  "expected_document_ids": [
+   "PSP-IP17-CAM-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "human",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "camera",
+  "group": "human:camera",
+  "source_query_id": "Q016",
+  "split": "test",
+  "query_id": "B0016"
+ },
+ {
+  "query": "What Wi-Fi standard does the product support?",
+  "expected_document_ids": [
+   "PSP-IP17-CON-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "human",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "connectivity",
+  "group": "human:connectivity",
+  "source_query_id": "Q017",
+  "split": "val",
+  "query_id": "B0017"
+ },
+ {
+  "query": "What is checked during incoming quality inspection?",
+  "expected_document_ids": [
+   "INT-IP17-QAC-001",
+   "QIP-IP17-IQC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "human",
+  "query_type": "procedure",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "quality_assurance",
+  "group": "human:quality_assurance",
+  "label_note": "Incoming Component Inspection Procedure is also a valid answer.",
+  "source_query_id": "Q018",
+  "split": "dev",
+  "query_id": "B0018"
+ },
+ {
+  "query": "What AQL requirement is used for incoming inspection?",
+  "expected_document_ids": [
+   "INT-IP17-QAC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "human",
+  "query_type": "technical",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "quality_assurance",
+  "group": "human:quality_assurance",
+  "source_query_id": "Q019",
+  "split": "dev",
+  "query_id": "B0019"
+ },
+ {
+  "query": "What defect allowance is specified by QA/QC?",
+  "expected_document_ids": [
+   "INT-IP17-QAC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "human",
+  "query_type": "department_specific",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "quality_assurance",
+  "group": "human:quality_assurance",
+  "source_query_id": "Q020",
+  "split": "dev",
+  "query_id": "B0020"
+ },
+ {
+  "query": "What activities are handled by the manufacturing department?",
+  "expected_document_ids": [
+   "INT-IP17-MFG-001",
+   "INT-IP17-MFG-002",
+   "INT-IP17-MFG-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "human",
+  "query_type": "department_specific",
+  "ambiguity": "multi_gold",
+  "n_gold": 3,
+  "topic": "assembly_production",
+  "group": "human:assembly_production",
+  "source_query_id": "Q021",
+  "split": "val",
+  "query_id": "B0021"
+ },
+ {
+  "query": "What procedure governs manufacturing operations?",
+  "expected_document_ids": [
+   "INT-IP17-MFG-003",
+   "MFG-IP17-ASM-001",
+   "MFG-IP17-ASM-002",
+   "MFG-IP17-IN-001",
+   "MFG-IP17-IN-002",
+   "MFG-IP17-LS-001",
+   "MFG-IP17-LS-002",
+   "MFG-IP17-PC-001",
+   "MFG-IP17-PC-002",
+   "MFG-IP17-RW-001",
+   "MFG-IP17-RW-002",
+   "MFG-IP17-WS-001",
+   "MFG-IP17-WS-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "human",
+  "query_type": "procedure",
+  "ambiguity": "diffuse",
+  "n_gold": 13,
+  "topic": "assembly_production",
+  "group": "human:assembly_production",
+  "label_note": "Many manufacturing procedures qualify; query is diffuse.",
+  "source_query_id": "Q022",
+  "split": "val",
+  "query_id": "B0022"
+ },
+ {
+  "query": "What is the procurement process for suppliers?",
+  "expected_document_ids": [
+   "INT-IP17-PRC-001",
+   "INT-IP17-PRC-002",
+   "INT-IP17-PRC-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "human",
+  "query_type": "department_specific",
+  "ambiguity": "multi_gold",
+  "n_gold": 3,
+  "topic": "supplier_procurement",
+  "group": "human:supplier_procurement",
+  "source_query_id": "Q023",
+  "split": "test",
+  "query_id": "B0023"
+ },
+ {
+  "query": "How is a supplier qualified?",
+  "expected_document_ids": [
+   "PROC-IP17-SUP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "human",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_procurement",
+  "group": "human:supplier_procurement",
+  "label_note": "INT-IP17-PRC-001 has no qualification content; Supplier Qualification Procedure is the answer.",
+  "source_query_id": "Q024",
+  "split": "test",
+  "query_id": "B0024"
+ },
+ {
+  "query": "What does the quality management policy cover?",
+  "expected_document_ids": [
+   "POL-IP17-QA-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "human",
+  "query_type": "policy",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "quality",
+  "group": "human:quality",
+  "source_query_id": "Q025",
+  "split": "dev",
+  "query_id": "B0025"
+ },
+ {
+  "query": "What controls are defined for manufacturing processes?",
+  "expected_document_ids": [
+   "POL-IP17-MFG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "human",
+  "query_type": "policy",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "manufacturing",
+  "group": "human:manufacturing",
+  "source_query_id": "Q026",
+  "split": "dev",
+  "query_id": "B0026"
+ },
+ {
+  "query": "What is the policy for engineering changes?",
+  "expected_document_ids": [
+   "POL-IP17-EC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "human",
+  "query_type": "policy",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "engineering_change",
+  "group": "human:engineering_change",
+  "source_query_id": "Q027",
+  "split": "dev",
+  "query_id": "B0027"
+ },
+ {
+  "query": "How are controlled documents managed?",
+  "expected_document_ids": [
+   "POL-IP17-DOC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "human",
+  "query_type": "policy",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "document_control",
+  "group": "human:document_control",
+  "source_query_id": "Q028",
+  "split": "dev",
+  "query_id": "B0028"
+ },
+ {
+  "query": "What is the procedure for engineering change requests?",
+  "expected_document_ids": [
+   "ENG-IP17-EC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "human",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "engineering_change",
+  "group": "human:engineering_change",
+  "source_query_id": "Q029",
+  "split": "dev",
+  "query_id": "B0029"
+ },
+ {
+  "query": "How are suppliers qualified before onboarding?",
+  "expected_document_ids": [
+   "PROC-IP17-SUP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "human",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_onboarding",
+  "group": "human:supplier_onboarding",
+  "source_query_id": "Q030",
+  "split": "val",
+  "query_id": "B0030"
+ },
+ {
+  "query": "What procedure is used for incoming material acceptance?",
+  "expected_document_ids": [
+   "PROC-IP17-MAT-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "human",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "incoming_material",
+  "group": "human:incoming_material",
+  "source_query_id": "Q031",
+  "split": "val",
+  "query_id": "B0031"
+ },
+ {
+  "query": "How is product traceability maintained?",
+  "expected_document_ids": [
+   "CMP-IP17-TRC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "human",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "traceability",
+  "group": "human:traceability",
+  "source_query_id": "Q032",
+  "split": "dev",
+  "query_id": "B0032"
+ },
+ {
+  "query": "What is the internal audit procedure?",
+  "expected_document_ids": [
+   "CMP-IP17-AUD-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "human",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "audit",
+  "group": "human:audit",
+  "source_query_id": "Q033",
+  "split": "test",
+  "query_id": "B0033"
+ },
+ {
+  "query": "How are engineering requirements managed?",
+  "expected_document_ids": [
+   "ENG-IP17-REQ-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "human",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "requirements",
+  "group": "human:requirements",
+  "source_query_id": "Q034",
+  "split": "test",
+  "query_id": "B0034"
+ },
+ {
+  "query": "How is design review performed?",
+  "expected_document_ids": [
+   "ENG-IP17-DR-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "human",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "design_review",
+  "group": "human:design_review",
+  "source_query_id": "Q035",
+  "split": "test",
+  "query_id": "B0035"
+ },
+ {
+  "query": "In the external reference document, what value is reported for traceability requirement?",
+  "expected_document_ids": [
+   "EXT-IP17-APL-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "customer_requirements",
+  "group": "EXT-IP17-APL",
+  "split": "test",
+  "query_id": "B0036"
+ },
+ {
+  "query": "According to the external reference document, what is the recorded value of requirement revision?",
+  "expected_document_ids": [
+   "EXT-IP17-APL-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "customer_requirements",
+  "group": "EXT-IP17-APL",
+  "split": "test",
+  "query_id": "B0037"
+ },
+ {
+  "query": "What value does the iPhone 17 external review report give for documentation issue?",
+  "expected_document_ids": [
+   "EXT-IP17-APL-002",
+   "EXT-IP17-LAB-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "customer_requirements",
+  "group": "EXT-IP17-APL",
+  "split": "test",
+  "query_id": "B0038"
+ },
+ {
+  "query": "In the external review report, what value is reported for clarifications required?",
+  "expected_document_ids": [
+   "EXT-IP17-APL-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "customer_requirements",
+  "group": "EXT-IP17-APL",
+  "split": "test",
+  "query_id": "B0039"
+ },
+ {
+  "query": "According to the external review report, what is the recorded value of requirements reviewed?",
+  "expected_document_ids": [
+   "EXT-IP17-APL-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "customer_requirements",
+  "group": "EXT-IP17-APL",
+  "split": "test",
+  "query_id": "B0040"
+ },
+ {
+  "query": "What value does the iPhone 17 external reference document give for testing category?",
+  "expected_document_ids": [
+   "EXT-IP17-LAB-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "certification_testing",
+  "group": "EXT-IP17-LAB",
+  "split": "test",
+  "query_id": "B0041"
+ },
+ {
+  "query": "In the external reference document, what value is reported for evidence retention?",
+  "expected_document_ids": [
+   "EXT-IP17-LAB-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "certification_testing",
+  "group": "EXT-IP17-LAB",
+  "split": "test",
+  "query_id": "B0042"
+ },
+ {
+  "query": "According to the external review report, what is the recorded value of samples failed?",
+  "expected_document_ids": [
+   "EXT-IP17-LAB-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "certification_testing",
+  "group": "EXT-IP17-LAB",
+  "split": "test",
+  "query_id": "B0043"
+ },
+ {
+  "query": "In the external review report, what value is reported for safety test?",
+  "expected_document_ids": [
+   "EXT-IP17-LAB-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "certification_testing",
+  "group": "EXT-IP17-LAB",
+  "split": "test",
+  "query_id": "B0044"
+ },
+ {
+  "query": "According to the external reference document, what is the recorded value of review cycle?",
+  "expected_document_ids": [
+   "EXT-IP17-LOG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "logistics",
+  "group": "EXT-IP17-LOG",
+  "split": "dev",
+  "query_id": "B0045"
+ },
+ {
+  "query": "What value does the iPhone 17 external reference document give for damage threshold?",
+  "expected_document_ids": [
+   "EXT-IP17-LOG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "logistics",
+  "group": "EXT-IP17-LOG",
+  "split": "dev",
+  "query_id": "B0046"
+ },
+ {
+  "query": "In the external review report, what value is reported for shipments reviewed?",
+  "expected_document_ids": [
+   "EXT-IP17-LOG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "logistics",
+  "group": "EXT-IP17-LOG",
+  "split": "dev",
+  "query_id": "B0047"
+ },
+ {
+  "query": "According to the external review report, what is the recorded value of carrier delay?",
+  "expected_document_ids": [
+   "EXT-IP17-LOG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "logistics",
+  "group": "EXT-IP17-LOG",
+  "split": "dev",
+  "query_id": "B0048"
+ },
+ {
+  "query": "What value does the iPhone 17 external review report give for on-time rate?",
+  "expected_document_ids": [
+   "EXT-IP17-LOG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "logistics",
+  "group": "EXT-IP17-LOG",
+  "split": "dev",
+  "query_id": "B0049"
+ },
+ {
+  "query": "In the external reference document, what value is reported for compliance area?",
+  "expected_document_ids": [
+   "EXT-IP17-REG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "regulatory_requirements",
+  "group": "EXT-IP17-REG",
+  "split": "dev",
+  "query_id": "B0050"
+ },
+ {
+  "query": "According to the external reference document, what is the recorded value of review frequency?",
+  "expected_document_ids": [
+   "EXT-IP17-REG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "regulatory_requirements",
+  "group": "EXT-IP17-REG",
+  "split": "dev",
+  "query_id": "B0051"
+ },
+ {
+  "query": "What value does the iPhone 17 external review report give for approval mismatch?",
+  "expected_document_ids": [
+   "EXT-IP17-REG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "regulatory_requirements",
+  "group": "EXT-IP17-REG",
+  "split": "dev",
+  "query_id": "B0052"
+ },
+ {
+  "query": "In the external review report, what value is reported for records reviewed?",
+  "expected_document_ids": [
+   "EXT-IP17-REG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "regulatory_requirements",
+  "group": "EXT-IP17-REG",
+  "split": "dev",
+  "query_id": "B0053"
+ },
+ {
+  "query": "According to the external review report, what is the recorded value of traceability gap?",
+  "expected_document_ids": [
+   "EXT-IP17-REG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "regulatory_requirements",
+  "group": "EXT-IP17-REG",
+  "split": "dev",
+  "query_id": "B0054"
+ },
+ {
+  "query": "What value does the iPhone 17 external reference document give for reference revision?",
+  "expected_document_ids": [
+   "EXT-IP17-STD-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "industry_standards",
+  "group": "EXT-IP17-STD",
+  "split": "val",
+  "query_id": "B0055"
+ },
+ {
+  "query": "In the external reference document, what value is reported for standards category?",
+  "expected_document_ids": [
+   "EXT-IP17-STD-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "industry_standards",
+  "group": "EXT-IP17-STD",
+  "split": "val",
+  "query_id": "B0056"
+ },
+ {
+  "query": "According to the external review report, what is the recorded value of clauses reviewed?",
+  "expected_document_ids": [
+   "EXT-IP17-STD-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "industry_standards",
+  "group": "EXT-IP17-STD",
+  "split": "val",
+  "query_id": "B0057"
+ },
+ {
+  "query": "What value does the iPhone 17 external review report give for conformance rate?",
+  "expected_document_ids": [
+   "EXT-IP17-STD-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "industry_standards",
+  "group": "EXT-IP17-STD",
+  "split": "val",
+  "query_id": "B0058"
+ },
+ {
+  "query": "In the external reference document, what value is reported for supplier category?",
+  "expected_document_ids": [
+   "EXT-IP17-SUP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_components",
+  "group": "EXT-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0059"
+ },
+ {
+  "query": "According to the external reference document, what is the recorded value of approved supplier lots?",
+  "expected_document_ids": [
+   "EXT-IP17-SUP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_components",
+  "group": "EXT-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0060"
+ },
+ {
+  "query": "What value does the iPhone 17 external review report give for packaging damage?",
+  "expected_document_ids": [
+   "EXT-IP17-SUP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_components",
+  "group": "EXT-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0061"
+ },
+ {
+  "query": "In the external review report, what value is reported for lots received?",
+  "expected_document_ids": [
+   "EXT-IP17-SUP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_components",
+  "group": "EXT-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0062"
+ },
+ {
+  "query": "According to the external review report, what is the recorded value of lots rejected?",
+  "expected_document_ids": [
+   "EXT-IP17-SUP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_components",
+  "group": "EXT-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0063"
+ },
+ {
+  "query": "What value does the iPhone 17 compliance reference specification give for audit preparation lead time?",
+  "expected_document_ids": [
+   "INT-IP17-CMP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "regulatory_compliance",
+  "group": "INT-IP17-CMP",
+  "split": "dev",
+  "query_id": "B0064"
+ },
+ {
+  "query": "In the compliance reference specification, what value is reported for open critical findings target?",
+  "expected_document_ids": [
+   "INT-IP17-CMP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "regulatory_compliance",
+  "group": "INT-IP17-CMP",
+  "split": "dev",
+  "query_id": "B0065"
+ },
+ {
+  "query": "According to the compliance operational report, what is the recorded value of records requiring correction?",
+  "expected_document_ids": [
+   "INT-IP17-CMP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "regulatory_compliance",
+  "group": "INT-IP17-CMP",
+  "split": "dev",
+  "query_id": "B0066"
+ },
+ {
+  "query": "What value does the iPhone 17 compliance operational report give for records compliant?",
+  "expected_document_ids": [
+   "INT-IP17-CMP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "regulatory_compliance",
+  "group": "INT-IP17-CMP",
+  "split": "dev",
+  "query_id": "B0067"
+ },
+ {
+  "query": "In the compliance operational report, what value is reported for records reviewed?",
+  "expected_document_ids": [
+   "INT-IP17-CMP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "regulatory_compliance",
+  "group": "INT-IP17-CMP",
+  "split": "dev",
+  "query_id": "B0068"
+ },
+ {
+  "query": "According to the design engineering reference specification, what is the recorded value of camera alignment tolerance?",
+  "expected_document_ids": [
+   "INT-IP17-DSE-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "mechanical_design",
+  "group": "INT-IP17-DSE",
+  "split": "test",
+  "query_id": "B0069"
+ },
+ {
+  "query": "What value does the iPhone 17 design engineering reference specification give for connector clearance?",
+  "expected_document_ids": [
+   "INT-IP17-DSE-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "mechanical_design",
+  "group": "INT-IP17-DSE",
+  "split": "test",
+  "query_id": "B0070"
+ },
+ {
+  "query": "In the design engineering operational report, what value is reported for assemblies inspected?",
+  "expected_document_ids": [
+   "INT-IP17-DSE-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "mechanical_design",
+  "group": "INT-IP17-DSE",
+  "split": "test",
+  "query_id": "B0071"
+ },
+ {
+  "query": "According to the design engineering operational report, what is the recorded value of dimensional deviation?",
+  "expected_document_ids": [
+   "INT-IP17-DSE-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "mechanical_design",
+  "group": "INT-IP17-DSE",
+  "split": "test",
+  "query_id": "B0072"
+ },
+ {
+  "query": "What value does the iPhone 17 design engineering operational report give for surface interference?",
+  "expected_document_ids": [
+   "INT-IP17-DSE-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "mechanical_design",
+  "group": "INT-IP17-DSE",
+  "split": "test",
+  "query_id": "B0073"
+ },
+ {
+  "query": "In the industrial engineering reference specification, what value is reported for line study interval?",
+  "expected_document_ids": [
+   "INT-IP17-IEG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "process_optimization",
+  "group": "INT-IP17-IEG",
+  "split": "test",
+  "query_id": "B0074"
+ },
+ {
+  "query": "According to the industrial engineering reference specification, what is the recorded value of maximum bottleneck allowance?",
+  "expected_document_ids": [
+   "INT-IP17-IEG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "process_optimization",
+  "group": "INT-IP17-IEG",
+  "split": "test",
+  "query_id": "B0075"
+ },
+ {
+  "query": "What value does the iPhone 17 industrial engineering operational report give for cycle-time deviation?",
+  "expected_document_ids": [
+   "INT-IP17-IEG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "process_optimization",
+  "group": "INT-IP17-IEG",
+  "split": "test",
+  "query_id": "B0076"
+ },
+ {
+  "query": "In the industrial engineering operational report, what value is reported for ergonomic issue?",
+  "expected_document_ids": [
+   "INT-IP17-IEG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "process_optimization",
+  "group": "INT-IP17-IEG",
+  "split": "test",
+  "query_id": "B0077"
+ },
+ {
+  "query": "According to the industrial engineering operational report, what is the recorded value of workstations studied?",
+  "expected_document_ids": [
+   "INT-IP17-IEG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "process_optimization",
+  "group": "INT-IP17-IEG",
+  "split": "test",
+  "query_id": "B0078"
+ },
+ {
+  "query": "What value does the iPhone 17 manufacturing reference specification give for line balancing interval?",
+  "expected_document_ids": [
+   "INT-IP17-MFG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "assembly_production",
+  "group": "INT-IP17-MFG",
+  "split": "test",
+  "query_id": "B0079"
+ },
+ {
+  "query": "In the manufacturing reference specification, what value is reported for target first-pass yield?",
+  "expected_document_ids": [
+   "INT-IP17-MFG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "assembly_production",
+  "group": "INT-IP17-MFG",
+  "split": "test",
+  "query_id": "B0080"
+ },
+ {
+  "query": "According to the manufacturing operational report, what is the recorded value of assembly error?",
+  "expected_document_ids": [
+   "INT-IP17-MFG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "assembly_production",
+  "group": "INT-IP17-MFG",
+  "split": "test",
+  "query_id": "B0081"
+ },
+ {
+  "query": "What value does the iPhone 17 manufacturing operational report give for functional failure?",
+  "expected_document_ids": [
+   "INT-IP17-MFG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "assembly_production",
+  "group": "INT-IP17-MFG",
+  "split": "test",
+  "query_id": "B0082"
+ },
+ {
+  "query": "In the manufacturing operational report, what value is reported for units rejected?",
+  "expected_document_ids": [
+   "INT-IP17-MFG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "assembly_production",
+  "group": "INT-IP17-MFG",
+  "split": "test",
+  "query_id": "B0083"
+ },
+ {
+  "query": "According to the packaging reference specification, what is the recorded value of drop-test height?",
+  "expected_document_ids": [
+   "INT-IP17-PKG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "packaging_operations",
+  "group": "INT-IP17-PKG",
+  "split": "val",
+  "query_id": "B0084"
+ },
+ {
+  "query": "What value does the iPhone 17 packaging reference specification give for packaging line rate?",
+  "expected_document_ids": [
+   "INT-IP17-PKG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "packaging_operations",
+  "group": "INT-IP17-PKG",
+  "split": "val",
+  "query_id": "B0085"
+ },
+ {
+  "query": "In the packaging operational report, what value is reported for seal defect?",
+  "expected_document_ids": [
+   "INT-IP17-PKG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "packaging_operations",
+  "group": "INT-IP17-PKG",
+  "split": "val",
+  "query_id": "B0086"
+ },
+ {
+  "query": "According to the packaging operational report, what is the recorded value of packages passed?",
+  "expected_document_ids": [
+   "INT-IP17-PKG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "packaging_operations",
+  "group": "INT-IP17-PKG",
+  "split": "val",
+  "query_id": "B0087"
+ },
+ {
+  "query": "What value does the iPhone 17 packaging operational report give for pass rate?",
+  "expected_document_ids": [
+   "INT-IP17-PKG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "packaging_operations",
+  "group": "INT-IP17-PKG",
+  "split": "val",
+  "query_id": "B0088"
+ },
+ {
+  "query": "In the procurement reference specification, what value is reported for purchase order lead-time target?",
+  "expected_document_ids": [
+   "INT-IP17-PRC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_procurement",
+  "group": "INT-IP17-PRC",
+  "split": "val",
+  "query_id": "B0089"
+ },
+ {
+  "query": "According to the procurement reference specification, what is the recorded value of incoming quality threshold?",
+  "expected_document_ids": [
+   "INT-IP17-PRC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_procurement",
+  "group": "INT-IP17-PRC",
+  "split": "val",
+  "query_id": "B0090"
+ },
+ {
+  "query": "What value does the iPhone 17 procurement operational report give for packaging damage?",
+  "expected_document_ids": [
+   "INT-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_procurement",
+  "group": "INT-IP17-PRC",
+  "split": "val",
+  "query_id": "B0091"
+ },
+ {
+  "query": "In the procurement operational report, what value is reported for quality deviation?",
+  "expected_document_ids": [
+   "INT-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_procurement",
+  "group": "INT-IP17-PRC",
+  "split": "val",
+  "query_id": "B0092"
+ },
+ {
+  "query": "According to the procurement operational report, what is the recorded value of dimensional issue?",
+  "expected_document_ids": [
+   "INT-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_procurement",
+  "group": "INT-IP17-PRC",
+  "split": "val",
+  "query_id": "B0093"
+ },
+ {
+  "query": "What value does the iPhone 17 QA/QC reference specification give for incoming inspection sampling?",
+  "expected_document_ids": [
+   "INT-IP17-QAC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "quality_assurance",
+  "group": "INT-IP17-QAC",
+  "split": "dev",
+  "query_id": "B0094"
+ },
+ {
+  "query": "In the QA/QC reference specification, what value is reported for minor defect threshold?",
+  "expected_document_ids": [
+   "INT-IP17-QAC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "quality_assurance",
+  "group": "INT-IP17-QAC",
+  "split": "dev",
+  "query_id": "B0095"
+ },
+ {
+  "query": "According to the QA/QC operational report, what is the recorded value of critical defect?",
+  "expected_document_ids": [
+   "INT-IP17-QAC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "quality_assurance",
+  "group": "INT-IP17-QAC",
+  "split": "dev",
+  "query_id": "B0096"
+ },
+ {
+  "query": "What value does the iPhone 17 QA/QC operational report give for documentation mismatch?",
+  "expected_document_ids": [
+   "INT-IP17-QAC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "quality_assurance",
+  "group": "INT-IP17-QAC",
+  "split": "dev",
+  "query_id": "B0097"
+ },
+ {
+  "query": "In the QA/QC operational report, what value is reported for minor defect?",
+  "expected_document_ids": [
+   "INT-IP17-QAC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "quality_assurance",
+  "group": "INT-IP17-QAC",
+  "split": "dev",
+  "query_id": "B0098"
+ },
+ {
+  "query": "According to the research development reference specification, what is the recorded value of prototype yield target?",
+  "expected_document_ids": [
+   "INT-IP17-RND-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "product_development",
+  "group": "INT-IP17-RND",
+  "split": "dev",
+  "query_id": "B0099"
+ },
+ {
+  "query": "What value does the iPhone 17 research development reference specification give for prototype builds?",
+  "expected_document_ids": [
+   "INT-IP17-RND-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "product_development",
+  "group": "INT-IP17-RND",
+  "split": "dev",
+  "query_id": "B0100"
+ },
+ {
+  "query": "In the research development operational report, what value is reported for thermal behavior?",
+  "expected_document_ids": [
+   "INT-IP17-RND-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "product_development",
+  "group": "INT-IP17-RND",
+  "split": "dev",
+  "query_id": "B0101"
+ },
+ {
+  "query": "According to the research development operational report, what is the recorded value of prototype units?",
+  "expected_document_ids": [
+   "INT-IP17-RND-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "product_development",
+  "group": "INT-IP17-RND",
+  "split": "dev",
+  "query_id": "B0102"
+ },
+ {
+  "query": "What value does the iPhone 17 testing reference specification give for temperature range?",
+  "expected_document_ids": [
+   "INT-IP17-TST-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "product_validation",
+  "group": "INT-IP17-TST",
+  "split": "dev",
+  "query_id": "B0103"
+ },
+ {
+  "query": "In the testing reference specification, what value is reported for functional test coverage?",
+  "expected_document_ids": [
+   "INT-IP17-TST-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "product_validation",
+  "group": "INT-IP17-TST",
+  "split": "dev",
+  "query_id": "B0104"
+ },
+ {
+  "query": "According to the testing operational report, what is the recorded value of functional failure?",
+  "expected_document_ids": [
+   "INT-IP17-TST-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "product_validation",
+  "group": "INT-IP17-TST",
+  "split": "dev",
+  "query_id": "B0105"
+ },
+ {
+  "query": "What value does the iPhone 17 testing operational report give for environmental?",
+  "expected_document_ids": [
+   "INT-IP17-TST-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "product_validation",
+  "group": "INT-IP17-TST",
+  "split": "dev",
+  "query_id": "B0106"
+ },
+ {
+  "query": "In the testing operational report, what value is reported for passed?",
+  "expected_document_ids": [
+   "INT-IP17-TST-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "product_validation",
+  "group": "INT-IP17-TST",
+  "split": "dev",
+  "query_id": "B0107"
+ },
+ {
+  "query": "According to the battery specification, what is the recorded value of wired charging target?",
+  "expected_document_ids": [
+   "PSP-IP17-BAT-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "battery",
+  "group": "PSP-IP17-BAT",
+  "split": "test",
+  "query_id": "B0108"
+ },
+ {
+  "query": "What value does the iPhone 17 battery specification give for nominal capacity?",
+  "expected_document_ids": [
+   "PSP-IP17-BAT-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "battery",
+  "group": "PSP-IP17-BAT",
+  "split": "test",
+  "query_id": "B0109"
+ },
+ {
+  "query": "In the battery quality report, what value is reported for units failed?",
+  "expected_document_ids": [
+   "PSP-IP17-BAT-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "battery_quality",
+  "group": "PSP-IP17-BAT",
+  "split": "test",
+  "query_id": "B0110"
+ },
+ {
+  "query": "According to the battery quality report, what is the recorded value of units inspected?",
+  "expected_document_ids": [
+   "PSP-IP17-BAT-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "battery_quality",
+  "group": "PSP-IP17-BAT",
+  "split": "test",
+  "query_id": "B0111"
+ },
+ {
+  "query": "What value does the iPhone 17 battery quality report give for units passed?",
+  "expected_document_ids": [
+   "PSP-IP17-BAT-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "battery_quality",
+  "group": "PSP-IP17-BAT",
+  "split": "test",
+  "query_id": "B0112"
+ },
+ {
+  "query": "In the camera specification, what value is reported for ultra-wide camera?",
+  "expected_document_ids": [
+   "PSP-IP17-CAM-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "camera",
+  "group": "PSP-IP17-CAM",
+  "split": "dev",
+  "query_id": "B0113"
+ },
+ {
+  "query": "According to the camera specification, what is the recorded value of video resolution?",
+  "expected_document_ids": [
+   "PSP-IP17-CAM-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "camera",
+  "group": "PSP-IP17-CAM",
+  "split": "dev",
+  "query_id": "B0114"
+ },
+ {
+  "query": "What value does the iPhone 17 camera inspection report give for lens surface defect?",
+  "expected_document_ids": [
+   "PSP-IP17-CAM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "camera_quality",
+  "group": "PSP-IP17-CAM",
+  "split": "dev",
+  "query_id": "B0115"
+ },
+ {
+  "query": "In the camera inspection report, what value is reported for overall pass rate?",
+  "expected_document_ids": [
+   "PSP-IP17-CAM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "camera_quality",
+  "group": "PSP-IP17-CAM",
+  "split": "dev",
+  "query_id": "B0116"
+ },
+ {
+  "query": "According to the camera inspection report, what is the recorded value of focus accuracy?",
+  "expected_document_ids": [
+   "PSP-IP17-CAM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "camera_quality",
+  "group": "PSP-IP17-CAM",
+  "split": "dev",
+  "query_id": "B0117"
+ },
+ {
+  "query": "What value does the iPhone 17 connectivity specification give for wi-fi?",
+  "expected_document_ids": [
+   "PSP-IP17-CON-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "connectivity",
+  "group": "PSP-IP17-CON",
+  "split": "val",
+  "query_id": "B0118"
+ },
+ {
+  "query": "In the connectivity specification, what value is reported for nfc?",
+  "expected_document_ids": [
+   "PSP-IP17-CON-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "connectivity",
+  "group": "PSP-IP17-CON",
+  "split": "val",
+  "query_id": "B0119"
+ },
+ {
+  "query": "According to the connectivity validation report, what is the recorded value of units failed?",
+  "expected_document_ids": [
+   "PSP-IP17-CON-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "connectivity_validation",
+  "group": "PSP-IP17-CON",
+  "split": "val",
+  "query_id": "B0120"
+ },
+ {
+  "query": "What value does the iPhone 17 connectivity validation report give for units passed?",
+  "expected_document_ids": [
+   "PSP-IP17-CON-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "connectivity_validation",
+  "group": "PSP-IP17-CON",
+  "split": "val",
+  "query_id": "B0121"
+ },
+ {
+  "query": "In the connectivity validation report, what value is reported for units tested?",
+  "expected_document_ids": [
+   "PSP-IP17-CON-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "connectivity_validation",
+  "group": "PSP-IP17-CON",
+  "split": "val",
+  "query_id": "B0122"
+ },
+ {
+  "query": "According to the design specification, what is the recorded value of color variants?",
+  "expected_document_ids": [
+   "PSP-IP17-DES-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "design",
+  "group": "PSP-IP17-DES",
+  "split": "dev",
+  "query_id": "B0123"
+ },
+ {
+  "query": "What value does the iPhone 17 design specification give for target mass?",
+  "expected_document_ids": [
+   "PSP-IP17-DES-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "design",
+  "group": "PSP-IP17-DES",
+  "split": "dev",
+  "query_id": "B0124"
+ },
+ {
+  "query": "In the design inspection report, what value is reported for overall pass rate?",
+  "expected_document_ids": [
+   "PSP-IP17-DES-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "design_quality",
+  "group": "PSP-IP17-DES",
+  "split": "dev",
+  "query_id": "B0125"
+ },
+ {
+  "query": "According to the design inspection report, what is the recorded value of camera housing alignment?",
+  "expected_document_ids": [
+   "PSP-IP17-DES-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "design_quality",
+  "group": "PSP-IP17-DES",
+  "split": "dev",
+  "query_id": "B0126"
+ },
+ {
+  "query": "What value does the iPhone 17 design inspection report give for frame dimensional deviation?",
+  "expected_document_ids": [
+   "PSP-IP17-DES-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "design_quality",
+  "group": "PSP-IP17-DES",
+  "split": "dev",
+  "query_id": "B0127"
+ },
+ {
+  "query": "In the display specification, what value is reported for refresh rate?",
+  "expected_document_ids": [
+   "PSP-IP17-DSP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "display",
+  "group": "PSP-IP17-DSP",
+  "split": "test",
+  "query_id": "B0128"
+ },
+ {
+  "query": "According to the display specification, what is the recorded value of peak brightness?",
+  "expected_document_ids": [
+   "PSP-IP17-DSP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "display",
+  "group": "PSP-IP17-DSP",
+  "split": "test",
+  "query_id": "B0129"
+ },
+ {
+  "query": "What value does the iPhone 17 display inspection report give for brightness uniformity?",
+  "expected_document_ids": [
+   "PSP-IP17-DSP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "display_quality",
+  "group": "PSP-IP17-DSP",
+  "split": "test",
+  "query_id": "B0130"
+ },
+ {
+  "query": "In the display inspection report, what value is reported for dead-pixel detection?",
+  "expected_document_ids": [
+   "PSP-IP17-DSP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "display_quality",
+  "group": "PSP-IP17-DSP",
+  "split": "test",
+  "query_id": "B0131"
+ },
+ {
+  "query": "According to the display inspection report, what is the recorded value of units failed?",
+  "expected_document_ids": [
+   "PSP-IP17-DSP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "display_quality",
+  "group": "PSP-IP17-DSP",
+  "split": "test",
+  "query_id": "B0132"
+ },
+ {
+  "query": "What value does the iPhone 17 memory specification give for memory package?",
+  "expected_document_ids": [
+   "PSP-IP17-MEM-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "memory",
+  "group": "PSP-IP17-MEM",
+  "split": "dev",
+  "query_id": "B0133"
+ },
+ {
+  "query": "In the memory specification, what value is reported for memory channels?",
+  "expected_document_ids": [
+   "PSP-IP17-MEM-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "memory",
+  "group": "PSP-IP17-MEM",
+  "split": "dev",
+  "query_id": "B0134"
+ },
+ {
+  "query": "According to the memory validation report, what is the recorded value of overall pass rate?",
+  "expected_document_ids": [
+   "PSP-IP17-MEM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "memory_validation",
+  "group": "PSP-IP17-MEM",
+  "split": "dev",
+  "query_id": "B0135"
+ },
+ {
+  "query": "What value does the iPhone 17 memory validation report give for units tested?",
+  "expected_document_ids": [
+   "PSP-IP17-MEM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "memory_validation",
+  "group": "PSP-IP17-MEM",
+  "split": "dev",
+  "query_id": "B0136"
+ },
+ {
+  "query": "In the memory validation report, what value is reported for memory initialization?",
+  "expected_document_ids": [
+   "PSP-IP17-MEM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "memory_validation",
+  "group": "PSP-IP17-MEM",
+  "split": "dev",
+  "query_id": "B0137"
+ },
+ {
+  "query": "According to the processor specification, what is the recorded value of process node?",
+  "expected_document_ids": [
+   "PSP-IP17-PRC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "processor",
+  "group": "PSP-IP17-PRC",
+  "split": "dev",
+  "query_id": "B0138"
+ },
+ {
+  "query": "What value does the iPhone 17 processor specification give for nominal peak cpu frequency?",
+  "expected_document_ids": [
+   "PSP-IP17-PRC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "processor",
+  "group": "PSP-IP17-PRC",
+  "split": "dev",
+  "query_id": "B0139"
+ },
+ {
+  "query": "In the processor validation report, what value is reported for compute stability failure?",
+  "expected_document_ids": [
+   "PSP-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "processor_validation",
+  "group": "PSP-IP17-PRC",
+  "split": "dev",
+  "query_id": "B0140"
+ },
+ {
+  "query": "According to the processor validation report, what is the recorded value of power-state transition failure?",
+  "expected_document_ids": [
+   "PSP-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "processor_validation",
+  "group": "PSP-IP17-PRC",
+  "split": "dev",
+  "query_id": "B0141"
+ },
+ {
+  "query": "What value does the iPhone 17 processor validation report give for boot sequence failure?",
+  "expected_document_ids": [
+   "PSP-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_scoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "processor_validation",
+  "group": "PSP-IP17-PRC",
+  "split": "dev",
+  "query_id": "B0142"
+ },
+ {
+  "query": "What value is reported for carrier delay?",
+  "expected_document_ids": [
+   "EXT-IP17-LOG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "EXT-IP17-LOG",
+  "split": "dev",
+  "query_id": "B0143"
+ },
+ {
+  "query": "Which value is given for usb data transfer for the iPhone 17?",
+  "expected_document_ids": [
+   "PSP-IP17-CON-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-CON",
+  "split": "val",
+  "query_id": "B0144"
+ },
+ {
+  "query": "What value is reported for wi-fi?",
+  "expected_document_ids": [
+   "PSP-IP17-CON-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-CON",
+  "split": "val",
+  "query_id": "B0145"
+ },
+ {
+  "query": "Which value is given for validation stage for the iPhone 17?",
+  "expected_document_ids": [
+   "INT-IP17-RND-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-RND",
+  "split": "dev",
+  "query_id": "B0146"
+ },
+ {
+  "query": "What value is reported for functional test coverage?",
+  "expected_document_ids": [
+   "INT-IP17-TST-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-TST",
+  "split": "dev",
+  "query_id": "B0147"
+ },
+ {
+  "query": "Which value is given for passed for the iPhone 17?",
+  "expected_document_ids": [
+   "INT-IP17-TST-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-TST",
+  "split": "dev",
+  "query_id": "B0148"
+ },
+ {
+  "query": "What value is reported for minor defect?",
+  "expected_document_ids": [
+   "INT-IP17-QAC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-QAC",
+  "split": "dev",
+  "query_id": "B0149"
+ },
+ {
+  "query": "Which value is given for display type for the iPhone 17?",
+  "expected_document_ids": [
+   "PSP-IP17-DSP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-DSP",
+  "split": "test",
+  "query_id": "B0150"
+ },
+ {
+  "query": "What value is reported for safety test?",
+  "expected_document_ids": [
+   "EXT-IP17-LAB-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "EXT-IP17-LAB",
+  "split": "test",
+  "query_id": "B0151"
+ },
+ {
+  "query": "Which value is given for failed for the iPhone 17?",
+  "expected_document_ids": [
+   "INT-IP17-TST-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-TST",
+  "split": "dev",
+  "query_id": "B0152"
+ },
+ {
+  "query": "What value is reported for major defect?",
+  "expected_document_ids": [
+   "INT-IP17-QAC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-QAC",
+  "split": "dev",
+  "query_id": "B0153"
+ },
+ {
+  "query": "Which value is given for evidence gap for the iPhone 17?",
+  "expected_document_ids": [
+   "EXT-IP17-STD-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "EXT-IP17-STD",
+  "split": "val",
+  "query_id": "B0154"
+ },
+ {
+  "query": "What value is reported for approved supplier lots?",
+  "expected_document_ids": [
+   "EXT-IP17-SUP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "EXT-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0155"
+ },
+ {
+  "query": "Which value is given for front camera for the iPhone 17?",
+  "expected_document_ids": [
+   "PSP-IP17-CAM-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-CAM",
+  "split": "dev",
+  "query_id": "B0156"
+ },
+ {
+  "query": "What value is reported for dead-pixel detection?",
+  "expected_document_ids": [
+   "PSP-IP17-DSP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-DSP",
+  "split": "test",
+  "query_id": "B0157"
+ },
+ {
+  "query": "Which value is given for brightness uniformity for the iPhone 17?",
+  "expected_document_ids": [
+   "PSP-IP17-DSP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-DSP",
+  "split": "test",
+  "query_id": "B0158"
+ },
+ {
+  "query": "What value is reported for quality target?",
+  "expected_document_ids": [
+   "EXT-IP17-APL-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "EXT-IP17-APL",
+  "split": "test",
+  "query_id": "B0159"
+ },
+ {
+  "query": "Which value is given for purchase order lead-time target for the iPhone 17?",
+  "expected_document_ids": [
+   "INT-IP17-PRC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-PRC",
+  "split": "val",
+  "query_id": "B0160"
+ },
+ {
+  "query": "What value is reported for operator imbalance?",
+  "expected_document_ids": [
+   "INT-IP17-IEG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-IEG",
+  "split": "test",
+  "query_id": "B0161"
+ },
+ {
+  "query": "Which value is given for standards category for the iPhone 17?",
+  "expected_document_ids": [
+   "EXT-IP17-STD-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "EXT-IP17-STD",
+  "split": "val",
+  "query_id": "B0162"
+ },
+ {
+  "query": "What value is reported for peak brightness?",
+  "expected_document_ids": [
+   "PSP-IP17-DSP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-DSP",
+  "split": "test",
+  "query_id": "B0163"
+ },
+ {
+  "query": "Which value is given for prototype builds for the iPhone 17?",
+  "expected_document_ids": [
+   "INT-IP17-RND-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-RND",
+  "split": "dev",
+  "query_id": "B0164"
+ },
+ {
+  "query": "What value is reported for frame thickness?",
+  "expected_document_ids": [
+   "PSP-IP17-DES-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-DES",
+  "split": "dev",
+  "query_id": "B0165"
+ },
+ {
+  "query": "Which value is given for nfc for the iPhone 17?",
+  "expected_document_ids": [
+   "PSP-IP17-CON-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-CON",
+  "split": "val",
+  "query_id": "B0166"
+ },
+ {
+  "query": "What value is reported for requirement revision?",
+  "expected_document_ids": [
+   "EXT-IP17-APL-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "EXT-IP17-APL",
+  "split": "test",
+  "query_id": "B0167"
+ },
+ {
+  "query": "Which value is given for package type for the iPhone 17?",
+  "expected_document_ids": [
+   "INT-IP17-PKG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-PKG",
+  "split": "val",
+  "query_id": "B0168"
+ },
+ {
+  "query": "What value is reported for seal defect?",
+  "expected_document_ids": [
+   "INT-IP17-PKG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-PKG",
+  "split": "val",
+  "query_id": "B0169"
+ },
+ {
+  "query": "Which value is given for lens surface defect for the iPhone 17?",
+  "expected_document_ids": [
+   "PSP-IP17-CAM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-CAM",
+  "split": "dev",
+  "query_id": "B0170"
+ },
+ {
+  "query": "What value is reported for assembly error?",
+  "expected_document_ids": [
+   "INT-IP17-MFG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-MFG",
+  "split": "test",
+  "query_id": "B0171"
+ },
+ {
+  "query": "Which value is given for design review gates for the iPhone 17?",
+  "expected_document_ids": [
+   "INT-IP17-RND-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-RND",
+  "split": "dev",
+  "query_id": "B0172"
+ },
+ {
+  "query": "What value is reported for missing revision?",
+  "expected_document_ids": [
+   "EXT-IP17-REG-002",
+   "INT-IP17-CMP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "EXT-IP17-REG",
+  "split": "dev",
+  "query_id": "B0173"
+ },
+ {
+  "query": "Which value is given for pass rate for the iPhone 17?",
+  "expected_document_ids": [
+   "EXT-IP17-LAB-002",
+   "INT-IP17-DSE-002",
+   "INT-IP17-PKG-002",
+   "INT-IP17-TST-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 4,
+  "topic": "",
+  "group": "EXT-IP17-LAB",
+  "split": "test",
+  "query_id": "B0174"
+ },
+ {
+  "query": "What value is reported for lots rejected?",
+  "expected_document_ids": [
+   "EXT-IP17-SUP-002",
+   "INT-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "EXT-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0175"
+ },
+ {
+  "query": "Which value is given for compliance rate for the iPhone 17?",
+  "expected_document_ids": [
+   "EXT-IP17-REG-002",
+   "INT-IP17-CMP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "EXT-IP17-REG",
+  "split": "dev",
+  "query_id": "B0176"
+ },
+ {
+  "query": "What value is reported for traceability gap?",
+  "expected_document_ids": [
+   "EXT-IP17-REG-002",
+   "INT-IP17-CMP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "EXT-IP17-REG",
+  "split": "dev",
+  "query_id": "B0177"
+ },
+ {
+  "query": "Which value is given for first-pass yield for the iPhone 17?",
+  "expected_document_ids": [
+   "INT-IP17-MFG-002",
+   "INT-IP17-RND-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "INT-IP17-MFG",
+  "split": "test",
+  "query_id": "B0178"
+ },
+ {
+  "query": "What value is reported for documentation mismatch?",
+  "expected_document_ids": [
+   "EXT-IP17-SUP-002",
+   "INT-IP17-QAC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "EXT-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0179"
+ },
+ {
+  "query": "Which value is given for units failed for the iPhone 17?",
+  "expected_document_ids": [
+   "INT-IP17-QAC-002",
+   "PSP-IP17-BAT-002",
+   "PSP-IP17-CAM-002",
+   "PSP-IP17-CON-002",
+   "PSP-IP17-DES-002",
+   "PSP-IP17-DSP-002",
+   "PSP-IP17-MEM-002",
+   "PSP-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 8,
+  "topic": "",
+  "group": "INT-IP17-QAC",
+  "split": "dev",
+  "query_id": "B0180"
+ },
+ {
+  "query": "What value is reported for traceability coverage?",
+  "expected_document_ids": [
+   "EXT-IP17-SUP-001",
+   "INT-IP17-CMP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "EXT-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0181"
+ },
+ {
+  "query": "Which value is given for acceptance rate for the iPhone 17?",
+  "expected_document_ids": [
+   "EXT-IP17-APL-002",
+   "EXT-IP17-SUP-002",
+   "INT-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 3,
+  "topic": "",
+  "group": "EXT-IP17-APL",
+  "split": "test",
+  "query_id": "B0182"
+ },
+ {
+  "query": "What value is reported for approval mismatch?",
+  "expected_document_ids": [
+   "EXT-IP17-REG-002",
+   "INT-IP17-CMP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "EXT-IP17-REG",
+  "split": "dev",
+  "query_id": "B0183"
+ },
+ {
+  "query": "Which value is given for units inspected for the iPhone 17?",
+  "expected_document_ids": [
+   "INT-IP17-QAC-002",
+   "PSP-IP17-BAT-002",
+   "PSP-IP17-CAM-002",
+   "PSP-IP17-DES-002",
+   "PSP-IP17-DSP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 5,
+  "topic": "",
+  "group": "INT-IP17-QAC",
+  "split": "dev",
+  "query_id": "B0184"
+ },
+ {
+  "query": "What value is reported for packaging damage?",
+  "expected_document_ids": [
+   "EXT-IP17-SUP-002",
+   "INT-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "EXT-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0185"
+ },
+ {
+  "query": "Which value is given for label verification for the iPhone 17?",
+  "expected_document_ids": [
+   "EXT-IP17-LAB-002",
+   "INT-IP17-PKG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "EXT-IP17-LAB",
+  "split": "test",
+  "query_id": "B0186"
+ },
+ {
+  "query": "What value is reported for lots accepted?",
+  "expected_document_ids": [
+   "EXT-IP17-SUP-002",
+   "INT-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "EXT-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0187"
+ },
+ {
+  "query": "Which value is given for dimensional deviation for the iPhone 17?",
+  "expected_document_ids": [
+   "EXT-IP17-SUP-002",
+   "INT-IP17-DSE-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "EXT-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0188"
+ },
+ {
+  "query": "What value is reported for functional failure?",
+  "expected_document_ids": [
+   "INT-IP17-MFG-002",
+   "INT-IP17-TST-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "INT-IP17-MFG",
+  "split": "test",
+  "query_id": "B0189"
+ },
+ {
+  "query": "Which value is given for documentation issue for the iPhone 17?",
+  "expected_document_ids": [
+   "EXT-IP17-APL-002",
+   "EXT-IP17-LAB-002",
+   "INT-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 3,
+  "topic": "",
+  "group": "EXT-IP17-APL",
+  "split": "test",
+  "query_id": "B0190"
+ },
+ {
+  "query": "What value is reported for records requiring correction?",
+  "expected_document_ids": [
+   "EXT-IP17-REG-002",
+   "INT-IP17-CMP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "EXT-IP17-REG",
+  "split": "dev",
+  "query_id": "B0191"
+ },
+ {
+  "query": "Which value is given for supplier review cycle for the iPhone 17?",
+  "expected_document_ids": [
+   "EXT-IP17-SUP-001",
+   "INT-IP17-PRC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "EXT-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0192"
+ },
+ {
+  "query": "What value is reported for records reviewed?",
+  "expected_document_ids": [
+   "EXT-IP17-REG-002",
+   "INT-IP17-CMP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "EXT-IP17-REG",
+  "split": "dev",
+  "query_id": "B0193"
+ },
+ {
+  "query": "Which value is given for color calibration for the iPhone 17?",
+  "expected_document_ids": [
+   "PSP-IP17-CAM-002",
+   "PSP-IP17-DSP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "PSP-IP17-CAM",
+  "split": "dev",
+  "query_id": "B0194"
+ },
+ {
+  "query": "What value is reported for records compliant?",
+  "expected_document_ids": [
+   "EXT-IP17-REG-002",
+   "INT-IP17-CMP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "EXT-IP17-REG",
+  "split": "dev",
+  "query_id": "B0195"
+ },
+ {
+  "query": "Which value is given for overall pass rate for the iPhone 17?",
+  "expected_document_ids": [
+   "INT-IP17-QAC-002",
+   "PSP-IP17-BAT-002",
+   "PSP-IP17-CAM-002",
+   "PSP-IP17-CON-002",
+   "PSP-IP17-DES-002",
+   "PSP-IP17-DSP-002",
+   "PSP-IP17-MEM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 7,
+  "topic": "",
+  "group": "INT-IP17-QAC",
+  "split": "dev",
+  "query_id": "B0196"
+ },
+ {
+  "query": "What value is reported for units passed?",
+  "expected_document_ids": [
+   "INT-IP17-QAC-002",
+   "PSP-IP17-BAT-002",
+   "PSP-IP17-CAM-002",
+   "PSP-IP17-CON-002",
+   "PSP-IP17-DES-002",
+   "PSP-IP17-DSP-002",
+   "PSP-IP17-MEM-002",
+   "PSP-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 8,
+  "topic": "",
+  "group": "INT-IP17-QAC",
+  "split": "dev",
+  "query_id": "B0197"
+ },
+ {
+  "query": "Which value is given for units tested for the iPhone 17?",
+  "expected_document_ids": [
+   "PSP-IP17-CON-002",
+   "PSP-IP17-MEM-002",
+   "PSP-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "param_unscoped",
+  "query_type": "attribute",
+  "ambiguity": "multi_gold",
+  "n_gold": 3,
+  "topic": "",
+  "group": "PSP-IP17-CON",
+  "split": "val",
+  "query_id": "B0198"
+ },
+ {
+  "query": "Which document reports the assemblies failed as 14 units?",
+  "expected_document_ids": [
+   "INT-IP17-DSE-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-DSE",
+  "split": "test",
+  "query_id": "B0199"
+ },
+ {
+  "query": "Which document reports the usb data transfer as 2 units?",
+  "expected_document_ids": [
+   "PSP-IP17-CON-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-CON",
+  "split": "val",
+  "query_id": "B0200"
+ },
+ {
+  "query": "Which document reports the main camera as 48 mp?",
+  "expected_document_ids": [
+   "PSP-IP17-CAM-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-CAM",
+  "split": "dev",
+  "query_id": "B0201"
+ },
+ {
+  "query": "Which document reports the functional test coverage as 100 %?",
+  "expected_document_ids": [
+   "INT-IP17-TST-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-TST",
+  "split": "dev",
+  "query_id": "B0202"
+ },
+ {
+  "query": "Which document reports the quality target as 98 %?",
+  "expected_document_ids": [
+   "EXT-IP17-APL-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "EXT-IP17-APL",
+  "split": "test",
+  "query_id": "B0203"
+ },
+ {
+  "query": "Which document reports the records requiring correction as 9 records?",
+  "expected_document_ids": [
+   "EXT-IP17-REG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "EXT-IP17-REG",
+  "split": "dev",
+  "query_id": "B0204"
+ },
+ {
+  "query": "Which document reports the color depth as 10 bit?",
+  "expected_document_ids": [
+   "PSP-IP17-DSP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-DSP",
+  "split": "test",
+  "query_id": "B0205"
+ },
+ {
+  "query": "Which document reports the units passing initial review as 228 units?",
+  "expected_document_ids": [
+   "INT-IP17-RND-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-RND",
+  "split": "dev",
+  "query_id": "B0206"
+ },
+ {
+  "query": "Which document reports the camera housing alignment as 3 units?",
+  "expected_document_ids": [
+   "PSP-IP17-DES-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-DES",
+  "split": "dev",
+  "query_id": "B0207"
+ },
+ {
+  "query": "Which document reports the assemblies inspected as 500 units?",
+  "expected_document_ids": [
+   "INT-IP17-DSE-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-DSE",
+  "split": "test",
+  "query_id": "B0208"
+ },
+ {
+  "query": "Which document reports the units inspected as 800 units?",
+  "expected_document_ids": [
+   "PSP-IP17-CAM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-CAM",
+  "split": "dev",
+  "query_id": "B0209"
+ },
+ {
+  "query": "Which document reports the overall pass rate as 97.67 %?",
+  "expected_document_ids": [
+   "PSP-IP17-DES-002",
+   "PSP-IP17-MEM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "PSP-IP17-DES",
+  "split": "dev",
+  "query_id": "B0210"
+ },
+ {
+  "query": "Which document reports the units requiring rework as 12 units?",
+  "expected_document_ids": [
+   "INT-IP17-RND-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-RND",
+  "split": "dev",
+  "query_id": "B0211"
+ },
+ {
+  "query": "Which document reports the compression damage as 4 packages?",
+  "expected_document_ids": [
+   "INT-IP17-PKG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-PKG",
+  "split": "val",
+  "query_id": "B0212"
+ },
+ {
+  "query": "Which document reports the functional failure as 15 cases?",
+  "expected_document_ids": [
+   "INT-IP17-TST-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-TST",
+  "split": "dev",
+  "query_id": "B0213"
+ },
+ {
+  "query": "Which document reports the units tested as 500 units?",
+  "expected_document_ids": [
+   "PSP-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-PRC",
+  "split": "dev",
+  "query_id": "B0214"
+ },
+ {
+  "query": "Which document reports the screen size as 6.3 inch?",
+  "expected_document_ids": [
+   "PSP-IP17-DSP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-DSP",
+  "split": "test",
+  "query_id": "B0215"
+ },
+ {
+  "query": "Which document reports the approval mismatch as 2 records?",
+  "expected_document_ids": [
+   "EXT-IP17-REG-002",
+   "INT-IP17-CMP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "",
+  "group": "EXT-IP17-REG",
+  "split": "dev",
+  "query_id": "B0216"
+ },
+ {
+  "query": "Which document reports the stabilization test as 4 units?",
+  "expected_document_ids": [
+   "PSP-IP17-CAM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-CAM",
+  "split": "dev",
+  "query_id": "B0217"
+ },
+ {
+  "query": "Which document reports the units passed as 776 units?",
+  "expected_document_ids": [
+   "PSP-IP17-CAM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-CAM",
+  "split": "dev",
+  "query_id": "B0218"
+ },
+ {
+  "query": "Which document reports the units failed as 13 units?",
+  "expected_document_ids": [
+   "PSP-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-PRC",
+  "split": "dev",
+  "query_id": "B0219"
+ },
+ {
+  "query": "Which document reports the major defect as 7 units?",
+  "expected_document_ids": [
+   "INT-IP17-QAC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-QAC",
+  "split": "dev",
+  "query_id": "B0220"
+ },
+ {
+  "query": "Which document reports the seal defect as 5 packages?",
+  "expected_document_ids": [
+   "INT-IP17-PKG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-PKG",
+  "split": "val",
+  "query_id": "B0221"
+ },
+ {
+  "query": "Which document reports the color calibration as 3 units?",
+  "expected_document_ids": [
+   "PSP-IP17-DSP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-DSP",
+  "split": "test",
+  "query_id": "B0222"
+ },
+ {
+  "query": "Which document reports the label verification as 0 samples?",
+  "expected_document_ids": [
+   "EXT-IP17-LAB-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "EXT-IP17-LAB",
+  "split": "test",
+  "query_id": "B0223"
+ },
+ {
+  "query": "Which document reports the units reworked as 82 units?",
+  "expected_document_ids": [
+   "INT-IP17-MFG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-MFG",
+  "split": "test",
+  "query_id": "B0224"
+ },
+ {
+  "query": "Which document reports the units produced as 5000 units?",
+  "expected_document_ids": [
+   "INT-IP17-MFG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-MFG",
+  "split": "test",
+  "query_id": "B0225"
+ },
+ {
+  "query": "Which document reports the units failed as 14 units?",
+  "expected_document_ids": [
+   "PSP-IP17-MEM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-MEM",
+  "split": "dev",
+  "query_id": "B0226"
+ },
+ {
+  "query": "Which document reports the overall pass rate as 97.29 %?",
+  "expected_document_ids": [
+   "PSP-IP17-CON-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-CON",
+  "split": "val",
+  "query_id": "B0227"
+ },
+ {
+  "query": "Which document reports the evidence gap as 1 clause?",
+  "expected_document_ids": [
+   "EXT-IP17-STD-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "external_bodies",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "EXT-IP17-STD",
+  "split": "val",
+  "query_id": "B0228"
+ },
+ {
+  "query": "Which document reports the units failed as 18 units?",
+  "expected_document_ids": [
+   "INT-IP17-QAC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-QAC",
+  "split": "dev",
+  "query_id": "B0229"
+ },
+ {
+  "query": "Which document reports the documentation mismatch as 0 units?",
+  "expected_document_ids": [
+   "INT-IP17-QAC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-QAC",
+  "split": "dev",
+  "query_id": "B0230"
+ },
+ {
+  "query": "Which document reports the test temperature as 25 °c?",
+  "expected_document_ids": [
+   "PSP-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-PRC",
+  "split": "dev",
+  "query_id": "B0231"
+ },
+ {
+  "query": "Which document reports the inspection environment as 22 °c?",
+  "expected_document_ids": [
+   "PSP-IP17-DSP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-DSP",
+  "split": "test",
+  "query_id": "B0232"
+ },
+ {
+  "query": "Which document reports the design review gates as 3 gates?",
+  "expected_document_ids": [
+   "INT-IP17-RND-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-RND",
+  "split": "dev",
+  "query_id": "B0233"
+ },
+ {
+  "query": "Which document reports the automation target as 70 %?",
+  "expected_document_ids": [
+   "INT-IP17-TST-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-TST",
+  "split": "dev",
+  "query_id": "B0234"
+ },
+ {
+  "query": "Which document reports the units tested as 600 units?",
+  "expected_document_ids": [
+   "PSP-IP17-MEM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-MEM",
+  "split": "dev",
+  "query_id": "B0235"
+ },
+ {
+  "query": "Which document reports the boot sequence failure as 4 units?",
+  "expected_document_ids": [
+   "PSP-IP17-PRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "product_specs",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "PSP-IP17-PRC",
+  "split": "dev",
+  "query_id": "B0236"
+ },
+ {
+  "query": "Which document reports the fastener torque target as 0.42 n·m?",
+  "expected_document_ids": [
+   "INT-IP17-DSE-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-DSE",
+  "split": "test",
+  "query_id": "B0237"
+ },
+ {
+  "query": "Which document reports the units accepted as 4890 units?",
+  "expected_document_ids": [
+   "INT-IP17-MFG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "internal_departments",
+  "slice": "value_lookup",
+  "query_type": "numeric",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "",
+  "group": "INT-IP17-MFG",
+  "split": "test",
+  "query_id": "B0238"
+ },
+ {
+  "query": "Which document is centered on incoming material acceptance trigger?",
+  "expected_document_ids": [
+   "PROC-IP17-MAT-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "incoming_material",
+  "group": "PROC-IP17-MAT",
+  "split": "val",
+  "query_id": "B0239"
+ },
+ {
+  "query": "Which document names mainboard identity as its primary evidence?",
+  "expected_document_ids": [
+   "MFG-IP17-ASM-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "assembly",
+  "group": "MFG-IP17-ASM",
+  "split": "test",
+  "query_id": "B0240"
+ },
+ {
+  "query": "Which QA/QC document addresses final product release evidence?",
+  "expected_document_ids": [
+   "QIP-IP17-REL-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "final_release",
+  "group": "QIP-IP17-REL",
+  "split": "dev",
+  "query_id": "B0241"
+ },
+ {
+  "query": "Which document is centered on disposal request?",
+  "expected_document_ids": [
+   "CMP-IP17-RET-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "record_retention",
+  "group": "CMP-IP17-RET",
+  "split": "test",
+  "query_id": "B0242"
+ },
+ {
+  "query": "Which document names quality release package as its primary evidence?",
+  "expected_document_ids": [
+   "APR-IP17-QR-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "quality_release",
+  "group": "APR-IP17-QR",
+  "split": "test",
+  "query_id": "B0243"
+ },
+ {
+  "query": "Which logistics document addresses storage status?",
+  "expected_document_ids": [
+   "LOG-IP17-WHS-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "warehouse",
+  "group": "LOG-IP17-WHS",
+  "split": "val",
+  "query_id": "B0244"
+ },
+ {
+  "query": "Which document is centered on material status?",
+  "expected_document_ids": [
+   "LOG-IP17-MAT-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "material_handling",
+  "group": "LOG-IP17-MAT",
+  "split": "val",
+  "query_id": "B0245"
+ },
+ {
+  "query": "Which document names open design-review action as its primary evidence?",
+  "expected_document_ids": [
+   "ENG-IP17-DR-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "design_review",
+  "group": "ENG-IP17-DR",
+  "split": "test",
+  "query_id": "B0246"
+ },
+ {
+  "query": "Which procurement document addresses risk impact?",
+  "expected_document_ids": [
+   "PROC-IP17-SUP-004"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_evaluation",
+  "group": "PROC-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0247"
+ },
+ {
+  "query": "Which document is centered on controlled document trigger?",
+  "expected_document_ids": [
+   "POL-IP17-DOC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "document_control",
+  "group": "POL-IP17-DOC",
+  "split": "dev",
+  "query_id": "B0248"
+ },
+ {
+  "query": "Which document names original failed test as its primary evidence?",
+  "expected_document_ids": [
+   "TST-IP17-FUN-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "functional",
+  "group": "TST-IP17-FUN",
+  "split": "val",
+  "query_id": "B0249"
+ },
+ {
+  "query": "Which logistics document addresses pack component?",
+  "expected_document_ids": [
+   "LOG-IP17-PKG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "packaging",
+  "group": "LOG-IP17-PKG",
+  "split": "dev",
+  "query_id": "B0250"
+ },
+ {
+  "query": "Which document is centered on battery functional state?",
+  "expected_document_ids": [
+   "TST-IP17-BAT-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "battery",
+  "group": "TST-IP17-BAT",
+  "split": "val",
+  "query_id": "B0251"
+ },
+ {
+  "query": "Which document names final product release trigger as its primary evidence?",
+  "expected_document_ids": [
+   "POL-IP17-QA-003",
+   "QIP-IP17-REL-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "quality",
+  "group": "POL-IP17-QA",
+  "split": "dev",
+  "query_id": "B0252"
+ },
+ {
+  "query": "Which R&D document addresses configuration consistency?",
+  "expected_document_ids": [
+   "ENG-IP17-VAL-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "validation",
+  "group": "ENG-IP17-VAL",
+  "split": "test",
+  "query_id": "B0253"
+ },
+ {
+  "query": "Which document is centered on production release package?",
+  "expected_document_ids": [
+   "APR-IP17-PR-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "production_release",
+  "group": "APR-IP17-PR",
+  "split": "dev",
+  "query_id": "B0254"
+ },
+ {
+  "query": "Which document names problem statement as its primary evidence?",
+  "expected_document_ids": [
+   "POL-IP17-SUP-003",
+   "QIP-IP17-CAP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "supplier_management",
+  "group": "POL-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0255"
+ },
+ {
+  "query": "Which compliance document addresses retention trigger?",
+  "expected_document_ids": [
+   "CMP-IP17-RET-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "record_retention",
+  "group": "CMP-IP17-RET",
+  "split": "test",
+  "query_id": "B0256"
+ },
+ {
+  "query": "Which document is centered on disclosure request?",
+  "expected_document_ids": [
+   "POL-IP17-SEC-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "information_security",
+  "group": "POL-IP17-SEC",
+  "split": "dev",
+  "query_id": "B0257"
+ },
+ {
+  "query": "Which document names assembly state as its primary evidence?",
+  "expected_document_ids": [
+   "MFG-IP17-IN-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "inspection",
+  "group": "MFG-IP17-IN",
+  "split": "dev",
+  "query_id": "B0258"
+ },
+ {
+  "query": "Which policy management document addresses production change notification evidence?",
+  "expected_document_ids": [
+   "POL-IP17-EC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "engineering_change",
+  "group": "POL-IP17-EC",
+  "split": "dev",
+  "query_id": "B0259"
+ },
+ {
+  "query": "Which document is centered on quality management trigger?",
+  "expected_document_ids": [
+   "POL-IP17-QA-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "quality",
+  "group": "POL-IP17-QA",
+  "split": "dev",
+  "query_id": "B0260"
+ },
+ {
+  "query": "Which document names hold identifier as its primary evidence?",
+  "expected_document_ids": [
+   "APR-IP17-MAT-002",
+   "LOG-IP17-WHS-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "material_release",
+  "group": "APR-IP17-MAT",
+  "split": "dev",
+  "query_id": "B0261"
+ },
+ {
+  "query": "Which QA/QC document addresses appearance observation?",
+  "expected_document_ids": [
+   "QIP-IP17-FQI-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "final_inspection",
+  "group": "QIP-IP17-FQI",
+  "split": "dev",
+  "query_id": "B0262"
+ },
+ {
+  "query": "Which document is centered on supplier conditional approval trigger?",
+  "expected_document_ids": [
+   "APR-IP17-SUP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_approval",
+  "group": "APR-IP17-SUP",
+  "split": "test",
+  "query_id": "B0263"
+ },
+ {
+  "query": "Which document names historical performance as its primary evidence?",
+  "expected_document_ids": [
+   "PROC-IP17-SUP-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_evaluation",
+  "group": "PROC-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0264"
+ },
+ {
+  "query": "Which policy management document addresses revision obsolescence evidence?",
+  "expected_document_ids": [
+   "POL-IP17-DOC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "document_control",
+  "group": "POL-IP17-DOC",
+  "split": "dev",
+  "query_id": "B0265"
+ },
+ {
+  "query": "Which document is centered on label version?",
+  "expected_document_ids": [
+   "LOG-IP17-PKG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "packaging",
+  "group": "LOG-IP17-PKG",
+  "split": "dev",
+  "query_id": "B0266"
+ },
+ {
+  "query": "Which document names rework history as its primary evidence?",
+  "expected_document_ids": [
+   "MFG-IP17-RW-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "rework",
+  "group": "MFG-IP17-RW",
+  "split": "dev",
+  "query_id": "B0267"
+ },
+ {
+  "query": "Which manufacturing document addresses changeover sequence?",
+  "expected_document_ids": [
+   "MFG-IP17-LS-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "line_setup",
+  "group": "MFG-IP17-LS",
+  "split": "val",
+  "query_id": "B0268"
+ },
+ {
+  "query": "Which document is centered on requirement traceability trigger?",
+  "expected_document_ids": [
+   "ENG-IP17-REQ-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "requirements",
+  "group": "ENG-IP17-REQ",
+  "split": "test",
+  "query_id": "B0269"
+ },
+ {
+  "query": "Which document names failure symptom as its primary evidence?",
+  "expected_document_ids": [
+   "ENG-IP17-FA-001",
+   "TST-IP17-REL-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "reliability",
+  "group": "TST-IP17-REL",
+  "split": "dev",
+  "query_id": "B0270"
+ },
+ {
+  "query": "Which policy management document addresses preventive control?",
+  "expected_document_ids": [
+   "POL-IP17-SAF-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "workplace_safety",
+  "group": "POL-IP17-SAF",
+  "split": "dev",
+  "query_id": "B0271"
+ },
+ {
+  "query": "Which document is centered on standard clause?",
+  "expected_document_ids": [
+   "CMP-IP17-STD-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "standards",
+  "group": "CMP-IP17-STD",
+  "split": "test",
+  "query_id": "B0272"
+ },
+ {
+  "query": "Which document names effectiveness verification trigger as its primary evidence?",
+  "expected_document_ids": [
+   "QIP-IP17-PAP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "preventive_action",
+  "group": "QIP-IP17-PAP",
+  "split": "test",
+  "query_id": "B0273"
+ },
+ {
+  "query": "Which compliance document addresses document to unit traceability evidence?",
+  "expected_document_ids": [
+   "CMP-IP17-TRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "traceability",
+  "group": "CMP-IP17-TRC",
+  "split": "val",
+  "query_id": "B0274"
+ },
+ {
+  "query": "Which document is centered on purchase-order revision?",
+  "expected_document_ids": [
+   "PROC-IP17-PO-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "purchasing",
+  "group": "PROC-IP17-PO",
+  "split": "dev",
+  "query_id": "B0275"
+ },
+ {
+  "query": "Which document names purchase requirement as its primary evidence?",
+  "expected_document_ids": [
+   "PROC-IP17-PO-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "purchasing",
+  "group": "PROC-IP17-PO",
+  "split": "dev",
+  "query_id": "B0276"
+ },
+ {
+  "query": "Which approval management document addresses temporary specification deviation approval evidence?",
+  "expected_document_ids": [
+   "APR-IP17-DEV-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "deviation",
+  "group": "APR-IP17-DEV",
+  "split": "val",
+  "query_id": "B0277"
+ },
+ {
+  "query": "Which document is centered on rework request?",
+  "expected_document_ids": [
+   "MFG-IP17-RW-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "rework",
+  "group": "MFG-IP17-RW",
+  "split": "dev",
+  "query_id": "B0278"
+ },
+ {
+  "query": "Which document names controlled parameter as its primary evidence?",
+  "expected_document_ids": [
+   "MFG-IP17-PC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "process_control",
+  "group": "MFG-IP17-PC",
+  "split": "test",
+  "query_id": "B0279"
+ },
+ {
+  "query": "Which policy management document addresses retention trigger?",
+  "expected_document_ids": [
+   "POL-IP17-DOC-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "document_control",
+  "group": "POL-IP17-DOC",
+  "split": "dev",
+  "query_id": "B0280"
+ },
+ {
+  "query": "Which document is centered on product traceability trigger?",
+  "expected_document_ids": [
+   "CMP-IP17-TRC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "traceability",
+  "group": "CMP-IP17-TRC",
+  "split": "val",
+  "query_id": "B0281"
+ },
+ {
+  "query": "Which document names production line qualification trigger as its primary evidence?",
+  "expected_document_ids": [
+   "POL-IP17-MFG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "manufacturing",
+  "group": "POL-IP17-MFG",
+  "split": "test",
+  "query_id": "B0282"
+ },
+ {
+  "query": "Which policy management document addresses incoming quality evidence?",
+  "expected_document_ids": [
+   "POL-IP17-QA-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "quality",
+  "group": "POL-IP17-QA",
+  "split": "dev",
+  "query_id": "B0283"
+ },
+ {
+  "query": "Which document is centered on pilot build release approval trigger?",
+  "expected_document_ids": [
+   "APR-IP17-PR-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "production_release",
+  "group": "APR-IP17-PR",
+  "split": "dev",
+  "query_id": "B0284"
+ },
+ {
+  "query": "Which QA/QC document addresses inspection evidence?",
+  "expected_document_ids": [
+   "QIP-IP17-FQI-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "final_inspection",
+  "group": "QIP-IP17-FQI",
+  "split": "dev",
+  "query_id": "B0285"
+ },
+ {
+  "query": "Which document is centered on environmental aspect?",
+  "expected_document_ids": [
+   "POL-IP17-ENV-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "environmental",
+  "group": "POL-IP17-ENV",
+  "split": "dev",
+  "query_id": "B0286"
+ },
+ {
+  "query": "Which document names shipment identifier as its primary evidence?",
+  "expected_document_ids": [
+   "LOG-IP17-TRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "traceability",
+  "group": "LOG-IP17-TRC",
+  "split": "dev",
+  "query_id": "B0287"
+ },
+ {
+  "query": "Which policy management document addresses engineering change evidence?",
+  "expected_document_ids": [
+   "POL-IP17-EC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "engineering_change",
+  "group": "POL-IP17-EC",
+  "split": "dev",
+  "query_id": "B0288"
+ },
+ {
+  "query": "Which document is centered on material/waste category?",
+  "expected_document_ids": [
+   "POL-IP17-ENV-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "environmental",
+  "group": "POL-IP17-ENV",
+  "split": "dev",
+  "query_id": "B0289"
+ },
+ {
+  "query": "Which document names sensitive component handling trigger as its primary evidence?",
+  "expected_document_ids": [
+   "LOG-IP17-MAT-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "material_handling",
+  "group": "LOG-IP17-MAT",
+  "split": "val",
+  "query_id": "B0290"
+ },
+ {
+  "query": "Which R&D document addresses affected-scope identification?",
+  "expected_document_ids": [
+   "ENG-IP17-FA-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "failure_analysis",
+  "group": "ENG-IP17-FA",
+  "split": "dev",
+  "query_id": "B0291"
+ },
+ {
+  "query": "Which document is centered on engineering change conditional approval trigger?",
+  "expected_document_ids": [
+   "APR-IP17-EC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "engineering_change",
+  "group": "APR-IP17-EC",
+  "split": "test",
+  "query_id": "B0292"
+ },
+ {
+  "query": "Which document names problem boundary as its primary evidence?",
+  "expected_document_ids": [
+   "QIP-IP17-CAP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "corrective_action",
+  "group": "QIP-IP17-CAP",
+  "split": "dev",
+  "query_id": "B0293"
+ },
+ {
+  "query": "Which QA/QC document addresses in process quality inspection evidence?",
+  "expected_document_ids": [
+   "QIP-IP17-IPQ-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "in_process_inspection",
+  "group": "QIP-IP17-IPQ",
+  "split": "val",
+  "query_id": "B0294"
+ },
+ {
+  "query": "Which document is centered on validation objective?",
+  "expected_document_ids": [
+   "ENG-IP17-VAL-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "validation",
+  "group": "ENG-IP17-VAL",
+  "split": "test",
+  "query_id": "B0295"
+ },
+ {
+  "query": "Which document names audit scope as its primary evidence?",
+  "expected_document_ids": [
+   "CMP-IP17-AUD-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "audit",
+  "group": "CMP-IP17-AUD",
+  "split": "test",
+  "query_id": "B0296"
+ },
+ {
+  "query": "Which R&D document addresses engineering requirements management evidence?",
+  "expected_document_ids": [
+   "ENG-IP17-REQ-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "requirements",
+  "group": "ENG-IP17-REQ",
+  "split": "test",
+  "query_id": "B0297"
+ },
+ {
+  "query": "Which document is centered on supplier quality management trigger?",
+  "expected_document_ids": [
+   "POL-IP17-SUP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_management",
+  "group": "POL-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0298"
+ },
+ {
+  "query": "Which document names incoming material release approval trigger as its primary evidence?",
+  "expected_document_ids": [
+   "APR-IP17-MAT-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "material_release",
+  "group": "APR-IP17-MAT",
+  "split": "dev",
+  "query_id": "B0299"
+ },
+ {
+  "query": "Which QA/QC document addresses classification criteria?",
+  "expected_document_ids": [
+   "QIP-IP17-DEF-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "defect_management",
+  "group": "QIP-IP17-DEF",
+  "split": "test",
+  "query_id": "B0300"
+ },
+ {
+  "query": "Which document is centered on logistics event?",
+  "expected_document_ids": [
+   "LOG-IP17-TRC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "traceability",
+  "group": "LOG-IP17-TRC",
+  "split": "dev",
+  "query_id": "B0301"
+ },
+ {
+  "query": "Which document names material nonconformance trigger as its primary evidence?",
+  "expected_document_ids": [
+   "PROC-IP17-MAT-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "incoming_material",
+  "group": "PROC-IP17-MAT",
+  "split": "val",
+  "query_id": "B0302"
+ },
+ {
+  "query": "Which compliance document addresses requested evidence?",
+  "expected_document_ids": [
+   "CMP-IP17-AUD-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "audit",
+  "group": "CMP-IP17-AUD",
+  "split": "test",
+  "query_id": "B0303"
+ },
+ {
+  "query": "Which document is centered on change request?",
+  "expected_document_ids": [
+   "ENG-IP17-EC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "engineering_change",
+  "group": "ENG-IP17-EC",
+  "split": "val",
+  "query_id": "B0304"
+ },
+ {
+  "query": "Which document names incident event as its primary evidence?",
+  "expected_document_ids": [
+   "POL-IP17-SAF-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "workplace_safety",
+  "group": "POL-IP17-SAF",
+  "split": "dev",
+  "query_id": "B0305"
+ },
+ {
+  "query": "Which R&D document addresses affected configuration?",
+  "expected_document_ids": [
+   "ENG-IP17-EC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "engineering_change",
+  "group": "ENG-IP17-EC",
+  "split": "val",
+  "query_id": "B0306"
+ },
+ {
+  "query": "Which document is centered on tool/fixture identity?",
+  "expected_document_ids": [
+   "MFG-IP17-WS-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "workstation",
+  "group": "MFG-IP17-WS",
+  "split": "dev",
+  "query_id": "B0307"
+ },
+ {
+  "query": "Which document names shipment scope as its primary evidence?",
+  "expected_document_ids": [
+   "LOG-IP17-SHP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "shipment",
+  "group": "LOG-IP17-SHP",
+  "split": "val",
+  "query_id": "B0308"
+ },
+ {
+  "query": "Which policy management document addresses manufacturing process evidence?",
+  "expected_document_ids": [
+   "POL-IP17-MFG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "manufacturing",
+  "group": "POL-IP17-MFG",
+  "split": "test",
+  "query_id": "B0309"
+ },
+ {
+  "query": "Which document is centered on shipment exception?",
+  "expected_document_ids": [
+   "LOG-IP17-SHP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "shipment",
+  "group": "LOG-IP17-SHP",
+  "split": "val",
+  "query_id": "B0310"
+ },
+ {
+  "query": "Which document names process signal as its primary evidence?",
+  "expected_document_ids": [
+   "MFG-IP17-PC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "process_control",
+  "group": "MFG-IP17-PC",
+  "split": "test",
+  "query_id": "B0311"
+ },
+ {
+  "query": "Which testing document addresses test population?",
+  "expected_document_ids": [
+   "TST-IP17-REL-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "reliability",
+  "group": "TST-IP17-REL",
+  "split": "dev",
+  "query_id": "B0312"
+ },
+ {
+  "query": "Which document is centered on supplier product change notification trigger?",
+  "expected_document_ids": [
+   "PROC-IP17-CHG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_change",
+  "group": "PROC-IP17-CHG",
+  "split": "test",
+  "query_id": "B0313"
+ },
+ {
+  "query": "Which document names received component as its primary evidence?",
+  "expected_document_ids": [
+   "QIP-IP17-IQC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "incoming_inspection",
+  "group": "QIP-IP17-IQC",
+  "split": "dev",
+  "query_id": "B0314"
+ },
+ {
+  "query": "Which compliance document addresses source requirement?",
+  "expected_document_ids": [
+   "CMP-IP17-REG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "regulatory",
+  "group": "CMP-IP17-REG",
+  "split": "dev",
+  "query_id": "B0315"
+ },
+ {
+  "query": "Which document is centered on conformance requirement?",
+  "expected_document_ids": [
+   "CMP-IP17-STD-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "standards",
+  "group": "CMP-IP17-STD",
+  "split": "test",
+  "query_id": "B0316"
+ },
+ {
+  "query": "Which R&D document addresses evidence preservation?",
+  "expected_document_ids": [
+   "ENG-IP17-FA-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "failure_analysis",
+  "group": "ENG-IP17-FA",
+  "split": "dev",
+  "query_id": "B0317"
+ },
+ {
+  "query": "Which document is centered on supplier change notification trigger?",
+  "expected_document_ids": [
+   "POL-IP17-SUP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_management",
+  "group": "POL-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0318"
+ },
+ {
+  "query": "Which document names reference scene as its primary evidence?",
+  "expected_document_ids": [
+   "TST-IP17-CAM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "camera",
+  "group": "TST-IP17-CAM",
+  "split": "test",
+  "query_id": "B0319"
+ },
+ {
+  "query": "Which procurement document addresses capability criteria?",
+  "expected_document_ids": [
+   "PROC-IP17-SUP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_onboarding",
+  "group": "PROC-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0320"
+ },
+ {
+  "query": "Which document is centered on workstation identity?",
+  "expected_document_ids": [
+   "MFG-IP17-WS-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "workstation",
+  "group": "MFG-IP17-WS",
+  "split": "dev",
+  "query_id": "B0321"
+ },
+ {
+  "query": "Which document names environmental exposure as its primary evidence?",
+  "expected_document_ids": [
+   "TST-IP17-ENV-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "environmental",
+  "group": "TST-IP17-ENV",
+  "split": "test",
+  "query_id": "B0322"
+ },
+ {
+  "query": "Which manufacturing document addresses in line inspection evidence?",
+  "expected_document_ids": [
+   "MFG-IP17-IN-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "inspection",
+  "group": "MFG-IP17-IN",
+  "split": "dev",
+  "query_id": "B0323"
+ },
+ {
+  "query": "Which document is centered on equipment hazard?",
+  "expected_document_ids": [
+   "POL-IP17-SAF-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "workplace_safety",
+  "group": "POL-IP17-SAF",
+  "split": "dev",
+  "query_id": "B0324"
+ },
+ {
+  "query": "Which document names display module identity as its primary evidence?",
+  "expected_document_ids": [
+   "MFG-IP17-ASM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "assembly",
+  "group": "MFG-IP17-ASM",
+  "split": "test",
+  "query_id": "B0325"
+ },
+ {
+  "query": "Which testing document addresses exposure condition?",
+  "expected_document_ids": [
+   "TST-IP17-ENV-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "environmental",
+  "group": "TST-IP17-ENV",
+  "split": "test",
+  "query_id": "B0326"
+ },
+ {
+  "query": "Which document is centered on engineering change approval trigger?",
+  "expected_document_ids": [
+   "APR-IP17-EC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "engineering_change",
+  "group": "APR-IP17-EC",
+  "split": "test",
+  "query_id": "B0327"
+ },
+ {
+  "query": "Which document names batch release checklist as its primary evidence?",
+  "expected_document_ids": [
+   "APR-IP17-QR-002",
+   "QIP-IP17-REL-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "final_release",
+  "group": "QIP-IP17-REL",
+  "split": "dev",
+  "query_id": "B0328"
+ },
+ {
+  "query": "Which policy management document addresses manufacturing rework evidence?",
+  "expected_document_ids": [
+   "POL-IP17-MFG-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "manufacturing",
+  "group": "POL-IP17-MFG",
+  "split": "test",
+  "query_id": "B0329"
+ },
+ {
+  "query": "Which document is centered on display defect?",
+  "expected_document_ids": [
+   "TST-IP17-DSP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "display",
+  "group": "TST-IP17-DSP",
+  "split": "dev",
+  "query_id": "B0330"
+ },
+ {
+  "query": "Which document names process deviation approval trigger as its primary evidence?",
+  "expected_document_ids": [
+   "APR-IP17-DEV-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "deviation",
+  "group": "APR-IP17-DEV",
+  "split": "val",
+  "query_id": "B0331"
+ },
+ {
+  "query": "Which QA/QC document addresses affected scope?",
+  "expected_document_ids": [
+   "QIP-IP17-DEF-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "defect_management",
+  "group": "QIP-IP17-DEF",
+  "split": "test",
+  "query_id": "B0332"
+ },
+ {
+  "query": "Which document is centered on battery screening state?",
+  "expected_document_ids": [
+   "TST-IP17-BAT-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "battery",
+  "group": "TST-IP17-BAT",
+  "split": "val",
+  "query_id": "B0333"
+ },
+ {
+  "query": "Which document names emergency engineering change trigger as its primary evidence?",
+  "expected_document_ids": [
+   "POL-IP17-EC-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "engineering_change",
+  "group": "POL-IP17-EC",
+  "split": "dev",
+  "query_id": "B0334"
+ },
+ {
+  "query": "Which policy management document addresses permitted handling?",
+  "expected_document_ids": [
+   "POL-IP17-SEC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "information_security",
+  "group": "POL-IP17-SEC",
+  "split": "dev",
+  "query_id": "B0335"
+ },
+ {
+  "query": "Which document is centered on environmental event?",
+  "expected_document_ids": [
+   "POL-IP17-ENV-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "environmental",
+  "group": "POL-IP17-ENV",
+  "split": "dev",
+  "query_id": "B0336"
+ },
+ {
+  "query": "Which document names information classification as its primary evidence?",
+  "expected_document_ids": [
+   "POL-IP17-SEC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "information_security",
+  "group": "POL-IP17-SEC",
+  "split": "dev",
+  "query_id": "B0337"
+ },
+ {
+  "query": "Which QA/QC document addresses severity or uncertainty?",
+  "expected_document_ids": [
+   "QIP-IP17-IPQ-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "in_process_inspection",
+  "group": "QIP-IP17-IPQ",
+  "split": "val",
+  "query_id": "B0338"
+ },
+ {
+  "query": "Which document is centered on review baseline?",
+  "expected_document_ids": [
+   "ENG-IP17-DR-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "design_review",
+  "group": "ENG-IP17-DR",
+  "split": "test",
+  "query_id": "B0339"
+ },
+ {
+  "query": "Which document names future risk as its primary evidence?",
+  "expected_document_ids": [
+   "QIP-IP17-PAP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "preventive_action",
+  "group": "QIP-IP17-PAP",
+  "split": "test",
+  "query_id": "B0340"
+ },
+ {
+  "query": "Which procurement document addresses supplier profile?",
+  "expected_document_ids": [
+   "PROC-IP17-SUP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_onboarding",
+  "group": "PROC-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0341"
+ },
+ {
+  "query": "Which document is centered on supplier lot?",
+  "expected_document_ids": [
+   "QIP-IP17-IQC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "incoming_inspection",
+  "group": "QIP-IP17-IQC",
+  "split": "dev",
+  "query_id": "B0342"
+ },
+ {
+  "query": "Which document names supplier process change review trigger as its primary evidence?",
+  "expected_document_ids": [
+   "PROC-IP17-CHG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_change",
+  "group": "PROC-IP17-CHG",
+  "split": "test",
+  "query_id": "B0343"
+ },
+ {
+  "query": "Which approval management document addresses capability criteria?",
+  "expected_document_ids": [
+   "APR-IP17-SUP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_approval",
+  "group": "APR-IP17-SUP",
+  "split": "test",
+  "query_id": "B0344"
+ },
+ {
+  "query": "Which document is centered on line configuration?",
+  "expected_document_ids": [
+   "MFG-IP17-LS-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "line_setup",
+  "group": "MFG-IP17-LS",
+  "split": "val",
+  "query_id": "B0345"
+ },
+ {
+  "query": "Which document names requirement source as its primary evidence?",
+  "expected_document_ids": [
+   "CMP-IP17-REG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "regulatory",
+  "group": "CMP-IP17-REG",
+  "split": "dev",
+  "query_id": "B0346"
+ },
+ {
+  "query": "Which approval management document addresses quality status?",
+  "expected_document_ids": [
+   "APR-IP17-QR-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "quality_release",
+  "group": "APR-IP17-QR",
+  "split": "test",
+  "query_id": "B0347"
+ },
+ {
+  "query": "Which document is centered on functional test execution trigger?",
+  "expected_document_ids": [
+   "TST-IP17-FUN-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "functional",
+  "group": "TST-IP17-FUN",
+  "split": "val",
+  "query_id": "B0348"
+ },
+ {
+  "query": "Which document names incoming material acceptance trigger as its primary evidence?",
+  "expected_document_ids": [
+   "PROC-IP17-MAT-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "incoming_material",
+  "group": "PROC-IP17-MAT",
+  "split": "val",
+  "query_id": "B0349"
+ },
+ {
+  "query": "Which manufacturing document addresses installation sequence?",
+  "expected_document_ids": [
+   "MFG-IP17-ASM-001",
+   "MFG-IP17-ASM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "assembly",
+  "group": "MFG-IP17-ASM",
+  "split": "test",
+  "query_id": "B0350"
+ },
+ {
+  "query": "Which document is centered on final product release trigger?",
+  "expected_document_ids": [
+   "POL-IP17-QA-003",
+   "QIP-IP17-REL-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "final_release",
+  "group": "QIP-IP17-REL",
+  "split": "dev",
+  "query_id": "B0351"
+ },
+ {
+  "query": "Which document names disposal request as its primary evidence?",
+  "expected_document_ids": [
+   "CMP-IP17-RET-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "record_retention",
+  "group": "CMP-IP17-RET",
+  "split": "test",
+  "query_id": "B0352"
+ },
+ {
+  "query": "Which approval management document addresses quality evidence?",
+  "expected_document_ids": [
+   "APR-IP17-QR-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "quality_release",
+  "group": "APR-IP17-QR",
+  "split": "test",
+  "query_id": "B0353"
+ },
+ {
+  "query": "Which document is centered on receipt or transfer?",
+  "expected_document_ids": [
+   "LOG-IP17-WHS-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "warehouse",
+  "group": "LOG-IP17-WHS",
+  "split": "val",
+  "query_id": "B0354"
+ },
+ {
+  "query": "Which document names material status as its primary evidence?",
+  "expected_document_ids": [
+   "LOG-IP17-MAT-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "material_handling",
+  "group": "LOG-IP17-MAT",
+  "split": "val",
+  "query_id": "B0355"
+ },
+ {
+  "query": "Which R&D document addresses owner deliverable?",
+  "expected_document_ids": [
+   "ENG-IP17-DR-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "design_review",
+  "group": "ENG-IP17-DR",
+  "split": "test",
+  "query_id": "B0356"
+ },
+ {
+  "query": "Which document is centered on risk signal?",
+  "expected_document_ids": [
+   "PROC-IP17-SUP-004"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_evaluation",
+  "group": "PROC-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0357"
+ },
+ {
+  "query": "Which document names controlled document trigger as its primary evidence?",
+  "expected_document_ids": [
+   "POL-IP17-DOC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "document_control",
+  "group": "POL-IP17-DOC",
+  "split": "dev",
+  "query_id": "B0358"
+ },
+ {
+  "query": "Which testing document addresses retest condition?",
+  "expected_document_ids": [
+   "TST-IP17-FUN-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "functional",
+  "group": "TST-IP17-FUN",
+  "split": "val",
+  "query_id": "B0359"
+ },
+ {
+  "query": "Which document is centered on packaging configuration?",
+  "expected_document_ids": [
+   "LOG-IP17-PKG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "packaging",
+  "group": "LOG-IP17-PKG",
+  "split": "dev",
+  "query_id": "B0360"
+ },
+ {
+  "query": "Which document names battery functional state as its primary evidence?",
+  "expected_document_ids": [
+   "TST-IP17-BAT-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "battery",
+  "group": "TST-IP17-BAT",
+  "split": "val",
+  "query_id": "B0361"
+ },
+ {
+  "query": "Which policy management document addresses final product release evidence?",
+  "expected_document_ids": [
+   "POL-IP17-QA-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "quality",
+  "group": "POL-IP17-QA",
+  "split": "dev",
+  "query_id": "B0362"
+ },
+ {
+  "query": "Which document is centered on validation package?",
+  "expected_document_ids": [
+   "ENG-IP17-VAL-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "validation",
+  "group": "ENG-IP17-VAL",
+  "split": "test",
+  "query_id": "B0363"
+ },
+ {
+  "query": "Which document names production release package as its primary evidence?",
+  "expected_document_ids": [
+   "APR-IP17-PR-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "production_release",
+  "group": "APR-IP17-PR",
+  "split": "dev",
+  "query_id": "B0364"
+ },
+ {
+  "query": "Which policy management document addresses causal evidence?",
+  "expected_document_ids": [
+   "POL-IP17-SUP-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_management",
+  "group": "POL-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0365"
+ },
+ {
+  "query": "Which document is centered on record class?",
+  "expected_document_ids": [
+   "CMP-IP17-RET-001",
+   "POL-IP17-DOC-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "record_retention",
+  "group": "CMP-IP17-RET",
+  "split": "test",
+  "query_id": "B0366"
+ },
+ {
+  "query": "Which document names disclosure request as its primary evidence?",
+  "expected_document_ids": [
+   "POL-IP17-SEC-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "information_security",
+  "group": "POL-IP17-SEC",
+  "split": "dev",
+  "query_id": "B0367"
+ },
+ {
+  "query": "Which manufacturing document addresses inspection point?",
+  "expected_document_ids": [
+   "MFG-IP17-IN-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "inspection",
+  "group": "MFG-IP17-IN",
+  "split": "dev",
+  "query_id": "B0368"
+ },
+ {
+  "query": "Which document is centered on production change notification trigger?",
+  "expected_document_ids": [
+   "POL-IP17-EC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "engineering_change",
+  "group": "POL-IP17-EC",
+  "split": "dev",
+  "query_id": "B0369"
+ },
+ {
+  "query": "Which document names quality management trigger as its primary evidence?",
+  "expected_document_ids": [
+   "POL-IP17-QA-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "quality",
+  "group": "POL-IP17-QA",
+  "split": "dev",
+  "query_id": "B0370"
+ },
+ {
+  "query": "Which approval management document addresses hold reason?",
+  "expected_document_ids": [
+   "APR-IP17-MAT-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "material_release",
+  "group": "APR-IP17-MAT",
+  "split": "dev",
+  "query_id": "B0371"
+ },
+ {
+  "query": "Which document is centered on visual inspection area?",
+  "expected_document_ids": [
+   "QIP-IP17-FQI-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "final_inspection",
+  "group": "QIP-IP17-FQI",
+  "split": "dev",
+  "query_id": "B0372"
+ },
+ {
+  "query": "Which document names supplier conditional approval trigger as its primary evidence?",
+  "expected_document_ids": [
+   "APR-IP17-SUP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_approval",
+  "group": "APR-IP17-SUP",
+  "split": "test",
+  "query_id": "B0373"
+ },
+ {
+  "query": "Which procurement document addresses recurring issue?",
+  "expected_document_ids": [
+   "PROC-IP17-SUP-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_evaluation",
+  "group": "PROC-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0374"
+ },
+ {
+  "query": "Which document is centered on revision obsolescence trigger?",
+  "expected_document_ids": [
+   "POL-IP17-DOC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "document_control",
+  "group": "POL-IP17-DOC",
+  "split": "dev",
+  "query_id": "B0375"
+ },
+ {
+  "query": "Which document names label version as its primary evidence?",
+  "expected_document_ids": [
+   "LOG-IP17-PKG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "packaging",
+  "group": "LOG-IP17-PKG",
+  "split": "dev",
+  "query_id": "B0376"
+ },
+ {
+  "query": "Which manufacturing document addresses post-rework condition?",
+  "expected_document_ids": [
+   "MFG-IP17-RW-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "rework",
+  "group": "MFG-IP17-RW",
+  "split": "dev",
+  "query_id": "B0377"
+ },
+ {
+  "query": "Which document is centered on previous configuration?",
+  "expected_document_ids": [
+   "MFG-IP17-LS-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "line_setup",
+  "group": "MFG-IP17-LS",
+  "split": "val",
+  "query_id": "B0378"
+ },
+ {
+  "query": "Which document names requirement traceability trigger as its primary evidence?",
+  "expected_document_ids": [
+   "ENG-IP17-REQ-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "requirements",
+  "group": "ENG-IP17-REQ",
+  "split": "test",
+  "query_id": "B0379"
+ },
+ {
+  "query": "Which testing document addresses evidence preservation?",
+  "expected_document_ids": [
+   "TST-IP17-REL-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "reliability",
+  "group": "TST-IP17-REL",
+  "split": "dev",
+  "query_id": "B0380"
+ },
+ {
+  "query": "Which document is centered on workplace hazard?",
+  "expected_document_ids": [
+   "POL-IP17-SAF-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "workplace_safety",
+  "group": "POL-IP17-SAF",
+  "split": "dev",
+  "query_id": "B0381"
+ },
+ {
+  "query": "Which document names standard clause as its primary evidence?",
+  "expected_document_ids": [
+   "CMP-IP17-STD-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "standards",
+  "group": "CMP-IP17-STD",
+  "split": "test",
+  "query_id": "B0382"
+ },
+ {
+  "query": "Which QA/QC document addresses effectiveness verification evidence?",
+  "expected_document_ids": [
+   "QIP-IP17-PAP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "preventive_action",
+  "group": "QIP-IP17-PAP",
+  "split": "test",
+  "query_id": "B0383"
+ },
+ {
+  "query": "Which document is centered on document to unit traceability trigger?",
+  "expected_document_ids": [
+   "CMP-IP17-TRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "traceability",
+  "group": "CMP-IP17-TRC",
+  "split": "val",
+  "query_id": "B0384"
+ },
+ {
+  "query": "Which document names purchase-order revision as its primary evidence?",
+  "expected_document_ids": [
+   "PROC-IP17-PO-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "purchasing",
+  "group": "PROC-IP17-PO",
+  "split": "dev",
+  "query_id": "B0385"
+ },
+ {
+  "query": "Which procurement document addresses approved source?",
+  "expected_document_ids": [
+   "PROC-IP17-PO-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "purchasing",
+  "group": "PROC-IP17-PO",
+  "split": "dev",
+  "query_id": "B0386"
+ },
+ {
+  "query": "Which document is centered on temporary specification deviation approval trigger?",
+  "expected_document_ids": [
+   "APR-IP17-DEV-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "deviation",
+  "group": "APR-IP17-DEV",
+  "split": "val",
+  "query_id": "B0387"
+ },
+ {
+  "query": "Which document names rework request as its primary evidence?",
+  "expected_document_ids": [
+   "MFG-IP17-RW-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "rework",
+  "group": "MFG-IP17-RW",
+  "split": "dev",
+  "query_id": "B0388"
+ },
+ {
+  "query": "Which manufacturing document addresses measurement record?",
+  "expected_document_ids": [
+   "MFG-IP17-PC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "process_control",
+  "group": "MFG-IP17-PC",
+  "split": "test",
+  "query_id": "B0389"
+ },
+ {
+  "query": "Which document names product traceability trigger as its primary evidence?",
+  "expected_document_ids": [
+   "CMP-IP17-TRC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "traceability",
+  "group": "CMP-IP17-TRC",
+  "split": "val",
+  "query_id": "B0390"
+ },
+ {
+  "query": "Which policy management document addresses production line qualification evidence?",
+  "expected_document_ids": [
+   "POL-IP17-MFG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "manufacturing",
+  "group": "POL-IP17-MFG",
+  "split": "test",
+  "query_id": "B0391"
+ },
+ {
+  "query": "Which document is centered on incoming quality trigger?",
+  "expected_document_ids": [
+   "POL-IP17-QA-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "quality",
+  "group": "POL-IP17-QA",
+  "split": "dev",
+  "query_id": "B0392"
+ },
+ {
+  "query": "Which document names pilot build release approval trigger as its primary evidence?",
+  "expected_document_ids": [
+   "APR-IP17-PR-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "production_release",
+  "group": "APR-IP17-PR",
+  "split": "dev",
+  "query_id": "B0393"
+ },
+ {
+  "query": "Which logistics document addresses hold reason?",
+  "expected_document_ids": [
+   "LOG-IP17-WHS-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "warehouse",
+  "group": "LOG-IP17-WHS",
+  "split": "val",
+  "query_id": "B0394"
+ },
+ {
+  "query": "Which document is centered on final quality criterion?",
+  "expected_document_ids": [
+   "QIP-IP17-FQI-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "final_inspection",
+  "group": "QIP-IP17-FQI",
+  "split": "dev",
+  "query_id": "B0395"
+ },
+ {
+  "query": "Which document names environmental aspect as its primary evidence?",
+  "expected_document_ids": [
+   "POL-IP17-ENV-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "environmental",
+  "group": "POL-IP17-ENV",
+  "split": "dev",
+  "query_id": "B0396"
+ },
+ {
+  "query": "Which logistics document addresses batch linkage?",
+  "expected_document_ids": [
+   "LOG-IP17-TRC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "traceability",
+  "group": "LOG-IP17-TRC",
+  "split": "dev",
+  "query_id": "B0397"
+ },
+ {
+  "query": "Which document is centered on engineering change trigger?",
+  "expected_document_ids": [
+   "POL-IP17-EC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "engineering_change",
+  "group": "POL-IP17-EC",
+  "split": "dev",
+  "query_id": "B0398"
+ },
+ {
+  "query": "Which document names material/waste category as its primary evidence?",
+  "expected_document_ids": [
+   "POL-IP17-ENV-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "environmental",
+  "group": "POL-IP17-ENV",
+  "split": "dev",
+  "query_id": "B0399"
+ },
+ {
+  "query": "Which logistics document addresses sensitive component handling evidence?",
+  "expected_document_ids": [
+   "LOG-IP17-MAT-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "material_handling",
+  "group": "LOG-IP17-MAT",
+  "split": "val",
+  "query_id": "B0400"
+ },
+ {
+  "query": "Which document is centered on containment boundary?",
+  "expected_document_ids": [
+   "ENG-IP17-FA-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "failure_analysis",
+  "group": "ENG-IP17-FA",
+  "split": "dev",
+  "query_id": "B0401"
+ },
+ {
+  "query": "Which document names engineering change conditional approval trigger as its primary evidence?",
+  "expected_document_ids": [
+   "APR-IP17-EC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "engineering_change",
+  "group": "APR-IP17-EC",
+  "split": "test",
+  "query_id": "B0402"
+ },
+ {
+  "query": "Which QA/QC document addresses candidate cause?",
+  "expected_document_ids": [
+   "QIP-IP17-CAP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "corrective_action",
+  "group": "QIP-IP17-CAP",
+  "split": "dev",
+  "query_id": "B0403"
+ },
+ {
+  "query": "Which document is centered on in process quality inspection trigger?",
+  "expected_document_ids": [
+   "QIP-IP17-IPQ-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "in_process_inspection",
+  "group": "QIP-IP17-IPQ",
+  "split": "val",
+  "query_id": "B0404"
+ },
+ {
+  "query": "Which document names validation objective as its primary evidence?",
+  "expected_document_ids": [
+   "ENG-IP17-VAL-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "validation",
+  "group": "ENG-IP17-VAL",
+  "split": "test",
+  "query_id": "B0405"
+ },
+ {
+  "query": "Which compliance document addresses sampled evidence?",
+  "expected_document_ids": [
+   "CMP-IP17-AUD-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "audit",
+  "group": "CMP-IP17-AUD",
+  "split": "test",
+  "query_id": "B0406"
+ },
+ {
+  "query": "Which document is centered on engineering requirements management trigger?",
+  "expected_document_ids": [
+   "ENG-IP17-REQ-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "requirements",
+  "group": "ENG-IP17-REQ",
+  "split": "test",
+  "query_id": "B0407"
+ },
+ {
+  "query": "Which document names supplier quality management trigger as its primary evidence?",
+  "expected_document_ids": [
+   "POL-IP17-SUP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_management",
+  "group": "POL-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0408"
+ },
+ {
+  "query": "Which approval management document addresses incoming material release approval evidence?",
+  "expected_document_ids": [
+   "APR-IP17-MAT-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "material_release",
+  "group": "APR-IP17-MAT",
+  "split": "dev",
+  "query_id": "B0409"
+ },
+ {
+  "query": "Which document is centered on defect symptom?",
+  "expected_document_ids": [
+   "QIP-IP17-DEF-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "defect_management",
+  "group": "QIP-IP17-DEF",
+  "split": "test",
+  "query_id": "B0410"
+ },
+ {
+  "query": "Which document names logistics event as its primary evidence?",
+  "expected_document_ids": [
+   "LOG-IP17-TRC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "traceability",
+  "group": "LOG-IP17-TRC",
+  "split": "dev",
+  "query_id": "B0411"
+ },
+ {
+  "query": "Which procurement document addresses material nonconformance evidence?",
+  "expected_document_ids": [
+   "PROC-IP17-MAT-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "incoming_material",
+  "group": "PROC-IP17-MAT",
+  "split": "val",
+  "query_id": "B0412"
+ },
+ {
+  "query": "Which document is centered on assessment scope?",
+  "expected_document_ids": [
+   "CMP-IP17-AUD-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "audit",
+  "group": "CMP-IP17-AUD",
+  "split": "test",
+  "query_id": "B0413"
+ },
+ {
+  "query": "Which document names change request as its primary evidence?",
+  "expected_document_ids": [
+   "ENG-IP17-EC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "engineering_change",
+  "group": "ENG-IP17-EC",
+  "split": "val",
+  "query_id": "B0414"
+ },
+ {
+  "query": "Which policy management document addresses immediate control?",
+  "expected_document_ids": [
+   "POL-IP17-SAF-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "workplace_safety",
+  "group": "POL-IP17-SAF",
+  "split": "dev",
+  "query_id": "B0415"
+ },
+ {
+  "query": "Which document is centered on approved change package?",
+  "expected_document_ids": [
+   "ENG-IP17-EC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "engineering_change",
+  "group": "ENG-IP17-EC",
+  "split": "val",
+  "query_id": "B0416"
+ },
+ {
+  "query": "Which document names tool/fixture identity as its primary evidence?",
+  "expected_document_ids": [
+   "MFG-IP17-WS-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "workstation",
+  "group": "MFG-IP17-WS",
+  "split": "dev",
+  "query_id": "B0417"
+ },
+ {
+  "query": "Which logistics document addresses release prerequisite?",
+  "expected_document_ids": [
+   "LOG-IP17-SHP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "shipment",
+  "group": "LOG-IP17-SHP",
+  "split": "val",
+  "query_id": "B0418"
+ },
+ {
+  "query": "Which document is centered on manufacturing process trigger?",
+  "expected_document_ids": [
+   "POL-IP17-MFG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "manufacturing",
+  "group": "POL-IP17-MFG",
+  "split": "test",
+  "query_id": "B0419"
+ },
+ {
+  "query": "Which document names shipment exception as its primary evidence?",
+  "expected_document_ids": [
+   "LOG-IP17-SHP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "shipment",
+  "group": "LOG-IP17-SHP",
+  "split": "val",
+  "query_id": "B0420"
+ },
+ {
+  "query": "Which manufacturing document addresses trend or excursion?",
+  "expected_document_ids": [
+   "MFG-IP17-PC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "process_control",
+  "group": "MFG-IP17-PC",
+  "split": "test",
+  "query_id": "B0421"
+ },
+ {
+  "query": "Which document is centered on reliability objective?",
+  "expected_document_ids": [
+   "TST-IP17-REL-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "reliability",
+  "group": "TST-IP17-REL",
+  "split": "dev",
+  "query_id": "B0422"
+ },
+ {
+  "query": "Which document names supplier product change notification trigger as its primary evidence?",
+  "expected_document_ids": [
+   "PROC-IP17-CHG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_change",
+  "group": "PROC-IP17-CHG",
+  "split": "test",
+  "query_id": "B0423"
+ },
+ {
+  "query": "Which QA/QC document addresses inspection attribute?",
+  "expected_document_ids": [
+   "QIP-IP17-IQC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "incoming_inspection",
+  "group": "QIP-IP17-IQC",
+  "split": "dev",
+  "query_id": "B0424"
+ },
+ {
+  "query": "Which document is centered on regulatory evidence package?",
+  "expected_document_ids": [
+   "CMP-IP17-REG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "regulatory",
+  "group": "CMP-IP17-REG",
+  "split": "dev",
+  "query_id": "B0425"
+ },
+ {
+  "query": "Which document names conformance requirement as its primary evidence?",
+  "expected_document_ids": [
+   "CMP-IP17-STD-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "standards",
+  "group": "CMP-IP17-STD",
+  "split": "test",
+  "query_id": "B0426"
+ },
+ {
+  "query": "Which QA/QC document addresses causal evidence?",
+  "expected_document_ids": [
+   "QIP-IP17-CAP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "corrective_action",
+  "group": "QIP-IP17-CAP",
+  "split": "dev",
+  "query_id": "B0427"
+ },
+ {
+  "query": "Which document is centered on failure symptom?",
+  "expected_document_ids": [
+   "ENG-IP17-FA-001",
+   "TST-IP17-REL-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "failure_analysis",
+  "group": "ENG-IP17-FA",
+  "split": "dev",
+  "query_id": "B0428"
+ },
+ {
+  "query": "Which document names supplier change notification trigger as its primary evidence?",
+  "expected_document_ids": [
+   "POL-IP17-SUP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_management",
+  "group": "POL-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0429"
+ },
+ {
+  "query": "Which testing document addresses capture configuration?",
+  "expected_document_ids": [
+   "TST-IP17-CAM-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "camera",
+  "group": "TST-IP17-CAM",
+  "split": "test",
+  "query_id": "B0430"
+ },
+ {
+  "query": "Which document is centered on qualification evidence?",
+  "expected_document_ids": [
+   "APR-IP17-SUP-001",
+   "PROC-IP17-SUP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "supplier_onboarding",
+  "group": "PROC-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0431"
+ },
+ {
+  "query": "Which document names workstation identity as its primary evidence?",
+  "expected_document_ids": [
+   "MFG-IP17-WS-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "workstation",
+  "group": "MFG-IP17-WS",
+  "split": "dev",
+  "query_id": "B0432"
+ },
+ {
+  "query": "Which testing document addresses precondition?",
+  "expected_document_ids": [
+   "TST-IP17-ENV-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "environmental",
+  "group": "TST-IP17-ENV",
+  "split": "test",
+  "query_id": "B0433"
+ },
+ {
+  "query": "Which document is centered on in line inspection trigger?",
+  "expected_document_ids": [
+   "MFG-IP17-IN-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "inspection",
+  "group": "MFG-IP17-IN",
+  "split": "dev",
+  "query_id": "B0434"
+ },
+ {
+  "query": "Which document names equipment hazard as its primary evidence?",
+  "expected_document_ids": [
+   "POL-IP17-SAF-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "workplace_safety",
+  "group": "POL-IP17-SAF",
+  "split": "dev",
+  "query_id": "B0435"
+ },
+ {
+  "query": "Which document is centered on stress profile?",
+  "expected_document_ids": [
+   "TST-IP17-ENV-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "environmental",
+  "group": "TST-IP17-ENV",
+  "split": "test",
+  "query_id": "B0436"
+ },
+ {
+  "query": "Which document names engineering change approval trigger as its primary evidence?",
+  "expected_document_ids": [
+   "APR-IP17-EC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "engineering_change",
+  "group": "APR-IP17-EC",
+  "split": "test",
+  "query_id": "B0437"
+ },
+ {
+  "query": "Which QA/QC document addresses quality status?",
+  "expected_document_ids": [
+   "QIP-IP17-REL-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "final_release",
+  "group": "QIP-IP17-REL",
+  "split": "dev",
+  "query_id": "B0438"
+ },
+ {
+  "query": "Which document is centered on manufacturing rework trigger?",
+  "expected_document_ids": [
+   "POL-IP17-MFG-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "manufacturing",
+  "group": "POL-IP17-MFG",
+  "split": "test",
+  "query_id": "B0439"
+ },
+ {
+  "query": "Which document names display defect as its primary evidence?",
+  "expected_document_ids": [
+   "TST-IP17-DSP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "display",
+  "group": "TST-IP17-DSP",
+  "split": "dev",
+  "query_id": "B0440"
+ },
+ {
+  "query": "Which approval management document addresses process deviation approval evidence?",
+  "expected_document_ids": [
+   "APR-IP17-DEV-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "deviation",
+  "group": "APR-IP17-DEV",
+  "split": "val",
+  "query_id": "B0441"
+ },
+ {
+  "query": "Which document is centered on classified defect?",
+  "expected_document_ids": [
+   "QIP-IP17-DEF-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "defect_management",
+  "group": "QIP-IP17-DEF",
+  "split": "test",
+  "query_id": "B0442"
+ },
+ {
+  "query": "Which document names battery screening state as its primary evidence?",
+  "expected_document_ids": [
+   "TST-IP17-BAT-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "battery",
+  "group": "TST-IP17-BAT",
+  "split": "val",
+  "query_id": "B0443"
+ },
+ {
+  "query": "Which policy management document addresses emergency engineering change evidence?",
+  "expected_document_ids": [
+   "POL-IP17-EC-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "engineering_change",
+  "group": "POL-IP17-EC",
+  "split": "dev",
+  "query_id": "B0444"
+ },
+ {
+  "query": "Which document is centered on data class?",
+  "expected_document_ids": [
+   "POL-IP17-SEC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "information_security",
+  "group": "POL-IP17-SEC",
+  "split": "dev",
+  "query_id": "B0445"
+ },
+ {
+  "query": "Which document names environmental event as its primary evidence?",
+  "expected_document_ids": [
+   "POL-IP17-ENV-003"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "environmental",
+  "group": "POL-IP17-ENV",
+  "split": "dev",
+  "query_id": "B0446"
+ },
+ {
+  "query": "Which policy management document addresses access request?",
+  "expected_document_ids": [
+   "POL-IP17-SEC-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "information_security",
+  "group": "POL-IP17-SEC",
+  "split": "dev",
+  "query_id": "B0447"
+ },
+ {
+  "query": "Which document is centered on inspection finding?",
+  "expected_document_ids": [
+   "QIP-IP17-IPQ-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "in_process_inspection",
+  "group": "QIP-IP17-IPQ",
+  "split": "val",
+  "query_id": "B0448"
+ },
+ {
+  "query": "Which document names review baseline as its primary evidence?",
+  "expected_document_ids": [
+   "ENG-IP17-DR-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "design_review",
+  "group": "ENG-IP17-DR",
+  "split": "test",
+  "query_id": "B0449"
+ },
+ {
+  "query": "Which QA/QC document addresses preventive control?",
+  "expected_document_ids": [
+   "QIP-IP17-PAP-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "preventive_action",
+  "group": "QIP-IP17-PAP",
+  "split": "test",
+  "query_id": "B0450"
+ },
+ {
+  "query": "Which document is centered on onboarding prerequisite?",
+  "expected_document_ids": [
+   "PROC-IP17-SUP-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_onboarding",
+  "group": "PROC-IP17-SUP",
+  "split": "dev",
+  "query_id": "B0451"
+ },
+ {
+  "query": "Which document names supplier lot as its primary evidence?",
+  "expected_document_ids": [
+   "QIP-IP17-IQC-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "incoming_inspection",
+  "group": "QIP-IP17-IQC",
+  "split": "dev",
+  "query_id": "B0452"
+ },
+ {
+  "query": "Which procurement document addresses supplier process change review evidence?",
+  "expected_document_ids": [
+   "PROC-IP17-CHG-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "supplier_change",
+  "group": "PROC-IP17-CHG",
+  "split": "test",
+  "query_id": "B0453"
+ },
+ {
+  "query": "Which document names line configuration as its primary evidence?",
+  "expected_document_ids": [
+   "MFG-IP17-LS-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "line_setup",
+  "group": "MFG-IP17-LS",
+  "split": "val",
+  "query_id": "B0454"
+ },
+ {
+  "query": "Which compliance document addresses applicability question?",
+  "expected_document_ids": [
+   "CMP-IP17-REG-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "regulatory",
+  "group": "CMP-IP17-REG",
+  "split": "dev",
+  "query_id": "B0455"
+ },
+ {
+  "query": "Which document is centered on batch release checklist?",
+  "expected_document_ids": [
+   "APR-IP17-QR-002",
+   "QIP-IP17-REL-002"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "multi_gold",
+  "n_gold": 2,
+  "topic": "quality_release",
+  "group": "APR-IP17-QR",
+  "split": "test",
+  "query_id": "B0456"
+ },
+ {
+  "query": "Which document names functional test execution trigger as its primary evidence?",
+  "expected_document_ids": [
+   "TST-IP17-FUN-001"
+  ],
+  "answerable": true,
+  "expected_bucket": "unstructured",
+  "slice": "focus_phrase",
+  "query_type": "procedure",
+  "ambiguity": "unambiguous",
+  "n_gold": 1,
+  "topic": "functional",
+  "group": "TST-IP17-FUN",
+  "split": "val",
+  "query_id": "B0457"
+ },
+ {
+  "query": "What is the battery capacity of the Samsung Galaxy S25?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:0",
+  "split": "dev",
+  "query_id": "B0458"
+ },
+ {
+  "query": "What is the retail price of the iPhone 17 in US dollars?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:1",
+  "split": "dev",
+  "query_id": "B0459"
+ },
+ {
+  "query": "How long is the warranty period for the iPhone 17?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:2",
+  "split": "test",
+  "query_id": "B0460"
+ },
+ {
+  "query": "Who is the chief executive officer of Foxconn?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:3",
+  "split": "val",
+  "query_id": "B0461"
+ },
+ {
+  "query": "Which Android version does the product ship with?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:4",
+  "split": "test",
+  "query_id": "B0462"
+ },
+ {
+  "query": "How many employees work at the Foxconn assembly plant?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:5",
+  "split": "val",
+  "query_id": "B0463"
+ },
+ {
+  "query": "What is the carbon footprint of the iPhone 17?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:6",
+  "split": "test",
+  "query_id": "B0464"
+ },
+ {
+  "query": "Does the iPhone 17 support satellite messaging?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:7",
+  "split": "test",
+  "query_id": "B0465"
+ },
+ {
+  "query": "What is the stock price of Apple today?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:8",
+  "split": "val",
+  "query_id": "B0466"
+ },
+ {
+  "query": "Which cloud provider hosts the iCloud backups?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:9",
+  "split": "dev",
+  "query_id": "B0467"
+ },
+ {
+  "query": "What are the Apple Watch strap materials?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:11",
+  "split": "test",
+  "query_id": "B0468"
+ },
+ {
+  "query": "What is the maximum depth of water resistance in metres?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:12",
+  "split": "dev",
+  "query_id": "B0469"
+ },
+ {
+  "query": "Which factory location in Vietnam builds the device?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:13",
+  "split": "dev",
+  "query_id": "B0470"
+ },
+ {
+  "query": "What is the wireless earbuds battery life?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:14",
+  "split": "dev",
+  "query_id": "B0471"
+ },
+ {
+  "query": "How much does AppleCare+ cost per month?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:15",
+  "split": "dev",
+  "query_id": "B0472"
+ },
+ {
+  "query": "What is the national holiday schedule for assembly workers?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:16",
+  "split": "dev",
+  "query_id": "B0473"
+ },
+ {
+  "query": "Which payment processor handles supplier invoices?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:17",
+  "split": "dev",
+  "query_id": "B0474"
+ },
+ {
+  "query": "What is the fingerprint sensor vendor?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:18",
+  "split": "val",
+  "query_id": "B0475"
+ },
+ {
+  "query": "What is the thermal design power of the Snapdragon chip?",
+  "expected_document_ids": [],
+  "answerable": false,
+  "expected_bucket": "none",
+  "slice": "unanswerable",
+  "query_type": "no_answer",
+  "ambiguity": "none",
+  "n_gold": 0,
+  "topic": "",
+  "group": "na:19",
+  "split": "test",
+  "query_id": "B0476"
+ }
+]

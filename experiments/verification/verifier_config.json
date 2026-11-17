@@ -1,0 +1,36 @@
+{
+ "min_attr_cov": 1.0,
+ "tie_margin": 0.25,
+ "nli_entail": 0.6,
+ "nli_contra": 0.6,
+ "keyterm_min": 0.4,
+ "textual_nli": 0.5,
+ "top_k": 6,
+ "retrieval": "hybrid",
+ "use_lookup": true,
+ "use_subject": true,
+ "use_nli": true,
+ "use_keyterm_guard": true,
+ "use_revision": true,
+ "use_attribution": true,
+ "use_router": true,
+ "embedding_model": "all-MiniLM-L6-v2",
+ "domain_classifier": "retrieval",
+ "similarity_threshold": 0.56,
+ "calibration": {
+  "xs": [
+   0.526,
+   0.652,
+   1.0
+  ],
+  "ys": [
+   0.02,
+   0.98,
+   0.98
+  ]
+ },
+ "apply_calibration": false,
+ "nli_model": "cross-encoder/nli-deberta-v3-small",
+ "tuned_on": "dev",
+ "frozen_at": "20261026_141709"
+}

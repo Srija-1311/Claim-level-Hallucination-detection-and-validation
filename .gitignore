@@ -1,0 +1,19 @@
+# secrets
+.env
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+# local data and caches
+data/raw/
+.data/
+.cache/
+*.bak
+# frontend
+frontend/node_modules/
+frontend/dist/
+# generated experiment output (keep OBSERVATIONS.md and the curated grid_*.md summaries)
+experiments/retrieval/results/*.csv
+experiments/retrieval/results/*.json

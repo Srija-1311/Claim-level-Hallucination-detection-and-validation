@@ -1,0 +1,2005 @@
+{
+ "stage": "dev",
+ "timestamp": "20261026_031904",
+ "nli_model": "cross-encoder/nli-deberta-v3-small",
+ "n_claims": 245,
+ "label_counts": {
+  "misattributed": 42,
+  "contradicted": 80,
+  "supported": 99,
+  "unverifiable": 24
+ },
+ "model_selection": {
+  "all-MiniLM-L6-v2": {
+   "hybrid_recall@5": 0.9909502262443439,
+   "hybrid_mrr@5": 0.9422322775263953,
+   "macro_f1": 0.9507473505768265
+  },
+  "BAAI/bge-small-en-v1.5": {
+   "hybrid_recall@5": 0.995475113122172,
+   "hybrid_mrr@5": 0.9680241327300151,
+   "macro_f1": 0.9449867794493013
+  },
+  "intfloat/e5-small-v2": {
+   "hybrid_recall@5": 1.0,
+   "hybrid_mrr@5": 0.9796380090497737,
+   "macro_f1": 0.9478712826098664
+  }
+ },
+ "embedding_model": "all-MiniLM-L6-v2",
+ "domain": {
+  "tfidf": {
+   "accuracy": 0.7551020408163265,
+   "macro_f1": 0.6013811276180091,
+   "per_class": {
+    "product_specs": {
+     "precision": 0.9090909090909091,
+     "recall": 0.9090909090909091,
+     "f1": 0.9090909090909091,
+     "support": 55
+    },
+    "internal_departments": {
+     "precision": 0.7074468085106383,
+     "recall": 0.9925373134328358,
+     "f1": 0.8260869565217391,
+     "support": 134
+    },
+    "external_bodies": {
+     "precision": 1.0,
+     "recall": 0.03571428571428571,
+     "f1": 0.0689655172413793,
+     "support": 56
+    }
+   },
+   "confusion": {
+    "product_specs": {
+     "product_specs": 50,
+     "internal_departments": 5,
+     "external_bodies": 0
+    },
+    "internal_departments": {
+     "product_specs": 1,
+     "internal_departments": 133,
+     "external_bodies": 0
+    },
+    "external_bodies": {
+     "product_specs": 4,
+     "internal_departments": 50,
+     "external_bodies": 2
+    }
+   },
+   "n": 245
+  },
+  "embedding": {
+   "accuracy": 0.726530612244898,
+   "macro_f1": 0.6044600938967136,
+   "per_class": {
+    "product_specs": {
+     "precision": 0.5977011494252874,
+     "recall": 0.9454545454545454,
+     "f1": 0.7323943661971831,
+     "support": 55
+    },
+    "internal_departments": {
+     "precision": 0.7866666666666666,
+     "recall": 0.8805970149253731,
+     "f1": 0.8309859154929576,
+     "support": 134
+    },
+    "external_bodies": {
+     "precision": 1.0,
+     "recall": 0.14285714285714285,
+     "f1": 0.25,
+     "support": 56
+    }
+   },
+   "confusion": {
+    "product_specs": {
+     "product_specs": 52,
+     "internal_departments": 3,
+     "external_bodies": 0
+    },
+    "internal_departments": {
+     "product_specs": 16,
+     "internal_departments": 118,
+     "external_bodies": 0
+    },
+    "external_bodies": {
+     "product_specs": 19,
+     "internal_departments": 29,
+     "external_bodies": 8
+    }
+   },
+   "n": 245
+  }
+ },
+ "domain_classifier": "embedding",
+ "config": {
+  "min_attr_cov": 1.0,
+  "tie_margin": 0.25,
+  "nli_entail": 0.6,
+  "nli_contra": 0.6,
+  "keyterm_min": 0.4,
+  "textual_nli": 0.5,
+  "top_k": 6,
+  "retrieval": "hybrid",
+  "use_lookup": true,
+  "use_subject": true,
+  "use_nli": true,
+  "use_keyterm_guard": true,
+  "use_revision": true,
+  "use_attribution": true,
+  "use_router": true
+ },
+ "retrieval": {
+  "lookup": {
+   "recall@1": 0.5294117647058824,
+   "recall@3": 0.6108597285067874,
+   "recall@5": 0.6108597285067874,
+   "mrr@5": 0.5678733031674208,
+   "n": 221,
+   "recall@5_ci95": [
+    0.5473981900452489,
+    0.6742081447963801
+   ],
+   "recall@5_by_origin": {
+    "fact": 1.0,
+    "focus": 0.0,
+    "revision": 0.0,
+    "step": 1.0,
+    "text": 0.0
+   }
+  },
+  "keyword": {
+   "recall@1": 0.9457013574660633,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "mrr@5": 0.9705882352941176,
+   "n": 221,
+   "recall@5_ci95": [
+    1.0,
+    1.0
+   ],
+   "recall@5_by_origin": {
+    "fact": 1.0,
+    "focus": 1.0,
+    "revision": 1.0,
+    "step": 1.0,
+    "text": 1.0
+   }
+  },
+  "vector": {
+   "recall@1": 0.746606334841629,
+   "recall@3": 0.9004524886877828,
+   "recall@5": 0.9321266968325792,
+   "mrr@5": 0.8236802413273001,
+   "n": 221,
+   "recall@5_ci95": [
+    0.8959276018099548,
+    0.9638009049773756
+   ],
+   "recall@5_by_origin": {
+    "fact": 0.8833333333333333,
+    "focus": 1.0,
+    "revision": 0.75,
+    "step": 1.0,
+    "text": 1.0
+   }
+  },
+  "hybrid": {
+   "recall@1": 0.9095022624434389,
+   "recall@3": 0.9728506787330317,
+   "recall@5": 0.9909502262443439,
+   "mrr@5": 0.9422322775263953,
+   "n": 221,
+   "recall@5_ci95": [
+    0.9773755656108597,
+    1.0
+   ],
+   "recall@5_by_origin": {
+    "fact": 0.9833333333333333,
+    "focus": 1.0,
+    "revision": 1.0,
+    "step": 1.0,
+    "text": 1.0
+   }
+  },
+  "concept+hybrid": {
+   "recall@1": 0.7782805429864253,
+   "recall@3": 0.9773755656108597,
+   "recall@5": 1.0,
+   "mrr@5": 0.8754901960784315,
+   "n": 221,
+   "recall@5_ci95": [
+    1.0,
+    1.0
+   ],
+   "recall@5_by_origin": {
+    "fact": 1.0,
+    "focus": 1.0,
+    "revision": 1.0,
+    "step": 1.0,
+    "text": 1.0
+   }
+  }
+ },
+ "similarity_threshold": 0.56,
+ "ablations": {
+  "B1 vector similarity only (no NLI)": {
+   "n": 245,
+   "accuracy": 0.4816326530612245,
+   "macro_f1": 0.3473709834469328,
+   "per_class": {
+    "supported": {
+     "precision": 0.45161290322580644,
+     "recall": 0.98989898989899,
+     "f1": 0.620253164556962,
+     "support": 99
+    },
+    "contradicted": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 80
+    },
+    "misattributed": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 42
+    },
+    "unverifiable": {
+     "precision": 0.7142857142857143,
+     "recall": 0.8333333333333334,
+     "f1": 0.7692307692307692,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9642857142857143,
+    "recall": 0.18493150684931506,
+    "f1": 0.31034482758620685,
+    "positives": 146,
+    "flagged": 28
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 99,
+     "accuracy": 0.98989898989899
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.7777777777777778
+    },
+    "misattributed": {
+     "n": 42,
+     "accuracy": 0.0
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 0.0
+    },
+    "wrong_value": {
+     "n": 78,
+     "accuracy": 0.0
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.7777777777777778
+    },
+    "fact": {
+     "n": 120,
+     "accuracy": 0.4
+    },
+    "focus": {
+     "n": 28,
+     "accuracy": 0.5714285714285714
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 0.5
+    },
+    "step": {
+     "n": 15,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 54,
+     "accuracy": 0.3148148148148148
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 98,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "contradicted": {
+     "supported": 74,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 6
+    },
+    "misattributed": {
+     "supported": 41,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 4,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 20
+    }
+   },
+   "outdated_typed": 0
+  },
+  "B2 vector + NLI": {
+   "n": 245,
+   "accuracy": 0.746938775510204,
+   "macro_f1": 0.6105581140401704,
+   "per_class": {
+    "supported": {
+     "precision": 0.6842105263157895,
+     "recall": 0.9191919191919192,
+     "f1": 0.7844827586206896,
+     "support": 99
+    },
+    "contradicted": {
+     "precision": 0.8064516129032258,
+     "recall": 0.9375,
+     "f1": 0.8670520231213872,
+     "support": 80
+    },
+    "misattributed": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 42
+    },
+    "unverifiable": {
+     "precision": 0.8947368421052632,
+     "recall": 0.7083333333333334,
+     "f1": 0.7906976744186046,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9285714285714286,
+    "recall": 0.7123287671232876,
+    "f1": 0.8062015503875969,
+    "positives": 146,
+    "flagged": 112
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 99,
+     "accuracy": 0.9191919191919192
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.6111111111111112
+    },
+    "misattributed": {
+     "n": 42,
+     "accuracy": 0.0
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 78,
+     "accuracy": 0.9358974358974359
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.6111111111111112
+    },
+    "fact": {
+     "n": 120,
+     "accuracy": 0.725
+    },
+    "focus": {
+     "n": 28,
+     "accuracy": 0.8928571428571429
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 15,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 54,
+     "accuracy": 0.6481481481481481
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 91,
+     "contradicted": 8,
+     "misattributed": 0,
+     "unverifiable": 0
+    },
+    "contradicted": {
+     "supported": 3,
+     "contradicted": 75,
+     "misattributed": 0,
+     "unverifiable": 2
+    },
+    "misattributed": {
+     "supported": 39,
+     "contradicted": 3,
+     "misattributed": 0,
+     "unverifiable": 0
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 7,
+     "misattributed": 0,
+     "unverifiable": 17
+    }
+   },
+   "outdated_typed": 0
+  },
+  "B3 vector + NLI + misattribution": {
+   "n": 245,
+   "accuracy": 0.9061224489795918,
+   "macro_f1": 0.88931651853914,
+   "per_class": {
+    "supported": {
+     "precision": 0.9680851063829787,
+     "recall": 0.9191919191919192,
+     "f1": 0.9430051813471503,
+     "support": 99
+    },
+    "contradicted": {
+     "precision": 0.8085106382978723,
+     "recall": 0.95,
+     "f1": 0.8735632183908046,
+     "support": 80
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.9047619047619048,
+     "f1": 0.9500000000000001,
+     "support": 42
+    },
+    "unverifiable": {
+     "precision": 0.8947368421052632,
+     "recall": 0.7083333333333334,
+     "f1": 0.7906976744186046,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9470198675496688,
+    "recall": 0.9794520547945206,
+    "f1": 0.962962962962963,
+    "positives": 146,
+    "flagged": 151
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 99,
+     "accuracy": 0.9191919191919192
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.6111111111111112
+    },
+    "misattributed": {
+     "n": 42,
+     "accuracy": 0.9047619047619048
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 78,
+     "accuracy": 0.9487179487179487
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.6111111111111112
+    },
+    "fact": {
+     "n": 120,
+     "accuracy": 0.9
+    },
+    "focus": {
+     "n": 28,
+     "accuracy": 0.9285714285714286
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 15,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 54,
+     "accuracy": 0.9629629629629629
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 91,
+     "contradicted": 8,
+     "misattributed": 0,
+     "unverifiable": 0
+    },
+    "contradicted": {
+     "supported": 2,
+     "contradicted": 76,
+     "misattributed": 0,
+     "unverifiable": 2
+    },
+    "misattributed": {
+     "supported": 1,
+     "contradicted": 3,
+     "misattributed": 38,
+     "unverifiable": 0
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 7,
+     "misattributed": 0,
+     "unverifiable": 17
+    }
+   },
+   "outdated_typed": 0
+  },
+  "B4 keyword (BM25) + NLI + misattribution": {
+   "n": 245,
+   "accuracy": 0.926530612244898,
+   "macro_f1": 0.9059925838758561,
+   "per_class": {
+    "supported": {
+     "precision": 0.9411764705882353,
+     "recall": 0.9696969696969697,
+     "f1": 0.955223880597015,
+     "support": 99
+    },
+    "contradicted": {
+     "precision": 0.8809523809523809,
+     "recall": 0.925,
+     "f1": 0.9024390243902439,
+     "support": 80
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.9523809523809523,
+     "f1": 0.975609756097561,
+     "support": 42
+    },
+    "unverifiable": {
+     "precision": 0.8947368421052632,
+     "recall": 0.7083333333333334,
+     "f1": 0.7906976744186046,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9790209790209791,
+    "recall": 0.958904109589041,
+    "f1": 0.9688581314878892,
+    "positives": 146,
+    "flagged": 143
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 99,
+     "accuracy": 0.9696969696969697
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.6111111111111112
+    },
+    "misattributed": {
+     "n": 42,
+     "accuracy": 0.9523809523809523
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 78,
+     "accuracy": 0.9230769230769231
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.6111111111111112
+    },
+    "fact": {
+     "n": 120,
+     "accuracy": 0.9666666666666667
+    },
+    "focus": {
+     "n": 28,
+     "accuracy": 0.9285714285714286
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 15,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 54,
+     "accuracy": 0.9074074074074074
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 96,
+     "contradicted": 2,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "contradicted": {
+     "supported": 6,
+     "contradicted": 74,
+     "misattributed": 0,
+     "unverifiable": 0
+    },
+    "misattributed": {
+     "supported": 0,
+     "contradicted": 1,
+     "misattributed": 40,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 7,
+     "misattributed": 0,
+     "unverifiable": 17
+    }
+   },
+   "outdated_typed": 0
+  },
+  "B5 hybrid + NLI + misattribution": {
+   "n": 245,
+   "accuracy": 0.9428571428571428,
+   "macro_f1": 0.92180402998418,
+   "per_class": {
+    "supported": {
+     "precision": 0.96,
+     "recall": 0.9696969696969697,
+     "f1": 0.964824120603015,
+     "support": 99
+    },
+    "contradicted": {
+     "precision": 0.926829268292683,
+     "recall": 0.95,
+     "f1": 0.9382716049382716,
+     "support": 80
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.9523809523809523,
+     "f1": 0.975609756097561,
+     "support": 42
+    },
+    "unverifiable": {
+     "precision": 0.8260869565217391,
+     "recall": 0.7916666666666666,
+     "f1": 0.8085106382978724,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9793103448275862,
+    "recall": 0.9726027397260274,
+    "f1": 0.9759450171821304,
+    "positives": 146,
+    "flagged": 145
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 99,
+     "accuracy": 0.9696969696969697
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.7222222222222222
+    },
+    "misattributed": {
+     "n": 42,
+     "accuracy": 0.9523809523809523
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 78,
+     "accuracy": 0.9487179487179487
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.7222222222222222
+    },
+    "fact": {
+     "n": 120,
+     "accuracy": 0.9583333333333334
+    },
+    "focus": {
+     "n": 28,
+     "accuracy": 0.9642857142857143
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 15,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 54,
+     "accuracy": 0.9444444444444444
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 96,
+     "contradicted": 1,
+     "misattributed": 0,
+     "unverifiable": 2
+    },
+    "contradicted": {
+     "supported": 3,
+     "contradicted": 76,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "misattributed": {
+     "supported": 1,
+     "contradicted": 0,
+     "misattributed": 40,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 5,
+     "misattributed": 0,
+     "unverifiable": 19
+    }
+   },
+   "outdated_typed": 0
+  },
+  "B6 hybrid + NLI + guards (no lookup)": {
+   "n": 245,
+   "accuracy": 0.9346938775510204,
+   "macro_f1": 0.9201564765666692,
+   "per_class": {
+    "supported": {
+     "precision": 0.9787234042553191,
+     "recall": 0.9292929292929293,
+     "f1": 0.9533678756476683,
+     "support": 99
+    },
+    "contradicted": {
+     "precision": 0.9487179487179487,
+     "recall": 0.925,
+     "f1": 0.9367088607594937,
+     "support": 80
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.9285714285714286,
+     "f1": 0.962962962962963,
+     "support": 42
+    },
+    "unverifiable": {
+     "precision": 0.7058823529411765,
+     "recall": 1.0,
+     "f1": 0.8275862068965517,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9536423841059603,
+    "recall": 0.9863013698630136,
+    "f1": 0.9696969696969696,
+    "positives": 146,
+    "flagged": 151
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 99,
+     "accuracy": 0.9292929292929293
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 1.0
+    },
+    "misattributed": {
+     "n": 42,
+     "accuracy": 0.9285714285714286
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 78,
+     "accuracy": 0.9230769230769231
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 1.0
+    },
+    "fact": {
+     "n": 120,
+     "accuracy": 0.8916666666666667
+    },
+    "focus": {
+     "n": 28,
+     "accuracy": 0.9642857142857143
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 15,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 54,
+     "accuracy": 0.9629629629629629
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 92,
+     "contradicted": 3,
+     "misattributed": 0,
+     "unverifiable": 4
+    },
+    "contradicted": {
+     "supported": 2,
+     "contradicted": 74,
+     "misattributed": 0,
+     "unverifiable": 4
+    },
+    "misattributed": {
+     "supported": 0,
+     "contradicted": 1,
+     "misattributed": 39,
+     "unverifiable": 2
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 24
+    }
+   },
+   "outdated_typed": 1
+  },
+  "Full: lookup + concepts + value rules + hybrid + NLI + guards + attribution": {
+   "n": 245,
+   "accuracy": 0.9877551020408163,
+   "macro_f1": 0.9828903722379512,
+   "per_class": {
+    "supported": {
+     "precision": 0.98989898989899,
+     "recall": 0.98989898989899,
+     "f1": 0.98989898989899,
+     "support": 99
+    },
+    "contradicted": {
+     "precision": 1.0,
+     "recall": 0.9875,
+     "f1": 0.9937106918238994,
+     "support": 80
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.9761904761904762,
+     "f1": 0.9879518072289156,
+     "support": 42
+    },
+    "unverifiable": {
+     "precision": 0.9230769230769231,
+     "recall": 1.0,
+     "f1": 0.9600000000000001,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9931506849315068,
+    "recall": 0.9931506849315068,
+    "f1": 0.9931506849315068,
+    "positives": 146,
+    "flagged": 146
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 99,
+     "accuracy": 0.98989898989899
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 1.0
+    },
+    "misattributed": {
+     "n": 42,
+     "accuracy": 0.9761904761904762
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 78,
+     "accuracy": 0.9871794871794872
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 1.0
+    },
+    "fact": {
+     "n": 120,
+     "accuracy": 1.0
+    },
+    "focus": {
+     "n": 28,
+     "accuracy": 0.9642857142857143
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 15,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 54,
+     "accuracy": 0.9629629629629629
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 98,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "contradicted": {
+     "supported": 1,
+     "contradicted": 79,
+     "misattributed": 0,
+     "unverifiable": 0
+    },
+    "misattributed": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 41,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 24
+    }
+   },
+   "outdated_typed": 1
+  },
+  "Full - subject consistency": {
+   "n": 245,
+   "accuracy": 0.9795918367346939,
+   "macro_f1": 0.9772108817435347,
+   "per_class": {
+    "supported": {
+     "precision": 0.9702970297029703,
+     "recall": 0.98989898989899,
+     "f1": 0.98,
+     "support": 99
+    },
+    "contradicted": {
+     "precision": 1.0,
+     "recall": 0.9625,
+     "f1": 0.980891719745223,
+     "support": 80
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.9761904761904762,
+     "f1": 0.9879518072289156,
+     "support": 42
+    },
+    "unverifiable": {
+     "precision": 0.9230769230769231,
+     "recall": 1.0,
+     "f1": 0.9600000000000001,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9930555555555556,
+    "recall": 0.9794520547945206,
+    "f1": 0.9862068965517242,
+    "positives": 146,
+    "flagged": 144
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 99,
+     "accuracy": 0.98989898989899
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 1.0
+    },
+    "misattributed": {
+     "n": 42,
+     "accuracy": 0.9761904761904762
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 78,
+     "accuracy": 0.9615384615384616
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 1.0
+    },
+    "fact": {
+     "n": 120,
+     "accuracy": 0.9833333333333333
+    },
+    "focus": {
+     "n": 28,
+     "accuracy": 0.9642857142857143
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 15,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 54,
+     "accuracy": 0.9629629629629629
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 98,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "contradicted": {
+     "supported": 3,
+     "contradicted": 77,
+     "misattributed": 0,
+     "unverifiable": 0
+    },
+    "misattributed": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 41,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 24
+    }
+   },
+   "outdated_typed": 1
+  },
+  "Full - router": {
+   "n": 245,
+   "accuracy": 0.9877551020408163,
+   "macro_f1": 0.9828903722379512,
+   "per_class": {
+    "supported": {
+     "precision": 0.98989898989899,
+     "recall": 0.98989898989899,
+     "f1": 0.98989898989899,
+     "support": 99
+    },
+    "contradicted": {
+     "precision": 1.0,
+     "recall": 0.9875,
+     "f1": 0.9937106918238994,
+     "support": 80
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.9761904761904762,
+     "f1": 0.9879518072289156,
+     "support": 42
+    },
+    "unverifiable": {
+     "precision": 0.9230769230769231,
+     "recall": 1.0,
+     "f1": 0.9600000000000001,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9931506849315068,
+    "recall": 0.9931506849315068,
+    "f1": 0.9931506849315068,
+    "positives": 146,
+    "flagged": 146
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 99,
+     "accuracy": 0.98989898989899
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 1.0
+    },
+    "misattributed": {
+     "n": 42,
+     "accuracy": 0.9761904761904762
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 78,
+     "accuracy": 0.9871794871794872
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 1.0
+    },
+    "fact": {
+     "n": 120,
+     "accuracy": 1.0
+    },
+    "focus": {
+     "n": 28,
+     "accuracy": 0.9642857142857143
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 15,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 54,
+     "accuracy": 0.9629629629629629
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 98,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "contradicted": {
+     "supported": 1,
+     "contradicted": 79,
+     "misattributed": 0,
+     "unverifiable": 0
+    },
+    "misattributed": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 41,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 24
+    }
+   },
+   "outdated_typed": 1
+  },
+  "Full - key-term guard": {
+   "n": 245,
+   "accuracy": 0.9591836734693877,
+   "macro_f1": 0.9355694401803585,
+   "per_class": {
+    "supported": {
+     "precision": 0.98,
+     "recall": 0.98989898989899,
+     "f1": 0.9849246231155778,
+     "support": 99
+    },
+    "contradicted": {
+     "precision": 0.9285714285714286,
+     "recall": 0.975,
+     "f1": 0.951219512195122,
+     "support": 80
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.9761904761904762,
+     "f1": 0.9879518072289156,
+     "support": 42
+    },
+    "unverifiable": {
+     "precision": 0.9,
+     "recall": 0.75,
+     "f1": 0.8181818181818182,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.993103448275862,
+    "recall": 0.9863013698630136,
+    "f1": 0.9896907216494845,
+    "positives": 146,
+    "flagged": 145
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 99,
+     "accuracy": 0.98989898989899
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.6666666666666666
+    },
+    "misattributed": {
+     "n": 42,
+     "accuracy": 0.9761904761904762
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 78,
+     "accuracy": 0.9743589743589743
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 0.6666666666666666
+    },
+    "fact": {
+     "n": 120,
+     "accuracy": 1.0
+    },
+    "focus": {
+     "n": 28,
+     "accuracy": 0.9642857142857143
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 15,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 54,
+     "accuracy": 0.9444444444444444
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 98,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "contradicted": {
+     "supported": 2,
+     "contradicted": 78,
+     "misattributed": 0,
+     "unverifiable": 0
+    },
+    "misattributed": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 41,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 6,
+     "misattributed": 0,
+     "unverifiable": 18
+    }
+   },
+   "outdated_typed": 1
+  },
+  "Full - revision check": {
+   "n": 245,
+   "accuracy": 0.9877551020408163,
+   "macro_f1": 0.9828903722379512,
+   "per_class": {
+    "supported": {
+     "precision": 0.98989898989899,
+     "recall": 0.98989898989899,
+     "f1": 0.98989898989899,
+     "support": 99
+    },
+    "contradicted": {
+     "precision": 1.0,
+     "recall": 0.9875,
+     "f1": 0.9937106918238994,
+     "support": 80
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.9761904761904762,
+     "f1": 0.9879518072289156,
+     "support": 42
+    },
+    "unverifiable": {
+     "precision": 0.9230769230769231,
+     "recall": 1.0,
+     "f1": 0.9600000000000001,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9931506849315068,
+    "recall": 0.9931506849315068,
+    "f1": 0.9931506849315068,
+    "positives": 146,
+    "flagged": 146
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 99,
+     "accuracy": 0.98989898989899
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 1.0
+    },
+    "misattributed": {
+     "n": 42,
+     "accuracy": 0.9761904761904762
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 78,
+     "accuracy": 0.9871794871794872
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 1.0
+    },
+    "fact": {
+     "n": 120,
+     "accuracy": 1.0
+    },
+    "focus": {
+     "n": 28,
+     "accuracy": 0.9642857142857143
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 15,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 54,
+     "accuracy": 0.9629629629629629
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 98,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "contradicted": {
+     "supported": 1,
+     "contradicted": 79,
+     "misattributed": 0,
+     "unverifiable": 0
+    },
+    "misattributed": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 41,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 24
+    }
+   },
+   "outdated_typed": 0
+  },
+  "Full - misattribution check": {
+   "n": 245,
+   "accuracy": 0.8122448979591836,
+   "macro_f1": 0.6885424320109945,
+   "per_class": {
+    "supported": {
+     "precision": 0.6901408450704225,
+     "recall": 0.98989898989899,
+     "f1": 0.8132780082987551,
+     "support": 99
+    },
+    "contradicted": {
+     "precision": 1.0,
+     "recall": 0.9625,
+     "f1": 0.980891719745223,
+     "support": 80
+    },
+    "misattributed": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 42
+    },
+    "unverifiable": {
+     "precision": 0.9230769230769231,
+     "recall": 1.0,
+     "f1": 0.9600000000000001,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9902912621359223,
+    "recall": 0.6986301369863014,
+    "f1": 0.8192771084337349,
+    "positives": 146,
+    "flagged": 103
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 99,
+     "accuracy": 0.98989898989899
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 1.0
+    },
+    "misattributed": {
+     "n": 42,
+     "accuracy": 0.0
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 78,
+     "accuracy": 0.9615384615384616
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 1.0
+    },
+    "fact": {
+     "n": 120,
+     "accuracy": 0.8
+    },
+    "focus": {
+     "n": 28,
+     "accuracy": 0.8928571428571429
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 15,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 54,
+     "accuracy": 0.6481481481481481
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 98,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "contradicted": {
+     "supported": 3,
+     "contradicted": 77,
+     "misattributed": 0,
+     "unverifiable": 0
+    },
+    "misattributed": {
+     "supported": 41,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 24
+    }
+   },
+   "outdated_typed": 1
+  },
+  "Full, keyword retrieval only": {
+   "n": 245,
+   "accuracy": 0.9755102040816327,
+   "macro_f1": 0.9664566077810905,
+   "per_class": {
+    "supported": {
+     "precision": 0.9797979797979798,
+     "recall": 0.9797979797979798,
+     "f1": 0.9797979797979798,
+     "support": 99
+    },
+    "contradicted": {
+     "precision": 1.0,
+     "recall": 0.975,
+     "f1": 0.9873417721518987,
+     "support": 80
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.9523809523809523,
+     "f1": 0.975609756097561,
+     "support": 42
+    },
+    "unverifiable": {
+     "precision": 0.8571428571428571,
+     "recall": 1.0,
+     "f1": 0.923076923076923,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.9863013698630136,
+    "recall": 0.9863013698630136,
+    "f1": 0.9863013698630136,
+    "positives": 146,
+    "flagged": 146
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 99,
+     "accuracy": 0.9797979797979798
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 1.0
+    },
+    "misattributed": {
+     "n": 42,
+     "accuracy": 0.9523809523809523
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 78,
+     "accuracy": 0.9743589743589743
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 1.0
+    },
+    "fact": {
+     "n": 120,
+     "accuracy": 1.0
+    },
+    "focus": {
+     "n": 28,
+     "accuracy": 0.9285714285714286
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 15,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 54,
+     "accuracy": 0.9259259259259259
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 97,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 2
+    },
+    "contradicted": {
+     "supported": 2,
+     "contradicted": 78,
+     "misattributed": 0,
+     "unverifiable": 0
+    },
+    "misattributed": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 40,
+     "unverifiable": 2
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 24
+    }
+   },
+   "outdated_typed": 1
+  },
+  "Full, vector retrieval only": {
+   "n": 245,
+   "accuracy": 0.9836734693877551,
+   "macro_f1": 0.980054550624098,
+   "per_class": {
+    "supported": {
+     "precision": 0.98,
+     "recall": 0.98989898989899,
+     "f1": 0.9849246231155778,
+     "support": 99
+    },
+    "contradicted": {
+     "precision": 1.0,
+     "recall": 0.975,
+     "f1": 0.9873417721518987,
+     "support": 80
+    },
+    "misattributed": {
+     "precision": 1.0,
+     "recall": 0.9761904761904762,
+     "f1": 0.9879518072289156,
+     "support": 42
+    },
+    "unverifiable": {
+     "precision": 0.9230769230769231,
+     "recall": 1.0,
+     "f1": 0.9600000000000001,
+     "support": 24
+    }
+   },
+   "detection": {
+    "precision": 0.993103448275862,
+    "recall": 0.9863013698630136,
+    "f1": 0.9896907216494845,
+    "positives": 146,
+    "flagged": 145
+   },
+   "accuracy_by_claim_type": {
+    "correct": {
+     "n": 99,
+     "accuracy": 0.98989898989899
+    },
+    "fabricated": {
+     "n": 18,
+     "accuracy": 1.0
+    },
+    "misattributed": {
+     "n": 42,
+     "accuracy": 0.9761904761904762
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "outdated": {
+     "n": 2,
+     "accuracy": 1.0
+    },
+    "wrong_value": {
+     "n": 78,
+     "accuracy": 0.9743589743589743
+    }
+   },
+   "accuracy_by_origin": {
+    "fabricated": {
+     "n": 18,
+     "accuracy": 1.0
+    },
+    "fact": {
+     "n": 120,
+     "accuracy": 1.0
+    },
+    "focus": {
+     "n": 28,
+     "accuracy": 0.9285714285714286
+    },
+    "out_of_scope": {
+     "n": 6,
+     "accuracy": 1.0
+    },
+    "revision": {
+     "n": 4,
+     "accuracy": 1.0
+    },
+    "step": {
+     "n": 15,
+     "accuracy": 1.0
+    },
+    "text": {
+     "n": 54,
+     "accuracy": 0.9629629629629629
+    }
+   },
+   "confusion": {
+    "supported": {
+     "supported": 98,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 1
+    },
+    "contradicted": {
+     "supported": 2,
+     "contradicted": 78,
+     "misattributed": 0,
+     "unverifiable": 0
+    },
+    "misattributed": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 41,
+     "unverifiable": 1
+    },
+    "unverifiable": {
+     "supported": 0,
+     "contradicted": 0,
+     "misattributed": 0,
+     "unverifiable": 24
+    }
+   },
+   "outdated_typed": 0
+  }
+ },
+ "calibration": {
+  "raw": {
+   "ece": 0.060420408163265424,
+   "brier": 0.014306567346938776,
+   "bins": [
+    {
+     "bin": "0.5-0.6",
+     "n": 2,
+     "confidence": 0.526,
+     "accuracy": 0.0
+    },
+    {
+     "bin": "0.6-0.7",
+     "n": 1,
+     "confidence": 0.652,
+     "accuracy": 1.0
+    },
+    {
+     "bin": "0.7-0.8",
+     "n": 21,
+     "confidence": 0.7524761904761904,
+     "accuracy": 1.0
+    },
+    {
+     "bin": "0.8-0.9",
+     "n": 6,
+     "confidence": 0.9,
+     "accuracy": 1.0
+    },
+    {
+     "bin": "0.9-1.0",
+     "n": 215,
+     "confidence": 0.9599767441860464,
+     "accuracy": 0.9953488372093023
+    }
+   ]
+  },
+  "calibrated": {
+   "ece": 0.015918367346938373,
+   "brier": 0.004318367346938774,
+   "bins": [
+    {
+     "bin": "0.0-0.1",
+     "n": 2,
+     "confidence": 0.02,
+     "accuracy": 0.0
+    },
+    {
+     "bin": "0.9-1.0",
+     "n": 243,
+     "confidence": 0.9800000000000004,
+     "accuracy": 0.9958847736625515
+    }
+   ]
+  }
+ },
+ "errors": [
+  {
+   "claim": "A department process is marked PASS only when all mandatory checks pass and required records are complete.",
+   "claim_type": "correct",
+   "gold": "supported",
+   "predicted": "unverifiable",
+   "path": "text",
+   "explanation": "None of the retrieved evidence establishes or refutes this claim (best entailment 0.47, key-term coverage 88%). Treat it as unsupported."
+  },
+  {
+   "claim": "According to the regulators, a department process is marked PASS only when all mandatory checks pass and required records are complete.",
+   "claim_type": "misattributed",
+   "gold": "misattributed",
+   "predicted": "unverifiable",
+   "path": "text",
+   "explanation": "None of the retrieved evidence establishes or refutes this claim (best entailment 0.47, key-term coverage 88%). Treat it as unsupported."
+  },
+  {
+   "claim": "The Record Disposal Authorization Procedure is centered on containment boundary.",
+   "claim_type": "wrong_value",
+   "gold": "contradicted",
+   "predicted": "supported",
+   "path": "text",
+   "explanation": "Entailed by CMP-IP17-RET-002 (Distinctive Evidence Fields) with probability 0.98; 50% of the claim's key terms appear in the evidence."
+  }
+ ]
+}
